@@ -4,6 +4,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 
 * [Italian](http://code.google.com/p/yourls-italian-translation/source/browse/tags) (`it_IT`)
 * [French](https://github.com/ozh/YOURLS-fr_FR) (`fr_FR`)
+* [Polish](https://github.com/tomslominski/YOURLS-pl_PL) (`pl_PL`)
 
 Your language is not available so you'd like to translate YOURLS? See below!
 
