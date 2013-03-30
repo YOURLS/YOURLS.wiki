@@ -1,0 +1,315 @@
+# List of known YOURLS plugins
+
+This page will list known YOURLS plugins (till there are too many and this become impractical).
+
+If you have an idea or a need for a plugin that does not exist yet, read wiki page [[Possible With A Plugin]]
+
+# Core plugins
+
+Core plugins are bundled with YOURLS. They aim to either provide sample code for people who want to make their own plugins (it's easy!), or implement often requested features.
+
+# Normal plugins
+
+These plugins are written (and hopefully maintained) by various YOURLS users (a few by Ozh [[images/ozh.png]])
+
+Note that being listed here does not guarantee that the plugin is approved, its code is clean, future proof or anything (unless it's been made by Ozh of course ;)
+
+## *<font color="#aaa">0-9:</font>*
+
+### [302-Instead](https://github.com/EpicPilgrim/302-instead)
+
+Send a 302 (temporary) redirect instead of 301 (permanent), for sites where shortlinks may change
+
+
+## *<font color="#aaa">A:</font>*
+
+### [Abuse Desk for YOURLS](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
+
+A Google Safe Browsing implementation for YOURLS to avoid spam links
+
+### [Allow Aliases](http://code.google.com/p/yourls-allow-aliases/)
+
+Allows same YOURLS instance to work with server alias hostnames (eg both http://sho.rt/ and http://mycompany.com)
+
+### [API Action](https://github.com/YOURLS/API-action)[[images/ozh.png]]
+
+Example plugin for YOURLS 1.6+ to show how to implement custom API actions
+
+### [Antispam](https://github.com/YOURLS/antispam)[[images/ozh.png]]
+
+Merciless antispam plugin using the 3 major domain blacklists
+
+### [YOURLS APC Cache](http://blog.yourls.org/2011/06/yourls-apc-cache-plugin/)
+
+Add support for APC to reduce MySQL queries
+
+### [Auth Manager](https://code.google.com/p/yourls-authmgr-plugin/)
+
+Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
+
+## *<font color="#aaa">B:</font>*
+
+### [Blacklist Domains](https://github.com/apelly/YourlsBlacklistDomains)
+
+A simple plugin to blacklist domains from shortening URLs
+
+### [Blacklist IPs](https://github.com/LudoBoggio/YourlsBlacklistIPs)
+
+A simple plugin to blacklist IPs from shortening URLs
+
+
+
+## *<font color="#aaa">C:</font>*
+
+### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
+
+Serve stat pages (http://sho.rt/blah+) from cache
+
+### [CAS Plugin](http://code.google.com/p/yourls-cas-plugin/)
+
+Enable authentication through a CAS server
+
+### [Case Insensitive](https://github.com/seandrickson/YOURLS-Case-Insensitive/)
+
+Makes all keywords case insensitive (creates all keywords and calls all keywords lowercase)
+
+### [Change Error Messages](http://code.google.com/p/yourls-change-error-messages/)
+
+Changes the error message when a keyword or URL already exists and displays the long URL.
+
+### [Check URL](http://code.google.com/p/yourls-check-url/)
+
+Check if a long URL is reachable before creating a short URL
+
+### [Cloudflare](https://github.com/Diftraku/yourls_cloudflare)
+
+Fixes the incoming IPs when using YOURLS on a CloudFlare-activated domain
+
+### [API Concurrency Fix](https://bitbucket.org/laceous/yourls-concurrency-fix)
+
+A plugin to resolve concurrency issues with the API as described in Issue 765.
+
+### [Conditional Toolbar](http://blog.yourls.org/2011/03/yourls-plugin-example-conditional-toolbar/)[[images/ozh.png]]
+
+A plugin to conditionally enable the toolbar: http://sho.rt/blah for normal redirect, http://sho.rt/tb/blah for a toolbar
+
+## *<font color="#aaa">D:</font>*
+
+### [DNSBL](https://github.com/Diftraku/yourls_dnsbl/)
+
+Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if any malicious activity has been detected.
+
+### [Domain Limit](http://code.google.com/p/yourls-domainlimit-plugin/)
+
+Limit the domains that users can create shortlinks to
+
+### [[Dont Log Bots|Plugin-=-Dont-Log-Bots]][[images/ozh.png]]
+
+Ignore bot hits in your stats (both click count as seen in the main admin page and in detailed stats)
+
+### [Don't Track Admin Clicks](https://github.com/dgw/yourls-dont-track-admins)
+
+Don't count clicks on short URL if user is logged in
+
+## *<font color="#aaa">E:</font>*
+
+## *<font color="#aaa">F:</font>*
+
+### [Fishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
+
+Prevent spam links using Fishtank's API
+
+### [Force Lowercase](https://github.com/YOURLS/force-lowercase)[[images/ozh.png]]
+
+Force lowercase so http://sho.rt/ABC == http://sho.rt/abc
+
+## *<font color="#aaa">G:</font>*
+
+### [YOURLS Gitweb](http://octo.it/yourls-gitweb/)
+
+Automatically redirect to a Gitweb installation, if the provided keyword identifies a Git object
+
+### [Google Analytics YOURLS Plugin](http://www.matbra.com/en/code/google-analytics-yourls-plugin/)
+
+Add your Google Analytics tags to admin and stat pages
+
+### [Google Analytics Link Tagging](http://www.seodenver.com/add-google-analytics-link-tagging-yourls/)
+
+Add GA tags (utm_source and others) to your shortened links
+
+## *<font color="#aaa">H:</font>*
+
+### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
+
+Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
+
+## *<font color="#aaa">I:</font>*
+
+### [Identi.ca for YOURLS](http://blog.yourls.org/2011/04/yourls-identi-ca-and-tumblr-plugins/)
+
+Share YOURLS links via identi.ca
+
+### [YOURLS IDN](https://github.com/YOURLS/YOURLS-IDN)[[images/ozh.png]]
+
+Add IDN support to YOURLS
+
+### [YOURLS Import Export](https://github.com/GautamGupta/YOURLS-Import-Export)
+
+A plugin to import and export YOURLS URL
+
+## *<font color="#aaa">J:</font>*
+
+## *<font color="#aaa">K:</font>*
+
+## *<font color="#aaa">L:</font>*
+
+## *<font color="#aaa">M:</font>*
+
+### [[Mass Remove Link|Plugin-=-Mass-Remove-Link]][[images/ozh.png]]
+
+Remove several links at once. Select by date, date range, IP or URL matching.
+
+### [Multi User](http://www.matbra.com/en/code/multi-user-yourls-plugin/)
+
+Add support for multiple users
+
+## *<font color="#aaa">N:</font>*
+
+## *<font color="#aaa">O:</font>*
+
+## *<font color="#aaa">P:</font>*
+
+### [Piwik Stats](http://code.google.com/p/yourls/issues/detail?id=661)
+
+Integrate statistics with Piwik
+
+### [Piwik-YOURLS](https://github.com/interfasys/piwik-yourls)
+
+Piwik and a few other features
+
+### [Popular Clicks](https://github.com/miconda/yourls/tree/master/plugins/popular-clicks)
+
+Display the top of the most clicked links during past days
+
+### [Popular Links](http://laaatech.com/yourls-plugin-popular-links)
+
+Adds an admin page that displays your shortener's most popular links
+
+### [[Preview URL|Plugin-=-Preview-URL]][[images/ozh.png]]
+
+Add the character '~' to a short URL to display a preview screen before redirection
+
+### [[Public "Prefix n' Shorten"|Plugin-=-Public-Prefix-&-Shorten]][[images/ozh.png]]
+
+Redirect `http://sho.rt/http://someurl.com/` to a public interface instead of the admin area
+
+### [YOURLS Pseudonymize](https://github.com/ubicoo/yourls-pseudonymize)
+
+This plugin "pseudonymizes" the IP addresses so that it is in line with the German privacy laws (the last 2 segments/bytes of a visitor's IP address are removed)
+
+## *<font color="#aaa">Q:</font>*
+
+### [[QRCode|Plugin-=-QRCode-ShortURL]][[images/ozh.png]]
+
+Add ".qr" to short URLs to display the shorturl's QR code
+
+### [QRCode](http://techlister.com/plugins-2/qrcode-plugin-for-yourls/354/)
+
+Creates and displays QR Codes within YOURLS
+
+### [QR Google Charts](http://aiaraldea.github.com/qr-google-charts/)
+
+Another QR Code plugin, using Google Charts API
+
+### [QRCode](https://github.com/seandrickson/YOURLS-QRCode-Plugin)
+
+Another QR Code plugin. Get the QR code by simply clicking on a button in the Admin area (or by adding ".qr" to the end of the keyword.)
+
+### [QueryString Forward](https://github.com/llonchj/yourls_plugins)
+
+Forward the query string on short link to long URL (eg http://sho.rt/kk?a=1 to http://very.long.url/somepage/?a=1)
+
+
+## *<font color="#aaa">R:</font>*
+
+### [[Random Keywords|Plugin-=-Random-Keywords]][[images/ozh.png]]
+
+Assign random keywords to shorturls, like bitly (ie http://sho.rt/hJudjK)
+
+### [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function)
+
+Remove the Share button and box that toggles the sharing options on the Admin page
+
+
+## *<font color="#aaa">S:</font>*
+
+### [YOURLS Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
+
+Adds a username to each created URL, and filters the admin interface.
+
+### [Share Files](http://www.mattytemple.com/projects/yourls-share-files/)
+
+Add a form to upload files and share them using your YOURLS setup.
+
+### [[Share with Tumblr|Plugin-=-Share-Tumblr]][[images/ozh.png]]
+
+In the Quick Share box, add a one-click share to Tumblr link.
+
+### [YOURLS SimpleDB Clickqueue](https://github.com/ianbarber/Yourls-SimpleDB-Clickqueue)
+
+Queue clicks to Amazon SimpleDB before processing. This allows using a regular MySQL store even in the face of a high frequency of writes, without concern of connection limit overflow. Clicks are inserted later into the database via an import job.
+
+### [Skimlinks](http://www.mattytemple.com/2010/12/yourls-plugin-skimlinks/)
+
+Push all links through Skimlinks to automatically embed affiliate codes
+
+### [YOURLS Social Toolbar](http://technicalnotebook.com/wiki/display/DEV/YourLS+Social+Toolbar)
+
+A fork of the official sample toolbar plugin, with alternative display for Youtube videos.
+
+### [Swap Short URL](https://github.com/ggwarpig/Yourls-Swap-Short-Url)
+
+A plugin to have http://sho.rt/blah while having YOURLS installed in http://sho.rt/yourls/
+
+## *<font color="#aaa">T:</font>*
+
+### [Tuber](http://williamscastillo.com/code/yourls/tuber/)
+
+Show the videos that you bookmark in their own page instead of redirecting to the video page. Works with Youtube, Vimeo, Blip.tv and DailyMotion. 
+
+### [Typer, a yourls prank plugin](https://github.com/koma5/typer)
+
+Add an underscore * to your shortlink and the user will be shown a page where they have to type the shortlink themselves.
+
+## *<font color="#aaa">U:</font>*
+
+## *<font color="#aaa">V:</font>*
+
+### [Virustotal for YOURLS](http://pastie.org/1833229)
+
+Avoid spam links with Virustotal
+
+## *<font color="#aaa">W:</font>*
+
+## *<font color="#aaa">X:</font>*
+
+## *<font color="#aaa">Y:</font>*
+
+## *<font color="#aaa">Z:</font>*
+
+# Get your plugin listed here
+
+You made a plugin? Awesome news! Getting your plugin listed here is easy:
+
+1. First, get your plugin hosted somewhere. Prefer more established platforms such as Google Code or Github rather than a pastebin clone.  
+2. Your plugin should be announced where users can post comments, submit bug reports and give feedback. If you have your own blog, that's perfect. A Github page is very fine too.  
+3. Last part: once step 1 and 2 are completed, ask Ozh to get listed here. The safest way is to send an email to `ozh at ozh dot org`  
+
+# Related resources
+
+- [[How to write YOURLS plugins|Plugins]] is your first crash course
+- The official [YOURLS Blog](http://blog.yourls.org/) is a place for announcements and YOURLS plugins news
+
+# Again
+
+**This page is not meant to file plugin requests or suggestions**. For plugin requests see wiki page [[Possible With A Plugin]]

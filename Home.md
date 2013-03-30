@@ -1,1 +1,52 @@
-Welcome to the YOURLS wiki!
+
+Welcome to the YOURLS wiki
+
+## Documentation
+
+There's the `readme.html` that comes with every install and is always available at http://yourls.org/   
+**Don't overlook it**, it's full of what you need to install, configure and troubleshoot your install.
+
+### More documentation:
+
+* [[.htaccess]]: what your `.htaccess` file should look like
+* [[Web Config IIS]]: what your `web.config` file should look like
+* [[PasswordlessAPI]]: secure and passwordless API requests
+* [[Username Passwords]]: how to use encrypted passwords in your config file
+* [[Private Or Public]]: Public or Private? Setting 'YOURLS_PRIVATE' explained 
+* [[Dont Hack Core]]: why you MUST NOT alter core files, and why there's a plugin API
+
+## Support & trouble shooting
+
+* [[Support Requests]]: Not with Twitter.
+* [[Endless Spinning Icon]]: cannot add or edit links? Read this.
+* [[Possible With A Plugin]]: issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
+
+## Translations
+
+* [[YOURLS in your language]]: make YOURLS speak what you speak
+* [[i18n for developers|i18n for developers: get your code ready for translations]]: get your code ready for translations
+
+## Everything about plugins
+
+* [[Plugins]]: how to make plugins, the plugin API
+* [[Plugin List]]: official list of all known plugins for YOURLS
+* A few functional plugin examples live in this wiki to get you started:  
+  * [[Plugin = Dont Log Bots]]: ignore bots hits in your stats 
+  * [[Plugin = Mass Remove Link]]: mass remove links (by IP, date...) 
+  * [[Plugin = Preview URL]]: preview long URLs before you're redirected
+  * [[Plugin = Public Prefix & Shorten]]: redirect "Prefix n' Shorten" to public interface 
+  * [[Plugin = QRCode ShortURL]]: add `.qr` to a short url to display its QR Code 
+  * [[Plugin = Random Keywords]]  
+  * [[Plugin = Share Tumblr]]  
+ 
+## For developpers
+
+* [[Plugins]]: how to make plugins, the plugin API
+* [[i18n for developers|i18n for developers: get your code ready for translations]]: get your code ready for translations
+* [[Coding Standards]]: YOURLS Coding Standards or your patch won't make it
+* [[Database Structure]]: DB schema for YOURLS 1.6 
+* [[Road Map]]: more or less planned features. No, there's no ETA.
+
+## For everyone :-)
+
+* [[Donations]]
