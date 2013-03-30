@@ -27,4 +27,4 @@ See this article: [How to create your own translation file for YOURLS](http://bl
 
 # Get your code ready for translation
 
-Check the dedicated page: [[i18n-for-developers:-get-your-code-ready-for-translations]]
+Check the dedicated page: [[i18n-for-developers]]
