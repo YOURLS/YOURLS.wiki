@@ -42,7 +42,7 @@ There's the `readme.html` that comes with every install and is always available 
 ## For developpers
 
 * [[Plugins]]: how to make plugins, the plugin API
-* [[i18n for developers|i18n for developers: get your code ready for translations]]: get your code ready for translations
+* [[i18n for developers]]: get your code ready for translations
 * [[Coding Standards]]: YOURLS Coding Standards or your patch won't make it
 * [[Database Structure]]: DB schema for YOURLS 1.6 
 * [[Road Map]]: more or less planned features. No, there's no ETA.
