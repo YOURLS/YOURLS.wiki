@@ -24,7 +24,7 @@ There's the `readme.html` that comes with every install and is always available 
 ## Translations
 
 * [[YOURLS in your language]]: make YOURLS speak what you speak
-* [[i18n for developers|i18n for developers: get your code ready for translations]]: get your code ready for translations
+* [[i18n for developers]]: get your code ready for translations
 
 ## Everything about plugins
 
