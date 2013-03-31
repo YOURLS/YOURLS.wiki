@@ -12,8 +12,10 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Web Config IIS]]: what your `web.config` file should look like
 * [[PasswordlessAPI]]: secure and passwordless API requests
 * [[Username Passwords]]: how to use encrypted passwords in your config file
-* [[Private Or Public]]: Public or Private? Setting 'YOURLS_PRIVATE' explained 
+* [[Private Or Public]]: Public or Private? Setting `YOURLS_PRIVATE` explained 
 * [[Dont Hack Core]]: why you MUST NOT alter core files, and why there's a plugin API
+
+Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides.
 
 ## Support & trouble shooting
 
