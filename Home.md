@@ -1,4 +1,3 @@
-
 Welcome to the YOURLS wiki
 
 ## Documentation
@@ -44,6 +43,7 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
 ## For developpers
 
 * [[Plugins]]: how to make plugins, the plugin API
+* [[RSS.php]]: sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]]: get your code ready for translations
 * [[Coding Standards]]: YOURLS Coding Standards or your patch won't make it
 * [[Database Structure]]: DB schema for YOURLS 1.6 
