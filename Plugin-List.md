@@ -14,14 +14,31 @@ These plugins are written (and hopefully maintained) by various YOURLS users (a 
 
 Note that being listed here does not guarantee that the plugin is approved, its code is clean, future proof or anything (unless it's been made by Ozh of course ;)
 
-## *<font color="#aaa">0-9:</font>*
+# Get your plugin listed here
+
+You made a plugin? Awesome news! Getting your plugin listed here is easy:
+
+1. First, get your plugin hosted somewhere. Prefer more established platforms such as Google Code or Github rather than a pastebin clone.  
+2. Your plugin should be announced where users can post comments, submit bug reports and give feedback. If you have your own blog, that's perfect. A Github page is very fine too.  
+3. Last part: once step 1 and 2 are completed, ask Ozh to get listed here. The safest way is to send an email to `ozh at ozh dot org`  
+
+# Related resources
+
+- [[How to write YOURLS plugins|Plugins]] is your first crash course
+- The official [YOURLS Blog](http://blog.yourls.org/) is a place for announcements and YOURLS plugins news
+
+# Again
+
+**This page is not meant to file plugin requests or suggestions**. For plugin requests see wiki page [[Possible With A Plugin]]
+
+## *<font color="#aaa">0-9</font>*
 
 ### [302-Instead](https://github.com/EpicPilgrim/302-instead)
 
 Send a 302 (temporary) redirect instead of 301 (permanent), for sites where shortlinks may change
 
 
-## *<font color="#aaa">A:</font>*
+## *<font color="#aaa">A</font>*
 
 ### [Abuse Desk for YOURLS](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 
@@ -47,7 +64,7 @@ Add support for APC to reduce MySQL queries
 
 Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
 
-## *<font color="#aaa">B:</font>*
+## *<font color="#aaa">B</font>*
 
 ### [Blacklist Domains](https://github.com/apelly/YourlsBlacklistDomains)
 
@@ -59,7 +76,7 @@ A simple plugin to blacklist IPs from shortening URLs
 
 
 
-## *<font color="#aaa">C:</font>*
+## *<font color="#aaa">C</font>*
 
 ### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
 
@@ -93,7 +110,7 @@ A plugin to resolve concurrency issues with the API as described in Issue 765.
 
 A plugin to conditionally enable the toolbar: http://sho.rt/blah for normal redirect, http://sho.rt/tb/blah for a toolbar
 
-## *<font color="#aaa">D:</font>*
+## *<font color="#aaa">D</font>*
 
 ### [DNSBL](https://github.com/Diftraku/yourls_dnsbl/)
 
@@ -111,9 +128,9 @@ Ignore bot hits in your stats (both click count as seen in the main admin page a
 
 Don't count clicks on short URL if user is logged in
 
-## *<font color="#aaa">E:</font>*
+## *<font color="#aaa">E</font>*
 
-## *<font color="#aaa">F:</font>*
+## *<font color="#aaa">F</font>*
 
 ### [Fishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 
@@ -123,7 +140,7 @@ Prevent spam links using Fishtank's API
 
 Force lowercase so http://sho.rt/ABC == http://sho.rt/abc
 
-## *<font color="#aaa">G:</font>*
+## *<font color="#aaa">G</font>*
 
 ### [YOURLS Gitweb](http://octo.it/yourls-gitweb/)
 
@@ -137,13 +154,13 @@ Add your Google Analytics tags to admin and stat pages
 
 Add GA tags (utm_source and others) to your shortened links
 
-## *<font color="#aaa">H:</font>*
+## *<font color="#aaa">H</font>*
 
 ### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
 
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
-## *<font color="#aaa">I:</font>*
+## *<font color="#aaa">I</font>*
 
 ### [Identi.ca for YOURLS](http://blog.yourls.org/2011/04/yourls-identi-ca-and-tumblr-plugins/)
 
@@ -157,13 +174,13 @@ Add IDN support to YOURLS
 
 A plugin to import and export YOURLS URL
 
-## *<font color="#aaa">J:</font>*
+## *<font color="#aaa">J</font>*
 
-## *<font color="#aaa">K:</font>*
+## *<font color="#aaa">K</font>*
 
-## *<font color="#aaa">L:</font>*
+## *<font color="#aaa">L</font>*
 
-## *<font color="#aaa">M:</font>*
+## *<font color="#aaa">M</font>*
 
 ### [[Mass Remove Link|Plugin-=-Mass-Remove-Link]][[images/ozh.png]]
 
@@ -173,11 +190,11 @@ Remove several links at once. Select by date, date range, IP or URL matching.
 
 Add support for multiple users
 
-## *<font color="#aaa">N:</font>*
+## *<font color="#aaa">N</font>*
 
-## *<font color="#aaa">O:</font>*
+## *<font color="#aaa">O</font>*
 
-## *<font color="#aaa">P:</font>*
+## *<font color="#aaa">P</font>*
 
 ### [Piwik Stats](http://code.google.com/p/yourls/issues/detail?id=661)
 
@@ -207,7 +224,7 @@ Redirect `http://sho.rt/http://someurl.com/` to a public interface instead of th
 
 This plugin "pseudonymizes" the IP addresses so that it is in line with the German privacy laws (the last 2 segments/bytes of a visitor's IP address are removed)
 
-## *<font color="#aaa">Q:</font>*
+## *<font color="#aaa">Q</font>*
 
 ### [[QRCode|Plugin-=-QRCode-ShortURL]][[images/ozh.png]]
 
@@ -230,7 +247,7 @@ Another QR Code plugin. Get the QR code by simply clicking on a button in the Ad
 Forward the query string on short link to long URL (eg http://sho.rt/kk?a=1 to http://very.long.url/somepage/?a=1)
 
 
-## *<font color="#aaa">R:</font>*
+## *<font color="#aaa">R</font>*
 
 ### [[Random Keywords|Plugin-=-Random-Keywords]][[images/ozh.png]]
 
@@ -241,7 +258,7 @@ Assign random keywords to shorturls, like bitly (ie http://sho.rt/hJudjK)
 Remove the Share button and box that toggles the sharing options on the Admin page
 
 
-## *<font color="#aaa">S:</font>*
+## *<font color="#aaa">S</font>*
 
 ### [YOURLS Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
 
@@ -271,7 +288,7 @@ A fork of the official sample toolbar plugin, with alternative display for Youtu
 
 A plugin to have http://sho.rt/blah while having YOURLS installed in http://sho.rt/yourls/
 
-## *<font color="#aaa">T:</font>*
+## *<font color="#aaa">T</font>*
 
 ### [Tuber](http://williamscastillo.com/code/yourls/tuber/)
 
@@ -281,35 +298,18 @@ Show the videos that you bookmark in their own page instead of redirecting to th
 
 Add an underscore * to your shortlink and the user will be shown a page where they have to type the shortlink themselves.
 
-## *<font color="#aaa">U:</font>*
+## *<font color="#aaa">U</font>*
 
-## *<font color="#aaa">V:</font>*
+## *<font color="#aaa">V</font>*
 
 ### [Virustotal for YOURLS](http://pastie.org/1833229)
 
 Avoid spam links with Virustotal
 
-## *<font color="#aaa">W:</font>*
+## *<font color="#aaa">W</font>*
 
-## *<font color="#aaa">X:</font>*
+## *<font color="#aaa">X</font>*
 
-## *<font color="#aaa">Y:</font>*
+## *<font color="#aaa">Y</font>*
 
-## *<font color="#aaa">Z:</font>*
-
-# Get your plugin listed here
-
-You made a plugin? Awesome news! Getting your plugin listed here is easy:
-
-1. First, get your plugin hosted somewhere. Prefer more established platforms such as Google Code or Github rather than a pastebin clone.  
-2. Your plugin should be announced where users can post comments, submit bug reports and give feedback. If you have your own blog, that's perfect. A Github page is very fine too.  
-3. Last part: once step 1 and 2 are completed, ask Ozh to get listed here. The safest way is to send an email to `ozh at ozh dot org`  
-
-# Related resources
-
-- [[How to write YOURLS plugins|Plugins]] is your first crash course
-- The official [YOURLS Blog](http://blog.yourls.org/) is a place for announcements and YOURLS plugins news
-
-# Again
-
-**This page is not meant to file plugin requests or suggestions**. For plugin requests see wiki page [[Possible With A Plugin]]
+## *<font color="#aaa">Z</font>*
