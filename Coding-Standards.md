@@ -5,7 +5,7 @@ Patches are *very very* welcome, but they have to be *very very* compliant to **
 # #1 Rule Or Die
 
 - **Readability** is more important than cleverness or brevity.
-- Submit a patch against the current development version in the `master branch`, **not** the latest [official package](https://github.com/YOURLS/YOURLS/tags) available. Also check for potential [branches](https://github.com/YOURLS/YOURLS/branches) in which your feature or bugfix may be already taken care of.
+- Submit a patch against the current development version in the `master` branch, **not** the latest [official package](https://github.com/YOURLS/YOURLS/tags) available. Also check for potential [branches](https://github.com/YOURLS/YOURLS/branches) in which your feature or bugfix may be already taken care of.
 
 # Naming conventions
 
