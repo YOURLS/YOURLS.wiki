@@ -37,12 +37,13 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
   * [[Plugin = Preview URL]]: preview long URLs before you're redirected
   * [[Plugin = Public Prefix & Shorten]]: redirect "Prefix n' Shorten" to public interface 
   * [[Plugin = QRCode ShortURL]]: add `.qr` to a short url to display its QR Code 
-  * [[Plugin = Random Keywords]]  
-  * [[Plugin = Share Tumblr]]  
+  * [[Plugin = Random Keywords]]: generate short URLs with random keyword (http://sho.rt/h3LL0) instead of sequential ones 
+  * [[Plugin = Share Tumblr]]: add a "Share with Tumblr" link
  
 ## For developpers
 
 * [[Plugins]]: how to make plugins, the plugin API
+* [plugin-sample](https://github.com/YOURLS/plugin-sample): a skeleton repository to help you create yours in seconds
 * [[RSS.php]]: sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]]: get your code ready for translations
 * [[Coding Standards]]: YOURLS Coding Standards or your patch won't make it
