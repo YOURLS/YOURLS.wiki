@@ -175,13 +175,13 @@ yourls_add_action( 'pre_redirect', 'warning_redirection' );
 
 // Our custom function that will be triggered when the event occurs
 function warning_redirection( $args ) {
-        $url  = $args[0](1];);
-        $code = $args[// Print the message
-        echo "<p>This is a redirection page to: $url</p>";
-        echo "<p>Click <a href='$url'>here</a> to proceed</p>";
-        
-        // Now die so the normal flow of event is interrupted
-        die();
+	$url  = $args[0](1];);
+	$code = $args[// Print the message
+	echo "<p>This is a redirection page to: $url</p>";
+	echo "<p>Click <a href='$url'>here</a> to proceed</p>";
+		
+	// Now die so the normal flow of event is interrupted
+	die();
 }
 
 // hook our custom function into the 'random_keyword' filter
@@ -189,10 +189,10 @@ yourls_add_filter( 'random_keyword', 'my_silly_function' );
 
 // Our silly custom function
 function my_silly_function( $original_keyword ) {
-        $silly_keyword = $original_keyword . "iloveyourls";
-        
-        // a filter function MUST return something once its arguments are processed
-        return $silly_keyword;
+	$silly_keyword = $original_keyword . "iloveyourls";
+		
+	// a filter function MUST return something once its arguments are processed
+	return $silly_keyword;
 }
 
 
@@ -213,7 +213,7 @@ If you code a plugin, you should run that dev version on a test install.
 # Coding Guidelines Or Die
 
 - Prefix everything. Function names, global variables, classes, option names, everything should be uniquely prefixed to avoid conflict with another plugin or, worse, YOURLS' core. The best naming scheme to date is `nick_project_meaningful_stuff` (eg `ozh_pingfm_add_more_cheese`, `joe_captcha_validate_input`, etc..)
-- Corollary : you **must not** use `yourls_` as a prefix. This is for core functions only.
+- Corollary: you **must not** use `yourls_` as a prefix. This is for core functions only.
 - Code your plugin against the dev version. It'll be easier for you to follow code development and request inclusions of any missing hook
 - Code with `define( 'YOURLS_DEBUG', true );` in your `config.php` to catch PHP notices and coding mistakes soon
 - Write clean, whitespaced, commented code.

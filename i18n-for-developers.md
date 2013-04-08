@@ -1,6 +1,6 @@
 # Get your code ready for translations
 
-This page explains how to make your code ready for translators to create translation files in their language. If you need to learn the basics on translating, also check [[YOURLS-in-your-language]].
+This page explains how to make your code ready for translators to create translation files in their language. If you need to learn the basics on translating, also check [[YOURLS in your language]].
 
 # i18n?!
 

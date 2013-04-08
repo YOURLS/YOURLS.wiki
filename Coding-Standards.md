@@ -70,7 +70,7 @@ It is also best to omit the final closing PHP tag of a PHP file
 
 # Turn debugging on
 
-Always develop with error reporting on. In YOURLS, this means you should add this to your dev `config.php` :
+Always develop with error reporting on. In YOURLS, this means you should add this to your dev `config.php`:
 ```php
 define( 'YOURLS_DEBUG', true );
 ```

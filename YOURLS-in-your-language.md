@@ -13,7 +13,7 @@ Your language is not available so you'd like to translate YOURLS? See below!
 
 # Install YOURLS in your language
 
-If translation files for your language are available :
+If translation files for your language are available:
 
 1. In `config.php` add or edit the following line: `define( 'YOURLS_LANG', 'fr_FR' );`
 1. In directory `user/languages`, drop the two files `fr_FR.po` et `fr_FR.mo`
@@ -28,4 +28,4 @@ See this article: [How to create your own translation file for YOURLS](http://bl
 
 # Get your code ready for translation
 
-Check the dedicated page: [[i18n-for-developers]]
+Check the dedicated page: [[i18n for developers]]

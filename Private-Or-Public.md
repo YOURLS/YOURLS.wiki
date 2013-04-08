@@ -3,9 +3,9 @@
 In your `config.php` you have to define constant `YOURLS_PRIVATE`. It can be one of these two lines:
 ```php
 <?php
-// Private :
+// Private:
 define( 'YOURLS_PRIVATE', true );
-// Or public :
+// Or public:
 define( 'YOURLS_PRIVATE', false );
 ```
 
@@ -21,6 +21,6 @@ Also, since there is no login/password needed, there will be no Secret Token on 
 
 # Private + Public Interface
 
-If you want to run your own little bitly, you want to :
-- set your install to **private** : `define( 'YOURLS_PRIVATE', true );`
+If you want to run your own little bitly, you want to:
+- set your install to **private**: `define( 'YOURLS_PRIVATE', true );`
 - install a **public interface** in the root directory. There's a sample one provided in the package (see `sample-public-front-page.txt`)

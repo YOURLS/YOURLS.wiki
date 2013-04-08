@@ -29,9 +29,9 @@ function ozh_yourls_qrcode( $request ) {
         // Get authorized charset in keywords and make a regexp pattern
         $pattern = yourls_make_regexp_pattern( yourls_get_shorturl_charset() );
         
-        // Shorturl is like bleh.qr ?
+        // Shorturl is like bleh.qr?
         if( preg_match( "@^([$pattern]+)\.qr?/?$@", $request[0], $matches ) ) {
-                // this shorturl exists ?
+                // this shorturl exists?
                 $keyword = yourls_sanitize_keyword( $matches[1] );
                 if( yourls_is_shorturl( $keyword ) ) {
                         // Show the QR code then!
