@@ -17,7 +17,7 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    Give any information that is relevant to the bug: OS used? browser and server software versions?
    What is the expected output? What do you see instead? See the report example below.
 6. **Be accurate**.  
-   Vague statements ("_it makes an error_") are useless and will probably get
+   Vague statements ( _"it makes an error"_ ) are useless and will probably get
    your issue closed without particular kindness. A good bug report must not leave others needing
    to chase you up for more information.
 7. **Use understandable English**.  
