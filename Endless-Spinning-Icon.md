@@ -15,7 +15,7 @@ If that URL returns anything but a well formed result, then the Ajax script dies
 
 # Cure
 
-Most of the time, the problem is a **server configuration** issue, like an overzealous `mod_security` configuration preventing all urls containing "`url=http://`" from being successfully returned.
+Most of the time, the problem is a **server configuration** issue, like an overzealous `mod_security` configuration preventing all urls containing `url=http://` from being successfully returned.
 
 Manually check what kind of result the Ajax URL returns (either type the full URL in your browser, or use the excellent plugin Firebug for Firefox) and nag your server admin about it. You may also find very valuable information in the server error log.
 
