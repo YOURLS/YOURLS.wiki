@@ -2,7 +2,7 @@
 
 This page explains how to make your code ready for translators to create translation files in their language. If you need to learn the basics on translating, also check [[YOURLS-in-your-language]].
 
-# i18n ?!
+# i18n?!
 
 `i18n` is a abbreviation for internationalization, or the process of making code ready for translation. It is called "i18n" because there are 18 letters between the i and the n. In our YOURLS case, it means marking strings which should be translated in a special way. 
 
@@ -68,22 +68,22 @@ This would tell YOURLS to look for translation files inside the `translations` d
 
 YOURLS i18n functions are located in `includes/functions-i18n.php`. The main functions are:
 
-* **`yourls__( $string, $domain )`**  
+* `yourls__( $string, $domain )`  
 Return a translated string
 
-* **`yourls_e( $string, $domain )`**  
+* `yourls_e( $string, $domain )`  
 Echo a translated string
 
-* **`yourls_n( $single, $plural, $number, $domain )`**  
+* `yourls_n( $single, $plural, $number, $domain )`  
 Return the plural or single form based on the amount. Example:  
 `$msg = yourls_n( '1 tooth', '%s teeth', $number, 'funny-redirection' );`  
 
-Escaping functions :
+Escaping functions:
 
-* **`yourls_esc_html__( $string, $domain )`**  
+* `yourls_esc_html__( $string, $domain )`  
 Retrieves the translation of $string and escapes it for safe use in HTML output
 
-* **`yourls_esc_attr__( $string, $domain )`**  
+* `yourls_esc_attr__( $string, $domain )`  
 Return a translated string, escaped for a use in an attribute (like `title=""`)
 
 There are also the corresponding `xxxx_e()` function to echo instead of return.
@@ -98,7 +98,7 @@ Translatable strings cannot contain dynamic content. For instance,
 
 During the parsing of your code to generate PO files, the PO generator will mark `"We have $count short URL"` as translatable. However in the application `yourls_e()` will be called with an argument like `"We have 1337 short URL"`: YOURLS won't find a suitable translation of this string and will return it untranslated.
 
-The solution is to use functions [printf()](http://php.net/printf) (to echo) and [sprintf()](http://php.net/sprintf) (to return).
+The solution is to use functions [`printf()`](http://php.net/printf) (to echo) and [`sprintf()`](http://php.net/sprintf) (to return).
 
 Here is what the right solution of the short URL count problem will look like: 
 ```php
@@ -126,11 +126,11 @@ Once all your code is ready for translation, generate a POT file. You'll need to
 
 ![poedit keywords](https://raw.github.com/yourls/yourls.pot/screenshots/poedit-strings.png)
 
-Configure also the parser to include comments for translators. In Poedit: File, Preferences, Parsers, PHP : edit and in the `Parser command` add parameter `--add-comments=/`
+Configure also the parser to include comments for translators. In PoEdit: File, Preferences, Parsers, PHP: edit and in the `Parser command` add parameter `--add-comments=/`
 
-You'll find plenty of guides on the net to show you how to use Poedit. Also check the official [YOURLS.pot](https://github.com/YOURLS/YOURLS.pot)
+You'll find plenty of guides on the net to show you how to use PoEdit. Also check the official [YOURLS.pot](https://github.com/YOURLS/YOURLS.pot)
 
-# Get a few translators to work !
+# Get a few translators to work!
 
 Your work is now ready to be translated. Ask a few Japanese / Brazilian / Czech friends to create translation files, and ship your code with all these translation files :)
 
