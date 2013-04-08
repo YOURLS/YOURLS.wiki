@@ -1,5 +1,5 @@
 # List of known YOURLS plugins
-Skip: [0-9](#0-9)-[A](#A)-[B](#B)-[C](#C)-[D](#D)-[E](#E)-[F](#F)-[G](#G)-[H](#H)-[I](#I)-[J](#J)-[K](#K)-[L](#L)-[M](#M)-[N](#N)-[O](#O)-[P](#P)-[Q](#Q)-[R](#R)-[S](#S)-[T](#T)-[U](#U)-[V](#V)-[W](#W)-[X](#X)-[Y](#Y)-[Z](#Z)
+**Skip**: [0-9](#0-9)-[A](#A)-[B](#B)-[C](#C)-[D](#D)-[E](#E)-[F](#F)-[G](#G)-[H](#H)-[I](#I)-[J](#J)-[K](#K)-[L](#L)-[M](#M)-[N](#N)-[O](#O)-[P](#P)-[Q](#Q)-[R](#R)-[S](#S)-[T](#T)-[U](#U)-[V](#V)-[W](#W)-[X](#X)-[Y](#Y)-[Z](#Z)
 
 This page will list known YOURLS plugins (till there are too many and this become impractical).
 
@@ -19,8 +19,8 @@ Note that being listed here does not guarantee that the plugin is approved, its 
 
 You made a plugin? Awesome news! Getting your plugin listed here is easy:
 
-1. First, get your plugin hosted somewhere. Prefer more established platforms such as Google Code or Github rather than a pastebin clone.  
-2. Your plugin should be announced where users can post comments, submit bug reports and give feedback. If you have your own blog, that's perfect. A Github page is very fine too.  
+1. First, get your plugin hosted somewhere. Your blog is fine. A source controlled environment such as Google Code or Github is excellent. Tip: fork [this repository](https://github.com/YOURLS/plugin-sample) to create your plugin repository in seconds.  
+2. Your plugin should be announced/hosted where users can post comments, submit bug reports and give feedback.  
 3. Last part: once step 1 and 2 are completed, ask Ozh to get listed here. The safest way is to send an email to `ozh at ozh dot org`  
 
 # Related resources
@@ -31,6 +31,8 @@ You made a plugin? Awesome news! Getting your plugin listed here is easy:
 # Again
 
 **This page is not meant to file plugin requests or suggestions**. For plugin requests see wiki page [[Possible With A Plugin]]
+
+**Skip**: [0-9](#0-9)-[A](#A)-[B](#B)-[C](#C)-[D](#D)-[E](#E)-[F](#F)-[G](#G)-[H](#H)-[I](#I)-[J](#J)-[K](#K)-[L](#L)-[M](#M)-[N](#N)-[O](#O)-[P](#P)-[Q](#Q)-[R](#R)-[S](#S)-[T](#T)-[U](#U)-[V](#V)-[W](#W)-[X](#X)-[Y](#Y)-[Z](#Z)
 
 ## *<font color="#aaa">0-9</font>*
 
@@ -258,3 +260,5 @@ Avoid spam links with Virustotal
 ## *<font color="#aaa">Y</font>*
 
 ## *<font color="#aaa">Z</font>*
+
+**Skip**: [0-9](#0-9)-[A](#A)-[B](#B)-[C](#C)-[D](#D)-[E](#E)-[F](#F)-[G](#G)-[H](#H)-[I](#I)-[J](#J)-[K](#K)-[L](#L)-[M](#M)-[N](#N)-[O](#O)-[P](#P)-[Q](#Q)-[R](#R)-[S](#S)-[T](#T)-[U](#U)-[V](#V)-[W](#W)-[X](#X)-[Y](#Y)-[Z](#Z)
