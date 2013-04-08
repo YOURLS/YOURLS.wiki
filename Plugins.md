@@ -158,6 +158,8 @@ First we need to create the plugin directory and file:
 1. in `user/plugins/` create a new directory, named for instance `my_first_plugin`
 1. create a new empty file named `plugin.php`
 
+**ProTip**: On Github, fork this skeleton repository to get yours in seconds: https://github.com/YOURLS/plugin-sample
+
 In this empty `plugin.php` paste the following code:
 ```php
 <?php
