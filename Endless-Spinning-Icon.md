@@ -4,7 +4,7 @@ Cannot add or edit links? Read this.
 
 # Symptoms
 
-You've installed YOURLS, everything went fine and looks functional. However, when you try to shorten a new link, the "Shorten" button get a little spinning icon forever [[images/loading.gif]] and nothing actually happens.
+You've installed YOURLS, everything went fine and looks functional. However, when you try to shorten a new link, the "Shorten" button get a little spinning icon forever [[https://raw.github.com/YOURLS/YOURLS/master/images/loading.gif]] and nothing actually happens.
 
 # Problem
 
