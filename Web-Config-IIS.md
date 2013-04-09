@@ -7,7 +7,7 @@ If your YOURLS installation is on a IIS machine you have to create a `web.config
 
 # Case: YOURLS installed on root
 
-If YOURLS root URL is http://yoursite/, the `web.config` file in the root directory must be like:
+If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root directory must be like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -67,6 +67,6 @@ Add this before the YOURLS rule block in your `web.config` file, replacing `your
 </rule>
 ```
 
-This directive **MAY or MAY NOT work on your host** (ie `http://sho.rt/stuff` might work fine and `http://www.sho.rt/stuff` might not). If it doesn't work, simply stick to one domain, either with or without www. There is no real support for both www and non-www domain setup.
+This directive **MAY or MAY NOT work on your host** (ie `http://sho.rt/stuff` might work fine and `http://www.sho.rt/stuff` might not). If it doesn't work, simply stick to one domain, either with or without `www`. There is no real support for both `www` and non-www domain setup.
 
-(This is unlikely to get improved, to be honest. I don't get why people insist on adding 4 extra characters ("www.") to their URL *shortener*...)
+(This is unlikely to get improved, to be honest. I don't get why people insist on adding 4 extra characters (`www.`) to their URL *shortener*...)
