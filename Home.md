@@ -37,7 +37,7 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
   * [[Plugin = Preview URL]] — Preview long URLs before you're redirected
   * [[Plugin = Public Prefix & Shorten]] — Redirect "Prefix n' Shorten" to public interface 
   * [[Plugin = QRCode ShortURL]] — Add `.qr` to a short url to display its QR Code 
-  * [[Plugin = Random Keywords]] — Generate short URLs with random keyword (http://sho.rt/h3LL0) instead of sequential ones 
+  * [[Plugin = Random Keywords]] — Generate short URLs with random keyword (`http://sho.rt/h3LL0`) instead of sequential ones 
   * [[Plugin = Share Tumblr]] — Add a "Share with Tumblr" link
  
 ## For developpers
