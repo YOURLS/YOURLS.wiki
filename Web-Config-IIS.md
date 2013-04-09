@@ -31,7 +31,7 @@ If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root dire
 
 # Case: YOURLS installed in subdirectory
 
-If YOURLS root URL is http://yoursite/somedir/, the `web.config` file in this subdirectory must be like:
+If YOURLS root URL is `http://yoursite/somedir/`, the `web.config` file in this subdirectory must be like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
