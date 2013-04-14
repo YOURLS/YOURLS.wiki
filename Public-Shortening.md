@@ -27,9 +27,10 @@ To **globally** enforce a custom set of allowed protocols and blacklist all othe
 ```php
 $yourls_allowedprotocols = array( 'http://', 'https://', 'facetime://' );
 ```
+
 ### Depending on the user and context
 
-To contextually enforce depending on the user (trusted / logged in or not), use a plugin such as:
+To contextually enforce depending on the user (logged in or not), use a plugin such as [Custom Protocols](https://github.com/YOURLS/custom-protocol)
 
 ## Performance
 
