@@ -86,4 +86,3 @@ Don't hardcode any path or URL, there are functions for this, such as `dirname()
 
 - [WordPress Coding Standard](http://codex.wordpress.org/WordPress_Coding_Standards) is the inspiration for this page
 - [Make Clean and Readable Sources — Why and How](http://planetozh.com/blog/articles/make-clean-and-readable-sources-why-and-how/) is an article I wrote after reviewing several WordPress plugins
-

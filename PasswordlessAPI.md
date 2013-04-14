@@ -44,4 +44,3 @@ To modify this duration, add the following to your `config.php`:
 # Reset your secret signature token
 
 If for some reason you need to reset your signature (ie to generate a new one while making previous signature inoperative), simply modify the `YOURLS_COOKIEKEY` constant in your `config.php`
-

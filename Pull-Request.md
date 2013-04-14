@@ -60,4 +60,3 @@ Are you considering sending a Pull Request? You may make my day. But please read
 
 10. [Open a Pull Request](https://help.github.com/articles/using-pull-requests/)
     with a clear title and description.
-

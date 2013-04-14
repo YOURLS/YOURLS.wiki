@@ -38,4 +38,3 @@ There are things that would greatly or nicely improve YOURLS. When is still unde
 - Archiving hit logs by day/month/year to save DB space (needs cron support I guess) (#372)
 - OAuth, possibly in a core plugin. See http://dev.bitly.com/authentication.html
 - Exporter / Importer (from awe.sm, bitly, less, zipsme...)
-

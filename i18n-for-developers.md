@@ -133,6 +133,3 @@ You'll find plenty of guides on the net to show you how to use PoEdit. Also chec
 # Get a few translators to work!
 
 Your work is now ready to be translated. Ask a few Japanese / Brazilian / Czech friends to create translation files, and ship your code with all these translation files :)
-
-
-

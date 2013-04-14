@@ -43,4 +43,3 @@ Not complying to these rules will get your issue closed with harsh comments :)
 >
 > Any other information relevant to the issue: YOURLS version, web server,
 > PHP, OS, browser if applicable, etc...
-
