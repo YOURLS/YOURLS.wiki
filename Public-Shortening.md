@@ -20,7 +20,14 @@ Also, read this: http://blog.yourls.org/2013/03/getting-spam-links-in-yourls-rea
 
 Out of the box, YOURLS 1.6+ allows URLs with common protocols such as `ftp://`, `mailto:`, `ssh://` or `facetime://`. This is neat if you trust users, this is most likely unwanted if anyone can shorten links.
 
-To globally enforce a custom set of allowed protocols, just add the following at the end of your `config.php`:
+### Global
+
+To **globally** enforce a custom set of allowed protocols and blacklist all others, just add the following at the end of your `config.php`:
+
+```php
+$yourls_allowedprotocols = array( 'http://', 'https://', 'facetime://' );
+```
+### Depending on the user and context
 
 To contextually enforce depending on the user (trusted / logged in or not), use a plugin such as:
 
