@@ -39,4 +39,6 @@ There are things that would greatly or nicely improve YOURLS. When is still unde
 - OAuth, possibly in a core plugin. See http://dev.bitly.com/authentication.html
 - Exporter / Importer (from awe.sm, bitly, less, zipsme...)
 - Unit tests?
+- Option management. No more `config.php` editing at all.
+- Proper time zone management. See Issue #1344 and Issue #1321.
 
