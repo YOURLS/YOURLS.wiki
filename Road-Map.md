@@ -25,7 +25,7 @@ Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md)
 
 # Stuff that should be worked on
 
-There are things that would greatly or nicely improve YOURLS. When is still undecided, but at any time if you feel like working on one of them, please get in touch :)
+There are things that would greatly or nicely improve YOURLS. When is still undecided, but at any time if you feel like working on one of them, please get in touch :) See [CONTRIBUTING](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md).
 
 - A more sophisticated stat Dashboard
 - Theme support (#1234)
@@ -38,3 +38,5 @@ There are things that would greatly or nicely improve YOURLS. When is still unde
 - Archiving hit logs by day/month/year to save DB space (needs cron support I guess) (#372)
 - OAuth, possibly in a core plugin. See http://dev.bitly.com/authentication.html
 - Exporter / Importer (from awe.sm, bitly, less, zipsme...)
+- Unit tests?
+
