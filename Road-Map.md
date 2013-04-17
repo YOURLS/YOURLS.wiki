@@ -8,11 +8,6 @@ More or less planned features. No, there's no ETA.
 
 Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md).
 
-# Version 1.6
-
-- Localization
-- Custom API actions
-
 # Version 1.8
 
 - New design & interface
