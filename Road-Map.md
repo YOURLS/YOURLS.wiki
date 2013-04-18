@@ -22,6 +22,7 @@ Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md)
 
 There are things that would greatly or nicely improve YOURLS. When is still undecided, but at any time if you feel like working on one of them, please get in touch :) See [CONTRIBUTING](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md).
 
+- Use PDO or `mysqli_` functions (see #1348)
 - A more sophisticated stat Dashboard
 - Theme support (#1234)
 - Related: an enqueue/dequeue API for JS & CSS files like in WP
