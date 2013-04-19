@@ -20,7 +20,11 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    Vague statements ( _"it makes an error"_ ) are useless and will probably get
    your issue closed without particular kindness. A good bug report must not leave others needing
    to chase you up for more information.
-7. **Use understandable English**.  
+7. **Isolate the problem**.  
+   Isolate the problem as much as you can, reduce to the bare minimum required to reproduce the issue.
+   Don't describe a general situation that doesn't work as expected and just count on us to pin
+   point the problem. 
+8. **Use understandable English**.  
    This project gathers people from all over the world, and that
    is awesome. We know that not everyone writes and read English fluently, but that is the only
    way to have all these people collaborate. If you're not comfortable with writing English, please
