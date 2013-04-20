@@ -1,4 +1,4 @@
-You want to submit a bug report? Neat! Good bug reports help make YOURLS better. But please read and follow these rules before you proceed.
+You want to submit a bug report? Neat! Good bug reports help make YOURLS better. Please <font color="AA0000">read and follow these **rules**</font> before you proceed.
 
 # Rules for bug reports:
 
