@@ -4,17 +4,21 @@ _This page is a draft_.
 
 ## Public Interface
 
-Provided sample. Customize. Examples.
+Want to run your own little *bitly*? You need what is called a **public interface** along with your **private** YOURLS install. Make sure you read [[Private Or Public]] first.
+
+A sample public interface is provided, named `sample-public-front-page.txt`. Rename it as a `.php` file and customize it to suit your needs.
+
+You will find examples and inspiration in the **More / Showcase** section of the `readme.html`
 
 ## Public API
 
-Provided sample. Attention if custom API actions.
+Similarly, you can run a public API with a private install. There is also a sample file provided, named `sample-public-api.txt`.
 
 ## Spam
 
-You'll have spam. Install anti spam plugins. See [[Plugin List]]
+If you run a public interface, you'll have spam. If you're not prepared, your webhost will not like it and eventually shut your account down.
 
-Also, read this: http://blog.yourls.org/2013/03/getting-spam-links-in-yourls-read-this/
+Install anti spam plugins. See the [[Plugin List]]. Also, read this [blog post](http://blog.yourls.org/2013/03/getting-spam-links-in-yourls-read-this/).
 
 ## Protocols
 
@@ -34,9 +38,8 @@ To contextually enforce depending on the user (logged in or not), use a plugin s
 
 ## Performance
 
-Often asked: what kind of server do I need. Short answer: depends on traffic & usage
+Often asked is the question about the kind of webhost and server you need to run your public interface. There is no short answer: it completely depends on traffic & usage you expect.
 
-- shortening = XX read queries & YY write queries
-- redirection = ZZ read queries & NN write queries
+YOURLS itself isn't much of a resource eater. The CPU load is virtually null and a redirection costs nothing. There's only a small SQL cost: each redirection generates 2 `read` queries and 2 `write` queries. Use these numbers to estimate what your web hosting is capable of.
 
-Reduce queries with no logging, cache plugins.
+If you need further tweaking, you can install cache plugins or disable the logging.
