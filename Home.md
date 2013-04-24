@@ -12,6 +12,7 @@ There's the `readme.html` that comes with every install and is always available 
 * [[PasswordlessAPI]] — Secure and passwordless API requests
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
+* [[Public Shortening]] — Want to run you own little bitly? Read this.
 * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
 Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides.
@@ -19,6 +20,7 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
 ## Support & trouble shooting
 
 * [[Support Requests]] — Not with Twitter.
+* [[Bug Report]] — If you want to report a bug, you must read this.
 * [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
 * [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
 
@@ -44,11 +46,13 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
 
 * [[Plugins]] — How to make plugins, the plugin API
 * [plugin-sample](https://github.com/YOURLS/plugin-sample) — A skeleton repository to help you create yours in seconds
+* [Hook list](http://yourls.org/hooklist.php) — Up-to-date list of all actions and filters in YOURLS
 * [[RSS.php]] — Sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]] — Get your code ready for translations
 * [[Coding Standards]] — YOURLS Coding Standards or your patch won't make it
 * [[Database Structure]] — DB schema for YOURLS 1.6 
 * [[Road Map]] — More or less planned features. No, there's no ETA.
+* [YOURLS XRef](http://yourls.org/xref/) — Cross reference documentation
 
 ## For everyone :-)
 
