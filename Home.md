@@ -7,6 +7,7 @@ There's the `readme.html` that comes with every install and is always available 
 
 ### More documentation:
 
+* [[Install From Git]] — How to quickly get an installation with Git commands
 * [[.htaccess]] — What your `.htaccess` file should look like
 * [[Web Config IIS]] — What your `web.config` file should look like
 * [[PasswordlessAPI]] — Secure and passwordless API requests
