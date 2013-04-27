@@ -34,13 +34,13 @@ You made a plugin? Awesome news! Getting your plugin listed here is easy:
 
 **Skip**: [0-9](Plugin-List#0-9) | [A](Plugin-List#a) | [B](Plugin-List#b) | [C](Plugin-List#c) | [D](Plugin-List#d) | [E](Plugin-List#e) | [F](Plugin-List#f) | [G](Plugin-List#g) | [H](Plugin-List#h) | [I](Plugin-List#i) | [J](Plugin-List#j) | [K](Plugin-List#k) | [L](Plugin-List#l) | [M](Plugin-List#m) | [N](Plugin-List#n) | [O](Plugin-List#o) | [P](Plugin-List#p) | [Q](Plugin-List#q) | [R](Plugin-List#r) | [S](Plugin-List#s) | [T](Plugin-List#t) | [U](Plugin-List#u) | [V](Plugin-List#v) | [W](Plugin-List#w) | [X](Plugin-List#x) | [Y](Plugin-List#y) | [Z](Plugin-List#z)
 
-## <i color="#aaa">0-9</i>
+## *<font color="#aaa">0-9</font>*
 
 ### [302-Instead](https://github.com/EpicPilgrim/302-instead)
 Send a 302 (temporary) redirect instead of 301 (permanent), for sites where shortlinks may change
 
 
-## <i color="#aaa">A</i>
+## *<font color="#aaa">A</font>*
 
 ### [Abuse Desk for YOURLS](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 A Google Safe Browsing implementation for YOURLS to avoid spam links
@@ -60,7 +60,7 @@ Add support for APC to reduce MySQL queries
 ### [Auth Manager](https://code.google.com/p/yourls-authmgr-plugin/)
 Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
 
-## <i color="#aaa">B</i>
+## *<font color="#aaa">B</font>*
 
 ### [Blacklist Domains](https://github.com/apelly/YourlsBlacklistDomains)
 A simple plugin to blacklist domains from shortening URLs
@@ -68,7 +68,7 @@ A simple plugin to blacklist domains from shortening URLs
 ### [Blacklist IPs](https://github.com/LudoBoggio/YourlsBlacklistIPs)
 A simple plugin to blacklist IPs from shortening URLs
 
-## <i color="#aaa">C</i>
+## *<font color="#aaa">C</font>*
 
 ### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
 Serve stat pages (http://sho.rt/blah+) from cache
@@ -94,7 +94,7 @@ A plugin to resolve concurrency issues with the API as described in Issue 765.
 ### [Conditional Toolbar](http://blog.yourls.org/2011/03/yourls-plugin-example-conditional-toolbar/)[[images/ozh.png]]
 A plugin to conditionally enable the toolbar: http://sho.rt/blah for normal redirect, http://sho.rt/tb/blah for a toolbar
 
-## <i color="#aaa">D</i>
+## *<font color="#aaa">D</font>*
 
 ### [DNSBL](https://github.com/Diftraku/yourls_dnsbl/)
 Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if any malicious activity has been detected.
@@ -108,9 +108,9 @@ Ignore bot hits in your stats (both click count as seen in the main admin page a
 ### [Don't Track Admin Clicks](https://github.com/dgw/yourls-dont-track-admins)
 Don't count clicks on short URL if user is logged in
 
-## <i color="#aaa">E</i>
+## *<font color="#aaa">E</font>*
 
-## <i color="#aaa">F</i>
+## *<font color="#aaa">F</font>*
 
 ### [Fishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 Prevent spam links using Fishtank's API
@@ -118,7 +118,7 @@ Prevent spam links using Fishtank's API
 ### [Force Lowercase](https://github.com/YOURLS/force-lowercase)[[images/ozh.png]]
 Force lowercase so http://sho.rt/ABC == http://sho.rt/abc
 
-## <i color="#aaa">G</i>
+## *<font color="#aaa">G</font>*
 
 ### [YOURLS Gitweb](http://octo.it/yourls-gitweb/)
 Automatically redirect to a Gitweb installation, if the provided keyword identifies a Git object
@@ -129,12 +129,12 @@ Add your Google Analytics tags to admin and stat pages
 ### [Google Analytics Link Tagging](http://www.seodenver.com/add-google-analytics-link-tagging-yourls/)
 Add GA tags (utm_source and others) to your shortened links
 
-## <i color="#aaa">H</i>
+## *<font color="#aaa">H</font>*
 
 ### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
-## <i color="#aaa">I</i>
+## *<font color="#aaa">I</font>*
 
 ### [Identi.ca for YOURLS](http://blog.yourls.org/2011/04/yourls-identi-ca-and-tumblr-plugins/)
 Share YOURLS links via identi.ca
@@ -148,13 +148,13 @@ A plugin to import and export YOURLS URL
 ### [iOS URL](https://github.com/suculent/yourls-ios-url-schemes-plugin)
 Adds support for URLs starting with `itms-apps://` and `itms-services://`
 
-## <i color="#aaa">J</i>
+## *<font color="#aaa">J</font>*
 
-## <i color="#aaa">K</i>
+## *<font color="#aaa">K</font>*
 
-## <i color="#aaa">L</i>
+## *<font color="#aaa">L</font>*
 
-## <i color="#aaa">M</i>
+## *<font color="#aaa">M</font>*
 
 ### [[Mass Remove Link|Plugin-=-Mass-Remove-Link]][[images/ozh.png]]
 Remove several links at once. Select by date, date range, IP or URL matching.
@@ -162,11 +162,11 @@ Remove several links at once. Select by date, date range, IP or URL matching.
 ### [Multi User](http://www.matbra.com/en/code/multi-user-yourls-plugin/)
 Add support for multiple users
 
-## <i color="#aaa">N</i>
+## *<font color="#aaa">N</font>*
 
-## <i color="#aaa">O</i>
+## *<font color="#aaa">O</font>*
 
-## <i color="#aaa">P</i>
+## *<font color="#aaa">P</font>*
 
 ### [Piwik Stats](http://code.google.com/p/yourls/issues/detail?id=661)
 Integrate statistics with Piwik
@@ -189,7 +189,7 @@ Redirect `http://sho.rt/http://someurl.com/` to a public interface instead of th
 ### [YOURLS Pseudonymize](https://github.com/ubicoo/yourls-pseudonymize)
 This plugin "pseudonymizes" the IP addresses so that it is in line with the German privacy laws (the last 2 segments/bytes of a visitor's IP address are removed)
 
-## <i color="#aaa">Q</i>
+## *<font color="#aaa">Q</font>*
 
 ### [[QRCode|Plugin-=-QRCode-ShortURL]][[images/ozh.png]]
 Add ".qr" to short URLs to display the shorturl's QR code
@@ -207,7 +207,7 @@ Another QR Code plugin. Get the QR code by simply clicking on a button in the Ad
 Forward the query string on short link to long URL (eg http://sho.rt/kk?a=1 to http://very.long.url/somepage/?a=1)
 
 
-## <i color="#aaa">R</i>
+## *<font color="#aaa">R</font>*
 
 ### [[Random Keywords|Plugin-=-Random-Keywords]][[images/ozh.png]]
 Assign random keywords to shorturls, like bitly (ie http://sho.rt/hJudjK)
@@ -215,7 +215,7 @@ Assign random keywords to shorturls, like bitly (ie http://sho.rt/hJudjK)
 ### [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function)
 Remove the Share button and box that toggles the sharing options on the Admin page
 
-## <i color="#aaa">S</i>
+## *<font color="#aaa">S</font>*
 
 ### [YOURLS Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
 Adds a username to each created URL, and filters the admin interface.
@@ -238,7 +238,7 @@ A fork of the official sample toolbar plugin, with alternative display for Youtu
 ### [Swap Short URL](https://github.com/ggwarpig/Yourls-Swap-Short-Url)
 A plugin to have http://sho.rt/blah while having YOURLS installed in http://sho.rt/yourls/
 
-## <i color="#aaa">T</i>
+## *<font color="#aaa">T</font>*
 
 ### [Tuber](http://williamscastillo.com/code/yourls/tuber/)
 Show the videos that you bookmark in their own page instead of redirecting to the video page. Works with Youtube, Vimeo, Blip.tv and DailyMotion. 
@@ -246,19 +246,19 @@ Show the videos that you bookmark in their own page instead of redirecting to th
 ### [Typer, a yourls prank plugin](https://github.com/koma5/typer)
 Add an underscore * to your shortlink and the user will be shown a page where they have to type the shortlink themselves.
 
-## <i color="#aaa">U</i>
+## *<font color="#aaa">U</font>*
 
-## <i color="#aaa">V</i>
+## *<font color="#aaa">V</font>*
 
 ### [Virustotal for YOURLS](http://pastie.org/1833229)
 Avoid spam links with Virustotal
 
-## <i color="#aaa">W</i>
+## *<font color="#aaa">W</font>*
 
-## <i color="#aaa">X</i>
+## *<font color="#aaa">X</font>*
 
-## <i color="#aaa">Y</i>
+## *<font color="#aaa">Y</font>*
 
-## <i color="#aaa">Z</i>
+## *<font color="#aaa">Z</font>*
 
 **Skip**: [0-9](Plugin-List#0-9) | [A](Plugin-List#a) | [B](Plugin-List#b) | [C](Plugin-List#c) | [D](Plugin-List#d) | [E](Plugin-List#e) | [F](Plugin-List#f) | [G](Plugin-List#g) | [H](Plugin-List#h) | [I](Plugin-List#i) | [J](Plugin-List#j) | [K](Plugin-List#k) | [L](Plugin-List#l) | [M](Plugin-List#m) | [N](Plugin-List#n) | [O](Plugin-List#o) | [P](Plugin-List#p) | [Q](Plugin-List#q) | [R](Plugin-List#r) | [S](Plugin-List#s) | [T](Plugin-List#t) | [U](Plugin-List#u) | [V](Plugin-List#v) | [W](Plugin-List#w) | [X](Plugin-List#x) | [Y](Plugin-List#y) | [Z](Plugin-List#z)
