@@ -77,7 +77,10 @@ Serve stat pages (http://sho.rt/blah+) from cache
 Enable authentication through a CAS server
 
 ### [Case Insensitive](https://github.com/seandrickson/YOURLS-Case-Insensitive/)
-Makes all keywords case insensitive (creates all keywords and calls all keywords lowercase)
+Makes all keywords case insensitive (creates and calls all keywords lowercase)
+
+### [Case Insensitive](http://code.google.com/p/yourls-case-insensitive/)
+Make YOURLS case insensitive: if you create `http://sho.rt/MyLink`, then variations like `mylink` or `MYLINK` will redirect to the same URL.
 
 ### [Change Error Messages](http://code.google.com/p/yourls-change-error-messages/)
 Changes the error message when a keyword or URL already exists and displays the long URL.
