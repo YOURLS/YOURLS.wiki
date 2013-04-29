@@ -226,6 +226,9 @@ Add a form to upload files and share them using your YOURLS setup.
 ### [[Share with Tumblr|Plugin-=-Share-Tumblr]][[images/ozh.png]]
 In the Quick Share box, add a one-click share to Tumblr link.
 
+### [Shibboleth](https://github.com/fuero/yourls-shibboleth)
+Enable authentication with Shibboleth
+
 ### [YOURLS SimpleDB Clickqueue](https://github.com/ianbarber/Yourls-SimpleDB-Clickqueue)
 Queue clicks to Amazon SimpleDB before processing. This allows using a regular MySQL store even in the face of a high frequency of writes, without concern of connection limit overflow. Clicks are inserted later into the database via an import job.
 
