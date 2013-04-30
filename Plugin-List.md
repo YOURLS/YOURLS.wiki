@@ -212,7 +212,6 @@ Another QR Code plugin. Get the QR code by simply clicking on a button in the Ad
 ### [QueryString Forward](https://github.com/llonchj/yourls_plugins)
 Forward the query string on short link to long URL (eg http://sho.rt/kk?a=1 to http://very.long.url/somepage/?a=1)
 
-
 ## *<font color="#aaa">R</font>*
 
 ### [[Random Keywords|Plugin-=-Random-Keywords]][[images/ozh.png]]
@@ -234,6 +233,9 @@ In the Quick Share box, add a one-click share to Tumblr link.
 
 ### [Shibboleth](https://github.com/fuero/yourls-shibboleth)
 Enable authentication with Shibboleth
+
+### [Show Git Branch](https://github.com/ozh/show-git-branch)
+Using YOURLS on a dev box under Git? Show the current branch in page footer.
 
 ### [YOURLS SimpleDB Clickqueue](https://github.com/ianbarber/Yourls-SimpleDB-Clickqueue)
 Queue clicks to Amazon SimpleDB before processing. This allows using a regular MySQL store even in the face of a high frequency of writes, without concern of connection limit overflow. Clicks are inserted later into the database via an import job.
