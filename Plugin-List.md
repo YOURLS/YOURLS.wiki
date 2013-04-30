@@ -115,6 +115,9 @@ Don't count clicks on short URL if user is logged in
 
 ## *<font color="#aaa">F</font>*
 
+### [Fallback URL](http://diegopeinador.blogspot.fr/2013/04/fallback-url-simple-plugin-for-yourls.html)
+Redirect to a custom URL when the short URL does not exist
+
 ### [Fishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 Prevent spam links using Fishtank's API
 
