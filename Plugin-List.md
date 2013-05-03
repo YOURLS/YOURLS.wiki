@@ -99,6 +99,9 @@ A plugin to conditionally enable the toolbar: http://sho.rt/blah for normal redi
 
 ## *<font color="#aaa">D</font>*
 
+### [Disable JSONP](https://github.com/seandrickson/YOURLS-Disable-JSONP)
+Disables JSONP access for the YOURLS API.
+
 ### [DNSBL](https://github.com/Diftraku/yourls_dnsbl/)
 Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if any malicious activity has been detected.
 
