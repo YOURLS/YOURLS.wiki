@@ -51,6 +51,7 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
 * [[RSS.php]] — Sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]] — Get your code ready for translations
 * [[Coding Standards]] — YOURLS Coding Standards or your patch won't make it
+* [[Pull Requests]] — Read this before you start coding to improve YOURLS
 * [[Database Structure]] — DB schema for YOURLS 1.6 
 * [[Road Map]] — More or less planned features. No, there's no ETA.
 * [YOURLS XRef](http://yourls.org/xref/) — Cross reference documentation
