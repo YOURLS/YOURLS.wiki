@@ -4,7 +4,7 @@ In `config.php`, the variable `$yourls_user_passwords` shall contain an array of
 
 # Using plain text passwords
 
-Save your config file with an array of simple key=>value associations like the followings:
+Save your config file with an array of simple `key => value` associations like the followings:
 
 One login/password:
 ```php
@@ -41,7 +41,7 @@ $encrypted = 'md5:' . $salt . ':' . md5( $salt . $password ) // example: md5:716
 
 You can simply use the [YOURLS salted hash generator](http://yourls.org/md5).
 
-The key=>value associations with encrypted passwords shall now look like the following:
+The `key => value` associations with encrypted passwords shall now look like the following:
 
 ```php
 <?php
