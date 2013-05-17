@@ -7,7 +7,7 @@ This script will list the 20 latest links added, in an RSS fashion.
 ```php
 <?php
 /*
- * RSS Script File for YOURLS 1.5+ - v 1.1
+ * RSS Script File for YOURLS 1.5+ - v 1.2
  * Put this file in your YOURLS root directory
  * If you want it to be public, remove the line
  * with yourls_maybe_require_auth();
@@ -32,7 +32,7 @@ echo '<?'.'xml version="1.0" encoding="UTF-8" ?>';
 <language>en</language>
 <?php foreach( $items['links'] as $item ) { ?>
 <item>
-	<title><?php echo $item['title']; ?></title>
+	<title><?php echo echo yourls_esc_html( $item['title'] ); ?></title>
 	<description><?php echo htmlentities( $item['url'] ); ?></description>
 	<pubDate><?php echo date('D, d M Y H:i:s O', strtotime($item['timestamp']) ); ?></pubDate>  
 	<link><?php echo $item['shorturl']; ?></link>  
