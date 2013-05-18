@@ -20,7 +20,7 @@ If translation files for your language are available:
 1. In `config.php` add or edit the following line: `define( 'YOURLS_LANG', 'fr_FR' );`
 1. In directory `user/languages`, drop the two files `fr_FR.po` et `fr_FR.mo`
 
-Of course, replace `fr_Fr` with the appropriate language code.
+Of course, replace `fr_FR` with the appropriate language code.
 
 # Translate YOURLS
 
