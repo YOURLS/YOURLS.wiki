@@ -116,6 +116,9 @@ Don't count clicks on short URL if user is logged in
 
 ## *<font color="#aaa">E</font>*
 
+### [Edition Logger](https://github.com/esuarezsantana/yourls-edition-logger)
+Logs to a file every url insertion, deletion, or modification, to provide traceability of users' actions allowing an open edition policy.
+
 ## *<font color="#aaa">F</font>*
 
 ### [Fallback URL](http://diegopeinador.blogspot.fr/2013/04/fallback-url-simple-plugin-for-yourls.html)
