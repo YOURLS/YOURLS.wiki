@@ -98,8 +98,8 @@ yourls_add_action( 'pre_redirect', 'warning_redirection' );
 
 // Our custom function that will be triggered when the event occurs
 function warning_redirection( $args ) {
-	$url = $args[0](YOURLS_ROOT]/user/plugins`,);
-	$code = $args[// Print the message
+	$url = $args[0];
+	$code = $args[1];
 	echo "<p>This is a redirection page to: $url</p>";
 	echo "<p>Click <a href='$url'>here</a> to proceed</p>";
 	
