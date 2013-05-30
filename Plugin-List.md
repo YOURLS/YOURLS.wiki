@@ -57,7 +57,7 @@ Merciless antispam plugin using the 3 major domain blacklists
 ### [YOURLS APC Cache](http://blog.yourls.org/2011/06/yourls-apc-cache-plugin/)
 Add support for APC to reduce MySQL queries
 
-### [Auth Manager](https://code.google.com/p/yourls-authmgr-plugin/)
+### [Auth Manager](https://github.com/nicwaller/yourls-authmgr-plugin)
 Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
 
 ## *<font color="#aaa">B</font>*
@@ -73,7 +73,7 @@ A simple plugin to blacklist IPs from shortening URLs
 ### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
 Serve stat pages (http://sho.rt/blah+) from cache
 
-### [CAS Plugin](http://code.google.com/p/yourls-cas-plugin/)
+### [CAS Plugin](https://github.com/nicwaller/yourls-cas-plugin)
 Enable authentication through a CAS server
 
 ### [Case Insensitive](https://github.com/seandrickson/YOURLS-Case-Insensitive/)
@@ -105,7 +105,7 @@ Disables JSONP access for the YOURLS API.
 ### [DNSBL](https://github.com/Diftraku/yourls_dnsbl/)
 Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if any malicious activity has been detected.
 
-### [Domain Limit](http://code.google.com/p/yourls-domainlimit-plugin/)
+### [Domain Limit](https://github.com/nicwaller/yourls-domainlimit-plugin)
 Limit the domains that users can create shortlinks to
 
 ### [[Dont Log Bots|Plugin-=-Dont-Log-Bots]][[images/ozh.png]]
