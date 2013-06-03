@@ -5,8 +5,9 @@ Welcome to the YOURLS wiki.
 There's the `readme.html` that comes with every install and is always available at [yourls.org](http://yourls.org/).   
 **Don't overlook it**, it's full of what you need to install, configure and troubleshoot your install.
 
-### More documentation:
+### Basis
 
+* [[Requirements]] — Minimal configuration to run YOURLS
 * [[Install From Git]] — How to quickly get an installation with Git commands
 * [[.htaccess]] — What your `.htaccess` file should look like
 * [[Web Config IIS]] — What your `web.config` file should look like
