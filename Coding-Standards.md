@@ -1,9 +1,10 @@
 Patches are *very very* welcome, but they have to be *very very* compliant to **YOURLS Coding Standards** or they'll otherwise be rejected.
 
-## #1 Rule Or Die
+## #1 Rules Or Die
 
 - **Readability** is more important than cleverness or brevity.
 - Submit a patch against the current development version in the `master` branch, **not** the latest [official package](https://github.com/YOURLS/YOURLS/tags) available. Also check for potential [branches](https://github.com/YOURLS/YOURLS/branches) in which your feature or bugfix may be already taken care of.
+- If not already done, read our [[Pull Request]] guidelines.
 
 ## Naming conventions
 
@@ -73,12 +74,19 @@ Always develop with error reporting on. In YOURLS, this means you should add thi
 define( 'YOURLS_DEBUG', true );
 ```
 
-##  Never hardcode a URL or path
+##  Don't hardcode a URL or path
 
 Users may have their plugins in any directory, not just `/user/plugins`. They may have renamed your plugin directory. They may use `https` instead of `http`.
 
 Don't hardcode any path or URL, there are functions for this, such as `dirname()`, `yourls_plugin_url()` or `yourls_admin_url()`.
 
+## Don't hardcode echoed strings
+
+If you need to output text, don't hardcode it in English, but use the Translation API.  
+Bad: ```<?php echo "some message"; ?>```  
+Good: ```<?php yourls_e( "some message" ); ?>```  
+
+Read [[YOURLS in your language]] and, more specifically, [[i18n for developers]] for more.
 
 ##  More links
 
