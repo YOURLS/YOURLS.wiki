@@ -1,19 +1,17 @@
-# Cannot add or edit links? Read this.
-
 Cannot add or edit links? Read this.
 
-# Symptoms
+## Symptoms
 
 You've installed YOURLS, everything went fine and looks functional. However, when you try to shorten a new link, the "Shorten" button get a little spinning icon forever [[https://raw.github.com/YOURLS/YOURLS/master/images/loading.gif]] and nothing actually happens.
 
-# Problem
+## Problem
 
 The Ajax script loads a URL like: `http://sho.rt/admin/index_ajax.php?mode=add&url=http://longurl.com/&keyword=123`
 
 If that URL returns anything but a well formed result, then the Ajax script dies.
 
 
-# Cure
+## Cure
 
 Most of the time, the problem is a **server configuration** issue, like an overzealous `mod_security` configuration preventing all urls containing `url=http://` from being successfully returned.
 

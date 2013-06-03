@@ -1,15 +1,13 @@
-# Redirect "Prefix n' Shorten" to public interface
-
 Redirect all the "Prefix n' Shorten" URLs (eg `http://sho.rt/http://somelongurl.com/`) to a public interface instead of the admin area.
 
-# Install
+## Install
 
 - In `/user/plugins`, create a new folder named `public-pns`
 - In this new directory, create a blank file named `plugin.php`
 - In this new file, cut and paste the following code
 - Go to the Plugins administration page and activate the plugin
 
-# Code
+## Code
 
 ```php
 <?php
@@ -42,7 +40,7 @@ function ozh_pubpnf( $args ) {
 }
 ```
 
-# Usage
+## Usage
 
 You must have a public interface up and running, duh. For instance rename the provided sample public interface to `public.php` and edit its look and feel to suit your needs.
  

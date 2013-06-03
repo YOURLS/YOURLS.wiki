@@ -1,15 +1,13 @@
-# Plugin: Assign random keywords
-
 Assign random keywords to shorturls, like bitly (ie http://sho.rt/hJudjK)
 
-# Install
+## Install
 
 - In `/user/plugins`, create a new folder named `random-keyword`
 - In this new directory, create a blank file named `plugin.php`
 - In this new file, cut and paste the following code
 - Go to the Plugins administration page and activate the plugin
 
-# Code
+## Code
 
 ```php
 <?php

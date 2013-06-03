@@ -1,5 +1,3 @@
-# How to install YOURLS with Git
-
 Global Knowledge
 ----------------
 * [Learn Git](http://try.github.io)

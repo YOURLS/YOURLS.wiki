@@ -1,15 +1,13 @@
-# Plugin: preview long URLs before you're redirected
-
 Add the character '`~`' to a short URL to display a preview screen before redirection
 
-# Install
+## Install
 
 - In `/user/plugins`, create a new folder named `preview-urls`
 - In this new directory, create a blank file named `plugin.php`
 - In this new file, cut and paste the following code
 - Go to the Plugins administration page and activate the plugin
 
-# Code
+## Code
 
 ```php
 <?php
@@ -71,6 +69,6 @@ HTML;
 }
 ```
 
-# More
+## More
 
 If you want a TinyURL-like preview (with a `preview.domain.com` subdomain) you will need to modify your server virtual hosts settings. This is **not** just a matter of a plugin or a .htaccess rule.

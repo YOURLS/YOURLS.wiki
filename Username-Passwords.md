@@ -1,8 +1,8 @@
-# How to use encrypted passwords in your config file
+**How to use encrypted passwords in your config file.**
 
 In `config.php`, the variable `$yourls_user_passwords` shall contain an array of usernames and passwords. In YOURLS these passwords can be stored as **plain text**, or **encrypted hashes**.
 
-# Using plain text passwords
+## Using plain text passwords
 
 Save your config file with an array of simple `key => value` associations like the followings:
 
@@ -25,7 +25,7 @@ $yourls_user_passwords = array(
 );
 ```
 
-# Using encrypted salted passwords
+## Using encrypted salted passwords
 
 Instead of storing your password as clear text, you can encrypt it using a salted hash of the following structure:
 
@@ -53,7 +53,7 @@ $yourls_user_passwords = array(
 The user will still log in using `joe` as a username and `MyPassword` as a password, but this password is no longer written down anywhere in the config file.
 
 
-# Benefits of both methods
+## Benefits of both methods
 
 Storing your password in clear text is quicker, for instance when you want to create a temporary access to someone. Also, since your password is stored in clear text, when you forget it, simply view your `config.php` and you'll read it.
 

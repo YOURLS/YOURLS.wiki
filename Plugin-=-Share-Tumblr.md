@@ -1,15 +1,15 @@
-# Plugin: Share on Tumblr
+## Plugin: Share on Tumblr
 
 In the Quick Share box, add a one-click share to Tumblr link.
 
-# Install
+## Install
 
 - In `/user/plugins`, create a new folder named `quickshare-on-tumblr`
 - In this new directory, create a blank file named `plugin.php`
 - In this new file, cut and paste the following code
 - Go to the Plugins administration page and activate the plugin
 
-# Code
+## Code
 
 ```php
 <?php

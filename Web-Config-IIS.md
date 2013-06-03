@@ -1,11 +1,11 @@
 What your web.config file for IIS should look like
 
-# Make a web.config file
+## Make a web.config file
 
 If your YOURLS installation is on a IIS machine you have to create a `web.config` file. It's simple.
 
 
-# Case: YOURLS installed on root
+## Case: YOURLS installed on root
 
 If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root directory must be like:
 
@@ -29,7 +29,7 @@ If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root dire
 </configuration>
 ```
 
-# Case: YOURLS installed in subdirectory
+## Case: YOURLS installed in subdirectory
 
 If YOURLS root URL is `http://yoursite/somedir/`, the `web.config` file in this subdirectory must be like:
 
@@ -53,7 +53,7 @@ If YOURLS root URL is `http://yoursite/somedir/`, the `web.config` file in this 
 </configuration>
 ```
 
-# Bonus: Force non-WWW
+## Bonus: Force non-WWW
 
 Add this before the YOURLS rule block in your `web.config` file, replacing `yourls.org` with your own domain
 

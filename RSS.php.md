@@ -1,7 +1,3 @@
-#RSS script file (lists 20 latest links added)
-
-#RSS script file for YOURLS
-
 This script will list the 20 latest links added, in an RSS fashion.
 
 ```php

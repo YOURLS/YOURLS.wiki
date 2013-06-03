@@ -1,6 +1,6 @@
 YOURLS 1.6+ supports localization: this means if a language file for YOURLS in available in your language, YOURLS will speak your language!
 
-# Available languages
+## Available languages
 
 * [Asturian](http://cdn.artilanes.net/public/yourls.org/translations/) (`ast_ES`)
 * [Dutch](https://github.com/Beun/YOURLS-nl_NL) (`nl_NL`)
@@ -13,7 +13,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 
 Your language is not available so you'd like to translate YOURLS? See below!
 
-# Install YOURLS in your language
+## Install YOURLS in your language
 
 If translation files for your language are available:
 
@@ -22,12 +22,12 @@ If translation files for your language are available:
 
 Of course, replace `fr_FR` with the appropriate language code.
 
-# Translate YOURLS
+## Translate YOURLS
 
 If YOURLS is not available in your language, be the one that will create the translation files! It's easy and no technical knowledge is required.
 
 See this article: [How to create your own translation file for YOURLS](http://blog.yourls.org/2013/02/workshop-how-to-create-your-own-translation-file-for-yourls/)
 
-# Get your code ready for translation
+## Get your code ready for translation
 
 Check the dedicated page: [[i18n for developers]]

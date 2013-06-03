@@ -1,4 +1,4 @@
-# YOURLS development &amp; release cycle &ndash; "Mostly Semantic Versioning"
+## YOURLS development &amp; release cycle &ndash; "Mostly Semantic Versioning"
 
 This document tries to explain the development and release cycle *goals* for YOURLS.
 
@@ -6,7 +6,7 @@ It describes *goals* more than *laws* : YOURLS is and should remain a fun "week-
 
 Short version: this resembles [Semantic Versioning](http://semver.org), with more *MIGHT* and less *MUST*, and were *SHOULD* means "will PROBABLY happen", not "WILL happen".
 
-## Stable version release
+### Stable version release
 
 1. **Release stable version**  
 
@@ -20,7 +20,7 @@ Short version: this resembles [Semantic Versioning](http://semver.org), with mor
 
    All users are advised to always update to the latest stable version available.
 
-## Development of next iteration
+### Development of next iteration
 
 1. **Bump version**  
 
@@ -64,7 +64,7 @@ Short version: this resembles [Semantic Versioning](http://semver.org), with mor
 
    YOURLS development pace being rather slow, the goal should be to always release a stable build with latest up-to-date libraries, and maybe postpone the release of the next stable version of YOURLS a bit if the release of an updated library is imminent.
 
-## Versioning
+### Versioning
 
 For transparency and for striving to maintain backward compatibility, YOURLS versioning takes inspiration from the [Semantic Versioning](http://semver.org) guidelines.
 
@@ -78,7 +78,7 @@ Releases will be numbered with the following format: `<major>.<minor>[.<patch>]`
 
 When backward compatibility is explicitly broken (*eg* YOURLS 2.0), coders and plugin authors may seek assistance from YOURLS developers for advices to make their code evolve as expected. Most likely, updating guides for coders and plugin authors should be published on the [YOURLS blog](http://blog.yourls.org).
 
-## Related
+### Related
 
 Related documents :
 * the [[Road Map]] for upcoming features

@@ -1,13 +1,11 @@
-# YOURLS Coding Standards or your patch won't make it
-
 Patches are *very very* welcome, but they have to be *very very* compliant to **YOURLS Coding Standards** or they'll otherwise be rejected.
 
-# #1 Rule Or Die
+## #1 Rule Or Die
 
 - **Readability** is more important than cleverness or brevity.
 - Submit a patch against the current development version in the `master` branch, **not** the latest [official package](https://github.com/YOURLS/YOURLS/tags) available. Also check for potential [branches](https://github.com/YOURLS/YOURLS/branches) in which your feature or bugfix may be already taken care of.
 
-# Naming conventions
+## Naming conventions
 
 Use lowercase letters and underscores in variable and function names (never camelCase like `doTableResult`). Use unambiguous and self-documenting names instead of generic and meaningless names (eg `function2()` or `global $a`)
 
@@ -16,14 +14,14 @@ In core patches, always prefix all your PHP functions with `yourls_`.
 In plugins, prefix **everything** (functions, classes, global variables, HTML elements...) with a unique and personal prefix such as `joe_myplugin_`
 
 
-# Comments
+##  Comments
 
 There are **never** too many comments and I'd rather strip a few out before committing a patch than pull my hair trying to understand what's going on.
 
 For simple explanations, use inline commenting. For larger explanation, don't hesitation to break in multiple lines using `/** ... **/`
 
 
-# Indentation and White Space
+##  Indentation and White Space
 
 Your code must reflect logical structure and be easy on the eye
 - Use tabs at the beginning of a line, spaces mid-line
@@ -51,7 +49,7 @@ $y = $foo[ $bar ]; // variable, need spaces
 
 ```
 
-# PHP tags
+##  PHP tags
 
 **Never** use shorthand PHP tags, because some servers are not configured to interpret them. **Always** use full PHP tag.
 
@@ -68,21 +66,21 @@ Forbidden:
 
 It is also best to omit the final closing PHP tag of a PHP file
 
-# Turn debugging on
+##  Turn debugging on
 
 Always develop with error reporting on. In YOURLS, this means you should add this to your dev `config.php`:
 ```php
 define( 'YOURLS_DEBUG', true );
 ```
 
-# Never hardcode a URL or path
+##  Never hardcode a URL or path
 
 Users may have their plugins in any directory, not just `/user/plugins`. They may have renamed your plugin directory. They may use `https` instead of `http`.
 
 Don't hardcode any path or URL, there are functions for this, such as `dirname()`, `yourls_plugin_url()` or `yourls_admin_url()`.
 
 
-# More links
+##  More links
 
 - [WordPress Coding Standard](http://codex.wordpress.org/WordPress_Coding_Standards) is the inspiration for this page
 - [Make Clean and Readable Sources — Why and How](http://planetozh.com/blog/articles/make-clean-and-readable-sources-why-and-how/) is an article I wrote after reviewing several WordPress plugins

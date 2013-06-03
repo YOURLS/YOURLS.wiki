@@ -1,4 +1,4 @@
-[[images/logo.png|align=center]]
+[[images/logo.png]]
 * [Official README](http://yourls.org/)
 * [Documentation index](Home#documentation)
 * [Available languages](https://github.com/YOURLS/YOURLS/wiki/YOURLS-in-your-language)

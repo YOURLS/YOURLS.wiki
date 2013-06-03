@@ -1,13 +1,11 @@
-# Proposed DB schema for YOURLS 1.6
-
-# DB in YOURLS 1.5 and prior
+## DB in YOURLS 1.5 and prior
 
 Weak, performance and disk space wise, and does not allow to easily add new features. Need to improve.
 
 [[images/yourls-db-15.png]]
 
 
-# DB in YOURLS 1.6
+## DB in YOURLS 1.6
 
 [[images/yourls-db-16.png]]
 

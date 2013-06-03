@@ -1,24 +1,24 @@
 More or less planned features. No, there's no ETA.
 
-# When will next version be ready?
+## When will next version be ready?
 
 **When it's done**. No ETA.
 
-# Current versions and earlier
+## Current versions and earlier
 
 Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md).
 
-# Version 1.8
+## Version 1.8
 
 - New design & interface
 
-# Version 2.0
+## Version 2.0
 
 - Major DB schema rework -- see [[Database Structure]]
 - Maintenance mode (#221)
 - Misc improvements everywhere and also here and there
 
-# Stuff that should be worked on
+## Stuff that should be worked on
 
 There are things that would greatly or nicely improve YOURLS. When is still undecided, but at any time if you feel like working on one of them, please get in touch :) See [CONTRIBUTING](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md).
 

@@ -1,15 +1,13 @@
-# Plugin: Ignore bots hits in your stats
-
 Ignore bot hits in your stats (both click count as seen in the main admin page and in detailed stats)
 
-# Install
+## Install
 
 - In `/user/plugins`, create a new folder named `dont-log-bots`
 - In this new directory, create a blank file named `plugin.php`
 - In this new file, cut and paste the following code
 - Go to the Plugins administration page and activate the plugin
 
-# Code
+## Code
 
 ```php
 <?php
@@ -59,7 +57,7 @@ function ozh_dlb_skip_if_bot() {
 }
 ```
 
-# More
+## More
 
 The list of bot user agent strings has been compiled from one of my own YOURLS setup: user-agents **looking like** bots with more than 100 hits. There is no reliable way to determine if a client is a bot or not.
 

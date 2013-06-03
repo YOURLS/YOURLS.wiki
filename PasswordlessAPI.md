@@ -1,8 +1,6 @@
-# Secure and passwordless API requests
-
 YOURLS allows API calls the old fashioned way, using `username` and `password` parameters (if your setup is private, obviously). If you're worried about sending your credentials into the wild, you can also make API calls using a **secret signature token**.
 
-# Signature token
+## Signature token
 
 Your secret signature token will be a string like `1002a612b4`
 
@@ -10,13 +8,13 @@ A secret signature token is unique, associated to one account, and can be used o
 
 **NB**: Can't see this signature on the Tools page? It's probably because your install is public. Therefore, you don't use a login and password to use it. Therefore there's no signature token to be used instead of a login/password pair.
 
-# Usage of the signature token
+## Usage of the signature token
 
 Use parameter `signature` in your API requests. Example:
 
 `http://yoursite/yourls-api.php?signature=1002a612b4&action=...`
 
-# Usage of a time limited signature token
+## Usage of a time limited signature token
 
 You can create signature token valid for a short period only (one hour by default)
 
@@ -41,6 +39,6 @@ To modify this duration, add the following to your `config.php`:
 `define( 'YOURLS_NONCE_LIFE', number_of_seconds );`  
 (note this also affect all the internal links of YOURLS such as the ones to activate a plugin, delete a short URL, etc...) 
 
-# Reset your secret signature token
+## Reset your secret signature token
 
 If for some reason you need to reset your signature (ie to generate a new one while making previous signature inoperative), simply modify the `YOURLS_COOKIEKEY` constant in your `config.php`

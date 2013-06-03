@@ -1,5 +1,3 @@
-# Donations always warm the heart
-
 There is no commercial entity behind YOURLS, just coders spending their free time on their computers.
 
 Donations definitely warm the heart, they are a nice way to say "thank you" for something that is developed and released for free.

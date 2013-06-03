@@ -1,15 +1,13 @@
-# Plugin: Add .qr to a short url to display its QR Code
-
 Add "`.qr`" to short URLs to display the shorturl's QR code.
 
-# Install
+## Install
 
 - In `/user/plugins`, create a new folder named `qr-code`
 - In this new directory, create a blank file named `plugin.php`
 - In this new file, cut and paste the following code
 - Go to the Plugins administration page and activate the plugin
 
-# Code
+## Code
 
 ```php
 <?php
@@ -42,7 +40,7 @@ function ozh_yourls_qrcode( $request ) {
 }
 ```
 
-# Further Improvements
+## Further Improvements
 
 There are several forks of this plugin with various changes. Check the [[Plugin List]].
 

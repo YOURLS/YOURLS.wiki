@@ -1,15 +1,13 @@
-# How to make Plugins for YOURLS
-
 How to make Plugins for YOURLS
 
-# Plugins
+## Plugins
 
 YOURLS features a plugin architecture and API. Plugins are additional PHP scripts that extend the functionalities or features of YOURLS. The core of YOURLS is designed to be as light as possible and avoid bloat (implementing functions not everybody needs) and to allow for easy customization.
 
 Using the plugin architecture, you can add new features to YOURLS without having to modify core files. This way, your changes won't be lost when you upgrade your YOURLS installation. Because, [[Dont Hack Core]].
 
 
-# Structure of a Plugin File
+## Structure of a Plugin File
 
 A plugin file needs to be named `plugin.php` and to be located in its own subdirectory of `[YOURLS_ROOT]/user/plugins`, *eg*:
 ```
@@ -29,14 +27,14 @@ Author URI: http://ozh.org/
 */
 ```
 
-# Plugin API
+## Plugin API
 
 YOURLS core uses two kinds of 'hooks', *filters* and *actions*, allowing your plugin to 'hook into' what YOURLS does.
 
 - *actions* are the hooks YOURLS triggers at specific points or during specific action. It's a way of telling "hey, this particular event just occurred", so your plugin can execute a defined function at this point.
 - *filters* are the hooks YOURLS triggers to allow modification of a variable before returning it, sending it into the database or displaying it.
   
-## Actions
+### Actions
 
 *Actions* are triggered by specific actions: inserting a link in the database, sending headers to the browser, redirecting to a long URL...
 
@@ -50,7 +48,7 @@ The function `yourls_do_action()` can also accept parameters to give more contex
 yourls_do_action( 'redirect_shorturl', $url );
 ```
 
-### Create an Action function
+#### Create an Action function
 
 The steps to create an action function are:
 
@@ -58,7 +56,7 @@ The steps to create an action function are:
 2. hook your function to the particular event, using YOURLS functions `yourls_add_action()`;
 3. put your custom function and its hook into a plugin file
 
-### Example of a simple Action function
+#### Example of a simple Action function
 
 When an admin page is sent to the browser, after the YOURLS logo has been printed an event occurs
 ```php
@@ -79,7 +77,7 @@ yourls_add_action( 'html_logo', 'my_custom_text');
 
 Simple heh?
 
-### Example of an advanced Action function
+#### Example of an advanced Action function
 
 Before the browser is redirected to another location (like when loading a short URL that points to a long URL), the following event is triggered:
 ```php
@@ -108,7 +106,7 @@ function warning_redirection( $args ) {
 }
 ```
 
-## Filters
+### Filters
 
 *Filters* are functions that process data, typically before being handled or returned by an internal function of YOURLS.
 
@@ -117,7 +115,7 @@ A typical filter in YOURLS is a function call like the following:
 $value = yourls_apply_filter( 'some_filter', $value );
 ```
 
-### Create a Filter function
+#### Create a Filter function
 
 The steps to create a filter function are:
 
@@ -125,7 +123,7 @@ The steps to create a filter function are:
 1. hook your function to the particular filter, using YOURLS function `yourls_add_filter()`;
 1. put your custom function and its hook into a plugin file.
   
-### Example of a filter function
+#### Example of a filter function
 
 When a short URL is created with no custom keyword provided, a random (actually, sequential) keyword is generated. Then this keyword goes through the following filter:
 ```php
@@ -149,7 +147,7 @@ function my_silly_function( $original_keyword ) {
 }
 ```
 
-# Wrapping it up: your first plugin
+## Wrapping it up: your first plugin
 
 We saw how to interrupt the redirection with a warning message, and how to make all random short URLs end with 'iloveyourls': let's package these example into an actual (yet totally pointless) plugin.
 
@@ -205,14 +203,14 @@ Now put this `plugin.php` into `user/plugins/my_first_plugin/` and go to the adm
 
 Congratulation, you've just extended the functionalities of YOURLS!
 
-# List of hooks
+## List of hooks
 
 A full list of hooks (actions and filters) exists here: http://yourls.org/hooklist.php  
 It is generated every night against the current development version of YOURLS
 
 If you code a plugin, you should run that dev version on a test install.
 
-# Coding Guidelines Or Die
+## Coding Guidelines Or Die
 
 - Prefix everything. Function names, global variables, classes, option names, everything should be uniquely prefixed to avoid conflict with another plugin or, worse, YOURLS' core. The best naming scheme to date is `nick_project_meaningful_stuff` (eg `ozh_pingfm_add_more_cheese`, `joe_captcha_validate_input`, etc..)
 - Corollary: you **must not** use `yourls_` as a prefix. This is for core functions only.

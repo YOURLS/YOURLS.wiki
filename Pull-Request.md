@@ -1,6 +1,6 @@
 Are you considering sending a Pull Request? You may make my day. But please read and follow these rules before you proceed.
 
-# Guidelines for Pull Requests
+## Guidelines for Pull Requests
 
 1. **Please ask first**
    Before embarking on any significant pull request (e.g.
@@ -13,7 +13,7 @@ Are you considering sending a Pull Request? You may make my day. But please read
    Please adhere to YOURLS [[Coding Standards]]. Make sure you've tested your patch under
    different scenarios (various browsers, non default installation path, etc...)
 
-# Pull Request crash course
+## Pull Request crash course
 
 1. [Fork](http://help.github.com/fork-a-repo/) the project, clone your fork,
    and configure the remotes:

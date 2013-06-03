@@ -1,8 +1,7 @@
-# What to do if your issue is closed with WontFix and PossibleWithAPlugin
-
+What to do if your issue is closed with WontFix and PossibleWithAPlugin  
 Not all feature requests can be implemented. Why?
 
-# Keeping things light
+## Keeping things light
 
 Some issues here are feature requests or "is it possible to do this and that" requests.
 
@@ -10,17 +9,17 @@ One of the primary goal of YOURLS is to achieve balance between features and eff
 
 So, yes, feature requests are often closed with `WontFix`.
 
-# Don't modify core files
+## Don't modify core files
 
 That's idiotic and will get you in trouble. [[Dont Hack Core]]. Make plugins instead.
 
-# There a plugin API for this
+## There a plugin API for this
 
 Most of the time, feature that are requested won't be implemented into core, but are easily implementable with a plugin. That's the whole point of the [[plugin API|Plugins]] that has been introduced in YOURLS.
 
 If an issue is closed with `WontFix` and `PossibleWithAPlugin`, all you have to do now is get that plugin coded.
 
-# Find a plugin coder
+## Find a plugin coder
 
 If you can't code yourself and want a feature implemented, you need to find a plugin coder.
 

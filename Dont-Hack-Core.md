@@ -1,8 +1,8 @@
-# Why you MUST NOT alter core files.
+## Why you MUST NOT alter core files.
 
 You're running YOURLS and are having fun with it. But you want it to do this here and have that, there. So you modified a bit a few cores files, so the output and functionality suits your needs
 
-# You're doing it wrong.
+## You're doing it wrong.
 
 What when there's a new version of YOURLS?
 
@@ -12,7 +12,7 @@ What when you install a plugin that is supposed to interfere with areas of YOURL
 
 I'll tell you what: **headaches** and **disillusion**, plus a **major pain** to get it compatible with your custom fork of YOURLS.
 
-# Wow, I see. What to do then?
+## Wow, I see. What to do then?
 
 Don't modify core: **override core**. YOURLS, like many well designed apps and CMS, comes with a Plugin API to make it flexible and modular.
 

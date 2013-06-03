@@ -1,12 +1,10 @@
-# Get your code ready for translations
-
 This page explains how to make your code ready for translators to create translation files in their language. If you need to learn the basics on translating, also check [[YOURLS in your language]].
 
-# i18n?!
+## i18n?!
 
 `i18n` is a abbreviation for internationalization, or the process of making code ready for translation. It is called "i18n" because there are 18 letters between the i and the n. In our YOURLS case, it means marking strings which should be translated in a special way. 
 
-# Hardcoded vs Translatable
+## Hardcoded vs Translatable
 
 The regular way of echoing or returning strings, in PHP, would be for instance:
 ```php
@@ -17,7 +15,7 @@ In this example, the strings are _hardcoded_ so you can't change them unless you
 
 YOURLS uses a set of functions to indicate that strings should be translated if a translation file is available.
 
-# Marking strings for translation
+## Marking strings for translation
 
 The principle is the following:  
 `yourls_i18n_function( $string, $textdomain )`
@@ -42,7 +40,7 @@ This will make 2 things happen:
 1. i18n functions return translated string if a translation file is found, or the original string otherwise.
 1. these functions also mark the strings as translatable: a utility like Poedit (see below) can generate a PO or POT file with these strings, so that translators can make their translation file.
 
-# Loading your text domain
+## Loading your text domain
 
 Pick a unique name, preferably related to the project name. For instance if you're coding a plugin named `Funny Redirection`, the domain could be `funny-redirection`.
 
@@ -64,7 +62,7 @@ function funny_redirection_load_textdomain() {
 
 This would tell YOURLS to look for translation files inside the `translations` directory of your plugin folder.
 
-# i18n functions
+## i18n functions
 
 YOURLS i18n functions are located in `includes/functions-i18n.php`. The main functions are:
 
@@ -90,7 +88,7 @@ There are also the corresponding `xxxx_e()` function to echo instead of return.
 
 There are more complex functions you probably won't need for basic stuff, but reading the source of `includes/functions-i18n.php` will make your day a whole lot brighter anyway :)
 
-# Placeholders
+## Placeholders
 
 Translatable strings cannot contain dynamic content. For instance,  
 * while this will work: `echo "We have $count short URL";`  
@@ -105,7 +103,7 @@ Here is what the right solution of the short URL count problem will look like:
 printf( yourls__( "We have %s short URL", "myplugin" ), $count );
 ```
 
-# Generate a POT file
+## Generate a POT file
 
 Once all your code is ready for translation, generate a POT file. You'll need to configure your software (eg [PoEdit](http://www.poedit.net/)) with these strings, which are the i18n functions used in YOURLS:
 
@@ -130,6 +128,6 @@ Configure also the parser to include comments for translators. In PoEdit: File, 
 
 You'll find plenty of guides on the net to show you how to use PoEdit. Also check the official [YOURLS.pot](https://github.com/YOURLS/YOURLS.pot)
 
-# Get a few translators to work!
+## Get a few translators to work!
 
 Your work is now ready to be translated. Ask a few Japanese / Brazilian / Czech friends to create translation files, and ship your code with all these translation files :)

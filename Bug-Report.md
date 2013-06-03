@@ -1,6 +1,6 @@
 You want to submit a bug report? Neat! Good bug reports help make YOURLS better. Please <font color="AA0000">read and follow these **rules**</font> before you proceed.
 
-# Rules for bug reports:
+## Rules for bug reports:
 
 1. **Make sure it is a bug**.  
    YOURLS has been installed by a few thousands people before you, so if
@@ -33,7 +33,7 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    
 Not complying to these rules will get your issue closed with harsh comments :)
 
-# Sample Bug Report
+## Sample Bug Report
 
 > Short and descriptive bug report title -- helpful for others to search
 >
