@@ -9,7 +9,7 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    _PEBKAC_ case...)
 2. **Use the GitHub issue search**.  
    Check if the issue has already been reported. Reporting duplicates is a waste of
-   time for everyone. Search in **all issues**, open and closed.
+   time for everyone. [Search](https://github.com/YOURLS/YOURLS/search?type=Issues) in **all issues**, open and closed.
 3. **Check if the issue has been fixed**.  
    Try to reproduce it using the latest [master](https://github.com/YOURLS/YOURLS/archive/master.zip).
    Maybe it has been fixed since the last stable release.
