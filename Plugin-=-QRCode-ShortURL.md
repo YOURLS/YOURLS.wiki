@@ -40,6 +40,10 @@ function ozh_yourls_qrcode( $request ) {
 }
 ```
 
+### Temporary fix
+
+If you're having troubles with this plugin on YOURLS 1.6, [read this](https://github.com/YOURLS/YOURLS/issues/1366)
+
 ## Further Improvements
 
 There are several forks of this plugin with various changes. Check the [[Plugin List]].
