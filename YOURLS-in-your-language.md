@@ -8,6 +8,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 * [German](https://github.com/Jules81/YOURLS-de_DE) (`de_DE`)
 * [Italian](http://code.google.com/p/yourls-italian-translation/source/browse/tags) (`it_IT`)
 * [Polish](https://github.com/tomslominski/YOURLS-pl_PL) (`pl_PL`)
+* [Portuguese](https://github.com/oscarmarcelo/YOURLS-pt_PT) (`pt_PT`)
 * [Simplified Chinese](https://github.com/guox/yourls-zh_CN/) (`zh_CN`)
 * [Spanish](http://cdn.artilanes.net/public/yourls.org/translations/) (`es_ES`)
 
