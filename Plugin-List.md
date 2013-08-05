@@ -1,4 +1,4 @@
-**Skip**: [0-9](Plugin-List#0-9) | [A](Plugin-List#a) | [B](Plugin-List#b) | [C](Plugin-List#c) | [D](Plugin-List#d) | [E](Plugin-List#e) | [F](Plugin-List#f) | [G](Plugin-List#g) | [H](Plugin-List#h) | [I](Plugin-List#i) | [J](Plugin-List#j) | [K](Plugin-List#k) | [L](Plugin-List#l) | [M](Plugin-List#m) | [N](Plugin-List#n) | [O](Plugin-List#o) | [P](Plugin-List#p) | [Q](Plugin-List#q) | [R](Plugin-List#r) | [S](Plugin-List#s) | [T](Plugin-List#t) | [U](Plugin-List#u) | [V](Plugin-List#v) | [W](Plugin-List#w) | [X](Plugin-List#x) | [Y](Plugin-List#y) | [Z](Plugin-List#z)
+﻿**Skip**: [0-9](Plugin-List#0-9) | [A](Plugin-List#a) | [B](Plugin-List#b) | [C](Plugin-List#c) | [D](Plugin-List#d) | [E](Plugin-List#e) | [F](Plugin-List#f) | [G](Plugin-List#g) | [H](Plugin-List#h) | [I](Plugin-List#i) | [J](Plugin-List#j) | [K](Plugin-List#k) | [L](Plugin-List#l) | [M](Plugin-List#m) | [N](Plugin-List#n) | [O](Plugin-List#o) | [P](Plugin-List#p) | [Q](Plugin-List#q) | [R](Plugin-List#r) | [S](Plugin-List#s) | [T](Plugin-List#t) | [U](Plugin-List#u) | [V](Plugin-List#v) | [W](Plugin-List#w) | [X](Plugin-List#x) | [Y](Plugin-List#y) | [Z](Plugin-List#z)
 
 This page will list known YOURLS plugins (till there are too many and this become impractical).
 
@@ -45,7 +45,7 @@ Send a 302 (temporary) redirect instead of 301 (permanent), for sites where shor
 A Google Safe Browsing implementation for YOURLS to avoid spam links
 
 #### [Allow Aliases](http://code.google.com/p/yourls-allow-aliases/)
-Allows same YOURLS instance to work with server alias hostnames (eg both http://sho.rt/ and http://mycompany.com)
+Allows same YOURLS instance to work with server alias hostnames (eg both `http://sho.rt/` and `http://mycompany.com`)
 
 #### [API Action](https://github.com/YOURLS/API-action)[[images/ozh.png]]
 Example plugin for YOURLS 1.6+ to show how to implement custom API actions
@@ -70,7 +70,7 @@ A simple plugin to blacklist IPs from shortening URLs
 ### *<font color="#aaa">C</font>*
 
 #### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
-Serve stat pages (http://sho.rt/blah+) from cache
+Serve stat pages (`http://sho.rt/blah+`) from cache
 
 #### [CAS Plugin](https://github.com/nicwaller/yourls-cas-plugin)
 Enable authentication through a CAS server
@@ -94,7 +94,7 @@ Fixes the incoming IPs when using YOURLS on a CloudFlare-activated domain
 A plugin to resolve concurrency issues with the API as described in Issue 765.
 
 #### [Conditional Toolbar](http://blog.yourls.org/2011/03/yourls-plugin-example-conditional-toolbar/)[[images/ozh.png]]
-A plugin to conditionally enable the toolbar: http://sho.rt/blah for normal redirect, http://sho.rt/tb/blah for a toolbar
+A plugin to conditionally enable the toolbar: `http://sho.rt/blah` for normal redirect, `http://sho.rt/tb/blah` for a toolbar
 
 ### *<font color="#aaa">D</font>*
 
@@ -127,7 +127,7 @@ Redirect to a custom URL when the short URL does not exist
 Prevent spam links using Fishtank's API
 
 #### [Force Lowercase](https://github.com/YOURLS/force-lowercase)[[images/ozh.png]]
-Force lowercase so http://sho.rt/ABC == http://sho.rt/abc
+Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 
 ### *<font color="#aaa">G</font>*
 
@@ -218,12 +218,12 @@ Another QR Code plugin, using Google Charts API
 Another QR Code plugin. Get the QR code by simply clicking on a button in the Admin area (or by adding ".qr" to the end of the keyword.)
 
 #### [QueryString Forward](https://github.com/llonchj/yourls_plugins)
-Forward the query string on short link to long URL (eg http://sho.rt/kk?a=1 to http://very.long.url/somepage/?a=1)
+Forward the query string on short link to long URL (eg `http://sho.rt/kk?a=1` to `http://very.long.url/somepage/?a=1`)
 
 ### *<font color="#aaa">R</font>*
 
 #### [[Random Keywords|Plugin-=-Random-Keywords]][[images/ozh.png]]
-Assign random keywords to shorturls, like bitly (ie http://sho.rt/hJudjK)
+Assign random keywords to shorturls, like bitly (ie `http://sho.rt/hJudjK`)
 
 #### [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function)
 Remove the Share button and box that toggles the sharing options on the Admin page
@@ -255,7 +255,7 @@ Push all links through Skimlinks to automatically embed affiliate codes
 A fork of the official sample toolbar plugin, with alternative display for Youtube videos.
 
 #### [Swap Short URL](https://github.com/ggwarpig/Yourls-Swap-Short-Url)
-A plugin to have http://sho.rt/blah while having YOURLS installed in http://sho.rt/yourls/
+A plugin to have `http://sho.rt/blah` while having YOURLS installed in `http://sho.rt/yourls/`
 
 ### *<font color="#aaa">T</font>*
 
