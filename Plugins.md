@@ -146,6 +146,23 @@ function my_silly_function( $original_keyword ) {
 	return $silly_keyword;
 }
 ```
+### Plugin admin pages
+
+If you want to make your plugin settings customizable via the web interface, you can register a "plugin page" that will appear as a sub-item under the Plugins menu.
+
+```php
+<?php
+// Register your plugin admin page
+yourls_add_action( 'plugins_loaded', 'myplugin_init' );
+function myplugin_init() {
+	yourls_register_plugin_page( 'myplugin', 'My Plugin', 'myplugin_display_page' );
+}
+
+// The function that will draw the admin page
+function myplugin_display_page() {
+	echo "Hello, World!"
+}
+```
 
 ## Wrapping it up: your first plugin
 
