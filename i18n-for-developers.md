@@ -62,6 +62,8 @@ function funny_redirection_load_textdomain() {
 
 This would tell YOURLS to look for translation files inside the `translations` directory of your plugin folder.
 
+The translation file names must follow the following format: `domain dash locale`, eg `funny_redirection-pt_BR.mo`
+
 ## i18n functions
 
 YOURLS i18n functions are located in `includes/functions-i18n.php`. The main functions are:
