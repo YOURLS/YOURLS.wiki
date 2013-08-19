@@ -6,4 +6,4 @@
 
 ## Server recommendations
 
-* PHP [CURL](http://www.php.net/curl) extension installed if you plan on playing with the API
+* PHP [cURL](http://www.php.net/curl) extension installed if you plan on playing with the API
