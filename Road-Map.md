@@ -41,4 +41,5 @@ There are things that would greatly or nicely improve YOURLS. When is still unde
 - Unit tests?
 - Option management. No more `config.php` editing at all.
 - Proper time zone management. See Issue #1344 and Issue #1321.
+- File editor (for plugins & themes)
 
