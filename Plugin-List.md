@@ -165,6 +165,9 @@ Adds support for URLs starting with `itms-apps://` and `itms-services://`
 
 ### *<font color="#aaa">L</font>*
 
+#### [LDAP](https://github.com/k3a/yourls-ldap-plugin)
+Enables use of LDAP for user authentication.
+
 #### [log-login](https://github.com/SweBarre/log-login)
 Logs login atempts to YOURLS. To be used with fail2ban.
 
