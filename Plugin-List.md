@@ -131,8 +131,8 @@ Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 
 ### *<font color="#aaa">G</font>*
 
-#### [YOURLS Gitweb](http://octo.it/yourls-gitweb/)
-Automatically redirect to a Gitweb installation, if the provided keyword identifies a Git object
+#### [Geo API](https://github.com/boxedfish/yourls-Geo-API-plugin)
+Plugin to look up country code from another 3rd party API (geoiplookup.net)
 
 #### [Google Analytics YOURLS Plugin](http://www.matbra.com/en/code/google-analytics-yourls-plugin/)
 Add your Google Analytics tags to admin and stat pages
