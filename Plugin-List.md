@@ -231,6 +231,9 @@ Assign random keywords to shorturls, like bitly (ie `http://sho.rt/hJudjK`)
 #### [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function)
 Remove the Share button and box that toggles the sharing options on the Admin page
 
+#### [Remove YouTube Play Indicator](https://github.com/UltraNurd/youtube-play-indicator)
+Removes the triangle from the title of Youtube shortened URL
+
 ### *<font color="#aaa">S</font>*
 
 #### [YOURLS Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
