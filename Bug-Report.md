@@ -18,7 +18,8 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    * YOURLS & MySQL & PHP versions
    * Server Software
    * Browser name & version
-   * Type of connection (local / distant)  
+   * Type of connection (local / distant)
+   
    What is the expected output? What do you see instead? See the report example below.  
 6. **Be accurate**.  
    Vague statements ( _"it makes an error"_ ) are useless and will probably get
