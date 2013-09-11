@@ -14,13 +14,12 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    Try to reproduce it using the latest [master](https://github.com/YOURLS/YOURLS/archive/master.zip).
    Maybe it has been fixed since the last stable release.
 4. **Give details**.  
-   Give any information that is relevant to the bug: OS used? browser and server software versions?
-   What is the expected output? What do you see instead? See the report example below.  
-   _Template:_
+   Give any information that is relevant to the bug: 
    * YOURLS & MySQL & PHP versions
-   * Server Platform
+   * Server Software
    * Browser name & version
-   * Type of connection (local / distant)
+   * Type of connection (local / distant)  
+   What is the expected output? What do you see instead? See the report example below.  
 6. **Be accurate**.  
    Vague statements ( _"it makes an error"_ ) are useless and will probably get
    your issue closed without particular kindness. A good bug report must not leave others needing
