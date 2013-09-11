@@ -1,6 +1,6 @@
 You want to submit a bug report? Neat! Good bug reports help make YOURLS better. Please <font color="AA0000">read and follow these **rules**</font> before you proceed.
 
-## Rules for bug reports:
+## Rules for bug reports
 
 1. **Make sure it is a bug**.  
    YOURLS has been installed by a few thousands people before you, so if
@@ -15,7 +15,12 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    Maybe it has been fixed since the last stable release.
 4. **Give details**.  
    Give any information that is relevant to the bug: OS used? browser and server software versions?
-   What is the expected output? What do you see instead? See the report example below.
+   What is the expected output? What do you see instead? See the report example below.  
+   _Template:_
+   * YOURLS & MySQL & PHP versions
+   * Server Platform
+   * Browser name & version
+   * Type of connection (local / distant)
 6. **Be accurate**.  
    Vague statements ( _"it makes an error"_ ) are useless and will probably get
    your issue closed without particular kindness. A good bug report must not leave others needing
