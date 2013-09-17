@@ -168,6 +168,9 @@ Adds support for URLs starting with `itms-apps://` and `itms-services://`
 #### [LDAP](https://github.com/k3a/yourls-ldap-plugin)
 Enables use of LDAP for user authentication.
 
+#### [Link Anonymizer](https://github.com/katzwebservices/YOURLS-Link-Anonymizer)
+Generate a link that will take you to an anonymizer service.
+
 #### [log-login](https://github.com/SweBarre/log-login)
 Logs login atempts to YOURLS. To be used with fail2ban.
 
