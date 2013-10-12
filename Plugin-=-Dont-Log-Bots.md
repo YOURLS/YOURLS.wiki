@@ -14,7 +14,7 @@ Ignore bot hits in your stats (both click count as seen in the main admin page a
 /**
 Plugin Name: Don't Log Bots
 Plugin URI: http://yourls.org/
-Description: OMG
+Description: Do not log some bots in stats
 Version: 1.0
 Author: Ozh
 Author URI: http://ozh.org/
