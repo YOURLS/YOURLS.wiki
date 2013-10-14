@@ -47,14 +47,17 @@ A Google Safe Browsing implementation for YOURLS to avoid spam links
 #### [Allow Aliases](http://code.google.com/p/yourls-allow-aliases/)
 Allows same YOURLS instance to work with server alias hostnames (eg both `http://sho.rt/` and `http://mycompany.com`)
 
-#### [API Action](https://github.com/YOURLS/API-action)[[images/ozh.png]]
-Example plugin for YOURLS 1.6+ to show how to implement custom API actions
+#### [Always Preview URL](http://www.doublehelixmediapro.com/yourls-url-preview-plugin/)
+Force link preview before redirection, unless you whitelist a domain.
 
 #### [Antispam](https://github.com/YOURLS/antispam)[[images/ozh.png]]
 Merciless antispam plugin using the 3 major domain blacklists
 
 #### [YOURLS APC Cache](http://blog.yourls.org/2011/06/yourls-apc-cache-plugin/)
 Add support for APC to reduce MySQL queries
+
+#### [API Action](https://github.com/YOURLS/API-action)[[images/ozh.png]]
+Example plugin for YOURLS 1.6+ to show how to implement custom API actions
 
 #### [Auth Manager](https://github.com/nicwaller/yourls-authmgr-plugin)
 Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
