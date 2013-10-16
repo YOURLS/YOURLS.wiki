@@ -59,6 +59,9 @@ Add support for APC to reduce MySQL queries
 #### [API Action](https://github.com/YOURLS/API-action)[[images/ozh.png]]
 Example plugin for YOURLS 1.6+ to show how to implement custom API actions
 
+#### [API Delete](https://github.com/claytondaley/yourls-api-delete)
+Add a "delete" action to the API
+
 #### [Auth Manager](https://github.com/nicwaller/yourls-authmgr-plugin)
 Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
 
