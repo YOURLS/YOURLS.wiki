@@ -140,11 +140,14 @@ Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 #### [Geo API](https://github.com/boxedfish/yourls-Geo-API-plugin)
 Plugin to look up country code from another 3rd party API (geoiplookup.net)
 
-#### [Google Analytics YOURLS Plugin](http://www.matbra.com/en/code/google-analytics-yourls-plugin/)
-Add your Google Analytics tags to admin and stat pages
+#### [Google Analytics for YOURLS](https://bitbucket.org/fnkr/yourls-ga)
+Track clicks using Google Analytics
 
 #### [Google Analytics Link Tagging](http://www.seodenver.com/add-google-analytics-link-tagging-yourls/)
 Add GA tags (utm_source and others) to your shortened links
+
+#### [Google Analytics YOURLS Plugin](http://www.matbra.com/en/code/google-analytics-yourls-plugin/)
+Add your Google Analytics tags to admin and stat pages
 
 ### *<font color="#aaa">H</font>*
 
@@ -236,6 +239,9 @@ Forward the query string on short link to long URL (eg `http://sho.rt/kk?a=1` to
 
 #### [[Random Keywords|Plugin-=-Random-Keywords]][[images/ozh.png]]
 Assign random keywords to shorturls, like bitly (ie `http://sho.rt/hJudjK`)
+
+#### [Redirect with GET](https://bitbucket.org/fnkr/yourls-redirect-with-get)
+Redirect with all GET parameters (eg `sho.rt/abc123?blah` redirects to `longu.rl/somepage?blah`)
 
 #### [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function)
 Remove the Share button and box that toggles the sharing options on the Admin page
