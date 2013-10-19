@@ -8,7 +8,7 @@ More or less planned features. No, there's no ETA.
 
 Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md).
 
-## Version 1.7
+## [v1.7](https://github.com/YOURLS/YOURLS/issues?milestone=3&state=open)
 
 - Improve security with auto-encrypted user passwords
 - Support for PDO and MySQLi
@@ -16,18 +16,19 @@ Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md)
 - Use third party HTTP lib to improve the HTTP API 
 - "Phone Home" feature (collect anonymous stats)
 
-## Version 1.8
+## [v1.8](https://github.com/YOURLS/YOURLS/issues?milestone=5&state=open)
 
 - Cron emulation (#1233)
 
-## Version 2.0
+## [v2.0](https://github.com/YOURLS/YOURLS/issues?milestone=1&state=open)
 
 - Major DB schema rework -- see [[Database Structure]]
 - New design & interface
 - Admin theme API (#1234)
 - Maintenance mode (#221)
+- Global reviewing (e.g. sync with new PHP's features)
 
-## Stuff that should be worked on
+## [Stuff that should be worked on](https://github.com/YOURLS/YOURLS/issues?milestone=4&state=open)
 
 There are things that would greatly or nicely improve YOURLS. When is still undecided, but at any time if you feel like working on one of them, please get in touch :) See [CONTRIBUTING](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md).
 
@@ -42,4 +43,3 @@ There are things that would greatly or nicely improve YOURLS. When is still unde
 - Option management. No more `config.php` editing at all.
 - Proper time zone management. See Issue #1344 and Issue #1321.
 - File editor (for plugins & themes)
-
