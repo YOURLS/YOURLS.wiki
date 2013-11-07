@@ -16,7 +16,7 @@ If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root dire
         <rewrite>
             <rules>
                 <rule name="YOURLS" stopProcessing="true">
-                    <match url="^(.**)$" ignoreCase="false" />
+                    <match url="^(.*)$" ignoreCase="false" />
                     <conditions>
                         <add input="{REQUEST_FILENAME}" matchType="IsFile" ignoreCase="false" negate="true" />
                         <add input="{REQUEST_FILENAME}" matchType="IsDirectory" ignoreCase="false" negate="true" />
@@ -40,7 +40,7 @@ If YOURLS root URL is `http://yoursite/somedir/`, the `web.config` file in this 
         <rewrite>
             <rules>
                 <rule name="YOURLS" stopProcessing="true">
-                    <match url="^(.**)$" ignoreCase="false" />
+                    <match url="^(.*)$" ignoreCase="false" />
                     <conditions>
                         <add input="{REQUEST_FILENAME}" matchType="IsFile" ignoreCase="false" negate="true" />
                         <add input="{REQUEST_FILENAME}" matchType="IsDirectory" ignoreCase="false" negate="true" />
