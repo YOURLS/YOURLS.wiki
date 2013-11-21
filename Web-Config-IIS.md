@@ -13,6 +13,9 @@ If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root dire
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <system.webServer>
+        <security>
+            <requestFiltering allowDoubleEscaping="true" />
+        </security>
         <rewrite>
             <rules>
                 <rule name="YOURLS" stopProcessing="true">
@@ -21,7 +24,7 @@ If YOURLS root URL is `http://yoursite/`, the `web.config` file in the root dire
                         <add input="{REQUEST_FILENAME}" matchType="IsFile" ignoreCase="false" negate="true" />
                         <add input="{REQUEST_FILENAME}" matchType="IsDirectory" ignoreCase="false" negate="true" />
                     </conditions>
-                    <action type="Rewrite" url="yourls-loader.php" appendQueryString="true" />
+                    <action type="Rewrite" url="/yourls-loader.php" appendQueryString="true" />
                 </rule>
             </rules>
         </rewrite>
@@ -37,10 +40,13 @@ If YOURLS root URL is `http://yoursite/somedir/`, the `web.config` file in this 
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <system.webServer>
+        <security>
+            <requestFiltering allowDoubleEscaping="true" />
+        </security>
         <rewrite>
             <rules>
                 <rule name="YOURLS" stopProcessing="true">
-                    <match url="^(.*)$" ignoreCase="false" />
+                    <match url="^somedir/(.*)$" ignoreCase="false" />
                     <conditions>
                         <add input="{REQUEST_FILENAME}" matchType="IsFile" ignoreCase="false" negate="true" />
                         <add input="{REQUEST_FILENAME}" matchType="IsDirectory" ignoreCase="false" negate="true" />
