@@ -30,7 +30,7 @@ function ozh_pubpnf( $args ) {
         $url = $args[0];
        
         // If logged in and don't want to change behavior for logged in users, do nothing
-        if( yourls_is_valid_user() )
+        if( yourls_is_valid_user() === true )
                 return;
        
         // Otherwise, interrupt
