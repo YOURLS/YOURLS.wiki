@@ -15,10 +15,13 @@ Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md)
 - Social bookmarklets
 - Use third party HTTP lib to improve the HTTP API 
 - "Phone Home" feature (collect anonymous stats)
+- Bug fixes like it's raining
 
 ## [v1.8](https://github.com/YOURLS/YOURLS/issues?milestone=5&state=open)
 
 - Cron emulation (#1233)
+- Maybe convert to PDO (see [#1544](https://github.com/YOURLS/YOURLS/issues/1544?source=c#issuecomment-30623214))
+- Write tons of [unit tests](https://github.com/YOURLS/YOURLS-unit-tests)
 
 ## [v2.0](https://github.com/YOURLS/YOURLS/issues?milestone=1&state=open)
 
