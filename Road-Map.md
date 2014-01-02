@@ -14,6 +14,7 @@ Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md)
 - Support for PDO and MySQLi
 - Social bookmarklets
 - Use third party HTTP lib to improve the HTTP API 
+- Proxy support (install YOURLS behind a proxy/firewall)
 - "Phone Home" feature (collect anonymous stats)
 - Bug fixes like it's raining
 
