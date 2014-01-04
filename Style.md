@@ -3,10 +3,10 @@ web development framework.
 
 As such, YOURLS utilizes [LESS CSS](http://lesscss.org/), a dynamic stylesheet language.
 
-# Theme
+## Theme
 If you want to modify YOURLS style for your own good and create a new theme see [[Themes]] wiki page.
 
-# How to?
+## How to?
 **Don't edit `/assets/css` files!**
 If you want to modify YOURLS style for your own good or to submit a fix, edit `/assets/less/yourls.less` and
 recompile this file to `../css/yourls.min.css`. Remember to also minify the resulting CSS file.  
