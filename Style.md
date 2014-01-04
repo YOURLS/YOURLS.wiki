@@ -7,7 +7,7 @@ As such, YOURLS utilizes [LESS CSS](http://lesscss.org/), a dynamic stylesheet l
 If you want to modify YOURLS style for your own good and create a new theme see [[Themes]] wiki page.
 
 ## How to?
-**Don't edit `/assets/css` files!**
+**Don't edit `/assets/css` files!**  
 If you want to modify YOURLS style for your own good or to submit a fix, edit `/assets/less/yourls.less` and
 recompile this file to `../css/yourls.min.css`. Remember to also minify the resulting CSS file.  
 Other `.less` files should be left unmodified, as they all come as is from different dependencies.
