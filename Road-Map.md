@@ -8,23 +8,14 @@ More or less planned features. No, there's no ETA.
 
 Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md).
 
-## [v1.7](https://github.com/YOURLS/YOURLS/issues?milestone=3&state=open)
-
-- Improve security with auto-encrypted user passwords
-- Support for PDO and MySQLi
-- Social bookmarklets
-- Use third party HTTP lib to improve the HTTP API 
-- Proxy support (install YOURLS behind a proxy/firewall)
-- "Phone Home" feature (collect anonymous stats)
-- Bug fixes like it's raining
-
-## [v1.8](https://github.com/YOURLS/YOURLS/issues?milestone=5&state=open)
+## [1.8](https://github.com/YOURLS/YOURLS/issues?milestone=5&state=open)
 
 - Cron emulation (#1233)
-- Maybe convert to PDO (see [#1544](https://github.com/YOURLS/YOURLS/issues/1544?source=c#issuecomment-30623214))
+- *Maybe* convert to PDO (see [#1544](https://github.com/YOURLS/YOURLS/issues/1544?source=c#issuecomment-30623214))
+- Various internal API enhancements
 - Write tons of [unit tests](https://github.com/YOURLS/YOURLS-unit-tests)
 
-## [v2.0](https://github.com/YOURLS/YOURLS/issues?milestone=1&state=open)
+## [2.0](https://github.com/YOURLS/YOURLS/issues?milestone=1&state=open)
 
 - Major DB schema rework -- see [[Database Structure]]
 - New design & interface
@@ -43,7 +34,6 @@ There are things that would greatly or nicely improve YOURLS. When is still unde
 - Archiving hit logs by day/month/year to save DB space (needs cron support I guess) (#372)
 - OAuth, possibly in a core plugin. See http://dev.bitly.com/authentication.html
 - Exporter / Importer (from awe.sm, bitly, less, zipsme...)
-- Unit tests?
 - Option management. No more `config.php` editing at all.
-- Proper time zone management. See Issue #1344 and Issue #1321.
-- File editor (for plugins & themes)
+- Proper time zone management. See Issue #1344 and maybe #1321.
+- File editor ? (for plugins & themes)
