@@ -254,6 +254,9 @@ Removes the triangle from the title of Youtube shortened URL
 
 ### *<font color="#aaa">S</font>*
 
+#### [Semantic Scuttle](https://github.com/jonrandoem/yourls-semanticscuttle)
+Allows the sharing of the URL to a Semantic Scuttle installation.
+
 #### [YOURLS Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
 Adds a username to each created URL, and filters the admin interface.
 
