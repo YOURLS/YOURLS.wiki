@@ -11,6 +11,7 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Install From Git]] — How to quickly get an installation with Git commands
 * [[.htaccess]] — What your `.htaccess` file should look like
 * [[Web Config IIS]] — What your `web.config` file should look like
+* [[Proxy Support]] — Install YOURLS behind a proxy/firewall
 * [[PasswordlessAPI]] — Secure and passwordless API requests
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
@@ -53,7 +54,7 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
 * [[i18n for developers]] — Get your code ready for translations
 * [[Coding Standards]] — YOURLS Coding Standards or your patch won't make it
 * [[Pull Request]] — Read this before you start coding to improve YOURLS
-* [[Database Structure]] — DB schema for YOURLS 1.6 
+* [[Database Structure]] — DB schema for YOURLS 2.0 
 * [[Road Map]] — More or less planned features. No, there's no ETA.
 * [YOURLS XRef](http://yourls.org/xref/) — Cross reference documentation
 
