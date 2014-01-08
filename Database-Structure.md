@@ -1,4 +1,4 @@
-## DB in YOURLS 1.5 and prior
+## DB before YOURLS 2.0
 
 Weak, performance and disk space wise, and does not allow to easily add new features. Need to improve.
 
