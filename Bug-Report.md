@@ -1,5 +1,11 @@
 You want to submit a bug report? Neat! Good bug reports help make YOURLS better. Please <font color="AA0000">read and follow these **rules**</font> before you proceed.
 
+## Security issues
+
+Security issues are a special case. If you find a security hole in YOURLS, disclosing it to the public with opening an issue is not the ideal.
+
+Make 100% sure it is a security hole (same process as bug reports -- read below) but instead of opening an issue, send an email to Ozh, `ozh at ozh dot org`.
+
 ## Rules for bug reports
 
 1. **Make sure it is a bug**.  
@@ -18,7 +24,6 @@ You want to submit a bug report? Neat! Good bug reports help make YOURLS better.
    * YOURLS & MySQL & PHP versions
    * Server Software
    * Browser name & version
-   * Type of connection (local / distant)
    
    What is the expected output? What do you see instead? See the report example below.  
 6. **Be accurate**.  
