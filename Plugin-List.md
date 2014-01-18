@@ -119,6 +119,9 @@ Limit the domains that users can create shortlinks to
 #### [[Dont Log Bots|Plugin-=-Dont-Log-Bots]][[images/ozh.png]]
 Ignore bot hits in your stats (both click count as seen in the main admin page and in detailed stats)
 
+#### [Dont Log Crawlers](https://github.com/luixxiul/dont-log-crawlers/)
+A fork of the above plugin, with more bots filtered out.
+
 #### [Don't Track Admin Clicks](https://github.com/dgw/yourls-dont-track-admins)
 Don't count clicks on short URL if user is logged in
 
