@@ -17,7 +17,7 @@ In plugins, prefix **everything** (functions, classes, global variables, HTML el
 
 ##  Comments
 
-There are **never** too many comments and I'd rather strip a few out before committing a patch than pull my hair trying to understand what's going on.
+There are **never** too many comments and we'd rather strip a few out before committing a patch than pull our hair trying to understand what's going on.
 
 For simple explanations, use inline commenting. For larger explanation, don't hesitation to break in multiple lines using `/** ... **/`
 
@@ -25,11 +25,9 @@ For simple explanations, use inline commenting. For larger explanation, don't he
 ##  Indentation and White Space
 
 Your code must reflect logical structure and be easy on the eye
-- Use tabs at the beginning of a line, spaces mid-line
+- Use blocks of **4 spaces** at the beginning of a line
 - Align as many things as possible where it improves readability
 - Vertically align begining of line blocks and end of blocks with opening and closing parenthesis `()`, brackets `[` and braces `{}`
-
-[[images/indentation.png|align=left]]
 
 Put white space anywhere it will make your code _breathe_
 
@@ -45,7 +43,7 @@ function do_stuff( $param1= 'foo', $param2 = 'bar' ) { ...
 do_stuff( '31337', other_func( 42 ) );
 
 // white space around variable array items 
-$x = $foo['bar'](]); // string, no space = OK
+$x = $foo['bar']; // string, no space = OK
 $y = $foo[ $bar ]; // variable, need spaces
 
 ```
