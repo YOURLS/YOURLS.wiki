@@ -37,7 +37,6 @@ Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcem
 * [[Plugins]] — How to make plugins, the plugin API
 * [[Plugin List]] — Official list of all known plugins for YOURLS
 * A few functional plugin examples live in this wiki to get you started:  
-  * [[Plugin = Dont Log Bots]] — Ignore bots hits in your stats 
   * [[Plugin = Mass Remove Link]] — Mass remove links (by IP, date...) 
   * [[Plugin = Preview URL]] — Preview long URLs before you're redirected
   * [[Plugin = Public Prefix & Shorten]] — Redirect "Prefix n' Shorten" to public interface 
