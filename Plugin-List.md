@@ -116,7 +116,7 @@ Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if a
 #### [Domain Limit](https://github.com/nicwaller/yourls-domainlimit-plugin)
 Limit the domains that users can create shortlinks to
 
-#### [[Dont Log Bots|Plugin-=-Dont-Log-Bots]][[images/ozh.png]]
+#### [Dont Log Bots](https://github.com/YOURLS/dont-log-bots)[[images/ozh.png]]
 Ignore bot hits in your stats (both click count as seen in the main admin page and in detailed stats)
 
 #### [Dont Log Crawlers](https://github.com/luixxiul/dont-log-crawlers/)
