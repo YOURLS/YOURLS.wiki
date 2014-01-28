@@ -18,7 +18,7 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Public Shortening]] — Want to run you own little bitly? Read this.
 * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
-Also, don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides.
+Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides, as well as the [YOURLS Users Newsletter](http://yourls.org/newsletter) (infrequent, low volume)
 
 ## Support & trouble shooting
 
