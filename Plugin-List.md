@@ -102,6 +102,9 @@ A plugin to resolve concurrency issues with the API as described in Issue 765.
 #### [Conditional Toolbar](http://blog.yourls.org/2011/03/yourls-plugin-example-conditional-toolbar/)[[images/ozh.png]]
 A plugin to conditionally enable the toolbar: `http://sho.rt/blah` for normal redirect, `http://sho.rt/tb/blah` for a toolbar
 
+#### [Custom Protocol](https://github.com/YOURLS/custom-protocol)[[images/ozh.png]]
+If the user is known, this plugin adds custom protocol (eg `blah://`) to authorized protocols, otherwise restricts to `http|s`
+
 ### *<font color="#aaa">D</font>*
 
 #### [Disable JSONP](https://github.com/seandrickson/YOURLS-Disable-JSONP)
