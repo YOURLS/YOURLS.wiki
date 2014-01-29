@@ -1,7 +1,5 @@
 Tips and must-do things if you run a public shortening interface.
 
-_This page is a draft_.
-
 ## Public Interface
 
 Want to run your own little *bitly*? You need what is called a **public interface** along with your **private** YOURLS install. Make sure you read [[Private Or Public]] first.
@@ -22,9 +20,11 @@ Install anti spam plugins. See the [[Plugin List]]. Also, read this [blog post](
 
 ## Protocols
 
-Out of the box, YOURLS 1.6+ allows URLs with common protocols such as `ftp://`, `mailto:`, `ssh://` or `facetime://`. This is neat if you trust users, this is most likely unwanted if anyone can shorten links.
+Out of the box, YOURLS 1.6+ allows URLs with common protocols such as `ftp://`, `mailto:`, `ssh://` or `facetime://`. See [[Custom Protocols]] for more info.
 
-### Global
+This is neat if you trust users, this is most likely unwanted if anyone can shorten links. It is easy to define what protocols will be allowed:
+
+### Globally
 
 To **globally** enforce a custom set of allowed protocols and blacklist all others, just add the following at the end of your `config.php`:
 
@@ -42,4 +42,4 @@ Often asked is the question about the kind of webhost and server you need to run
 
 YOURLS itself isn't much of a resource eater. The CPU load is virtually null and a redirection costs nothing. There's only a small SQL cost: each redirection generates 2 `read` queries and 2 `write` queries. Use these numbers to estimate what your web hosting is capable of.
 
-If you need further tweaking, you can install cache plugins or disable the logging.
+If you need further tweaking, you can install cache plugins or disable the logging - read the README.
