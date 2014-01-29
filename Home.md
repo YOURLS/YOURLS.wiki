@@ -16,6 +16,7 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
 * [[Public Shortening]] — Want to run you own little bitly? Read this.
+* [[Custom Protocols]] — Shorten URLs other than `http(s)`
 * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
 Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides, as well as the [YOURLS Users Newsletter](http://yourls.org/newsletter) (infrequent, low volume)
