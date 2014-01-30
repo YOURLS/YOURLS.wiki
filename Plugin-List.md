@@ -146,6 +146,9 @@ Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 
 ### *<font color="#aaa">G</font>*
 
+#### [GA MP](https://github.com/powerthazan/YOURS-GA-MP-Tracking)
+Track YOURLS link clicks with Google Analytics Measurement protocol in Real Time
+
 #### [Geo API](https://github.com/boxedfish/yourls-Geo-API-plugin)
 Plugin to look up country code from another 3rd party API (geoiplookup.net)
 
