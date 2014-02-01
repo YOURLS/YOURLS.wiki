@@ -8,7 +8,8 @@ Are you considering sending a Pull Request? You may make my day. But please read
    of time working on something that will not get merged into the project :-(
 2. **Licensing**  
    By submitting a patch, you agree that your code will be licensed under the same
-   hippie license that YOURLS uses, *aka* the "Do whatever the hell you want with it" license.
+   hippie license that YOURLS uses, *aka* the "Do whatever the hell you want with it" license.  
+   See also [MIT License](https://github.com/YOURLS/YOURLS/blob/master/LICENSE.md) terms.
 3. **Coding Standards**  
    Please adhere to YOURLS [[Coding Standards]]. Make sure you've tested your patch under
    different scenarios (various browsers, non default installation path, etc...)
