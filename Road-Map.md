@@ -6,7 +6,7 @@ More or less planned features. No, there's no ETA.
 
 ## Current versions and earlier
 
-Check the [changelog](https://github.com/YOURLS/YOURLS/blob/master/CHANGELOG.md).
+Check the [changelog](https://github.com/YOURLS/YOURLS/releases).
 
 ## [1.8](https://github.com/YOURLS/YOURLS/issues?milestone=5&state=open)
 
