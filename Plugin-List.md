@@ -182,6 +182,9 @@ Adds support for URLs starting with `itms-apps://` and `itms-services://`
 
 ### *<font color="#aaa">J</font>*
 
+#### [Jappix](https://github.com/jonrandoem/yourls-jappix)
+Adds a JappixMini chat on your YOURLS admin pages
+
 ### *<font color="#aaa">K</font>*
 
 ### *<font color="#aaa">L</font>*
