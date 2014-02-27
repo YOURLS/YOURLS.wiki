@@ -68,7 +68,7 @@ Let's add custom text right after the logo:
 <?php
 // our custom function that adds text
 function my_custom_text() {
-	echo "<p>This is a custom text</p>";
+    echo "<p>This is a custom text</p>";
 }
 
 // Now hook our custom function into the 'html_logo' event
@@ -96,13 +96,13 @@ yourls_add_action( 'pre_redirect', 'warning_redirection' );
 
 // Our custom function that will be triggered when the event occurs
 function warning_redirection( $args ) {
-	$url = $args[0];
-	$code = $args[1];
-	echo "<p>This is a redirection page to: $url</p>";
-	echo "<p>Click <a href='$url'>here</a> to proceed</p>";
-	
-	// Now die so the normal flow of event is interrupted
-	die();
+    $url = $args[0];
+    $code = $args[1];
+    echo "<p>This is a redirection page to: $url</p>";
+    echo "<p>Click <a href='$url'>here</a> to proceed</p>";
+
+    // Now die so the normal flow of event is interrupted
+    die();
 }
 ```
 
@@ -140,10 +140,10 @@ yourls_add_filter( 'random_keyword', 'my_silly_function' );
 
 // Our silly custom function
 function my_silly_function( $original_keyword ) {
-	$silly_keyword = $original_keyword . "iloveyourls";
-	
-	// a filter function MUST return something once its arguments are processed
-	return $silly_keyword;
+    $silly_keyword = $original_keyword . "iloveyourls";
+
+    // a filter function MUST return something once its arguments are processed
+    return $silly_keyword;
 }
 ```
 ### Plugin admin pages
@@ -155,12 +155,12 @@ If you want to make your plugin settings customizable via the web interface, you
 // Register your plugin admin page
 yourls_add_action( 'plugins_loaded', 'myplugin_init' );
 function myplugin_init() {
-	yourls_register_plugin_page( 'myplugin', 'My Plugin', 'myplugin_display_page' );
+    yourls_register_plugin_page( 'myplugin', 'My Plugin', 'myplugin_display_page' );
 }
 
 // The function that will draw the admin page
 function myplugin_display_page() {
-	echo "Hello, World!"
+    echo "Hello, World!"
 }
 ```
 
@@ -192,13 +192,13 @@ yourls_add_action( 'pre_redirect', 'warning_redirection' );
 
 // Our custom function that will be triggered when the event occurs
 function warning_redirection( $args ) {
-	$url  = $args[0](1];);
-	$code = $args[// Print the message
-	echo "<p>This is a redirection page to: $url</p>";
-	echo "<p>Click <a href='$url'>here</a> to proceed</p>";
-		
-	// Now die so the normal flow of event is interrupted
-	die();
+    $url  = $args[0](1);
+    $code = $args[]; // Print the message
+    echo "<p>This is a redirection page to: $url</p>";
+    echo "<p>Click <a href='$url'>here</a> to proceed</p>";
+	
+    // Now die so the normal flow of event is interrupted
+    die();
 }
 
 // hook our custom function into the 'random_keyword' filter
