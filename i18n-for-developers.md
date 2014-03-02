@@ -124,7 +124,7 @@ Once all your code is ready for translation, generate a POT file. You'll need to
 * `yourls_n_noop:1,2`
 * `yourls_nx_noop:1,2`
 
-![poedit keywords](https://raw.github.com/yourls/yourls.pot/screenshots/poedit-strings.png)
+[[images/i18n_keywords.png]]
 
 Configure also the parser to include comments for translators. In PoEdit: File, Preferences, Parsers, PHP: edit and in the `Parser command` add parameter `--add-comments=/`
 
