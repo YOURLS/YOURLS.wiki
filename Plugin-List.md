@@ -110,9 +110,6 @@ If the user is known, this plugin adds custom protocol (eg `blah://`) to authori
 #### [Disable JSONP](https://github.com/seandrickson/YOURLS-Disable-JSONP)
 Disables JSONP access for the YOURLS API.
 
-#### [Disable Prefetch](https://github.com/BlakeGardner/YOURLS-Disable-Prefetch)
-Disables fetching remote pages, to get page title, when adding a new link.
-
 #### [DNSBL](https://github.com/Diftraku/yourls_dnsbl/)
 Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if any malicious activity has been detected.
 
