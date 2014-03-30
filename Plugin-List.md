@@ -158,6 +158,9 @@ Add GA tags (utm_source and others) to your shortened links
 #### [Google Analytics YOURLS Plugin](http://www.matbra.com/en/code/google-analytics-yourls-plugin/)
 Add your Google Analytics tags to admin and stat pages
 
+#### [Google Safe Browsing](https://github.com/YOURLS/google-safe-browsing)[[images/ozh.png]]
+Check every new URL against Google's Safe Browsing Lookup service
+
 ### *<font color="#aaa">H</font>*
 
 #### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
