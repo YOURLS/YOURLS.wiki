@@ -57,6 +57,6 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * [[Road Map]] — More or less planned features. No, there's no ETA.
 * [YOURLS XRef](http://yourls.org/xref/) — Cross reference documentation
 
-## For everyone :-)
+## For everyone :smile:
 
 * [[Donations]]
