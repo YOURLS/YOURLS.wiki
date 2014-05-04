@@ -3,7 +3,7 @@
 **Getting Started**
 * [Releases Downloads](https://github.com/YOURLS/YOURLS/releases)
 * [Current Dev Build](https://github.com/YOURLS/YOURLS/archive/master.zip)
-* [[Available languages|YOURLS-in-your-language]]
+* [[Available Languages|YOURLS-in-your-language]]
 * [[Plugin List]]
 
 **Documentation**
@@ -14,3 +14,4 @@
 **About**
 * [YOURLS.org](http://yourls.org)
 * [Blog](http://blog.yourls.org/)
+* [Twitter](http://twitter.com/YOURLS)
