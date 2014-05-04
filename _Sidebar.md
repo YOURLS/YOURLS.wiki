@@ -1,8 +1,16 @@
-﻿[[images/logo.png]]
-* [Official README](http://yourls.org/)
-* [[Documentation index|Home#documentation]]
+[﻿[[images/logo.png]]](http://yourls.org/)
+
+**Getting Started**
+* [Releases Downloads](https://github.com/YOURLS/YOURLS/releases)
+* [Current Dev Build](https://github.com/YOURLS/YOURLS/archive/master.zip)
 * [[Available languages|YOURLS-in-your-language]]
-* [Latest official release](https://github.com/YOURLS/YOURLS/releases)
-* [Current dev build](https://github.com/YOURLS/YOURLS/archive/master.zip)
-* [[Bug report]]
-* [Important announcements](http://blog.yourls.org/)
+* [[Plugin List]]
+
+**Documentation**
+* [[Wiki|Home]]
+* [Change Log](https://github.com/YOURLS/YOURLS/releases)
+* [Contributing](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md)
+
+**About**
+* [YOURLS.org](http://yourls.org)
+* [Blog](http://blog.yourls.org/)
