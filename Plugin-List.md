@@ -272,7 +272,7 @@ Removes the triangle from the title of Youtube shortened URL
 #### [Semantic Scuttle](https://github.com/jonrandoem/yourls-semanticscuttle)
 Allows the sharing of the URL to a Semantic Scuttle installation.
 
-#### [YOURLS Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
+#### [Separate Users](https://github.com/ianbarber/Yourls-Separate-Users)
 Adds a username to each created URL, and filters the admin interface.
 
 #### [Share Files](http://www.mattytemple.com/projects/yourls-share-files/)
@@ -290,7 +290,7 @@ Enable authentication with Shibboleth
 #### [Show Git Branch](https://github.com/ozh/show-git-branch)
 Using YOURLS on a dev box under Git? Show the current branch in page footer.
 
-#### [YOURLS SimpleDB Clickqueue](https://github.com/ianbarber/Yourls-SimpleDB-Clickqueue)
+#### [SimpleDB Clickqueue](https://github.com/ianbarber/Yourls-SimpleDB-Clickqueue)
 Queue clicks to Amazon SimpleDB before processing. This allows using a regular MySQL store even in the face of a high frequency of writes, without concern of connection limit overflow. Clicks are inserted later into the database via an import job.
 
 #### [Skimlinks](http://www.mattytemple.com/2010/12/yourls-plugin-skimlinks/)
@@ -298,6 +298,9 @@ Push all links through Skimlinks to automatically embed affiliate codes
 
 #### [YOURLS Social Toolbar](http://technicalnotebook.com/wiki/display/DEV/YourLS+Social+Toolbar)
 A fork of the official sample toolbar plugin, with alternative display for Youtube videos.
+
+#### [Static Titles](https://github.com/softius/yourls-static-titles)
+Provide two options to avoid the network traffic when retrieving URL titles.
 
 #### [Swap Short URL](https://github.com/ggwarpig/Yourls-Swap-Short-Url)
 A plugin to have `http://sho.rt/blah` while having YOURLS installed in `http://sho.rt/yourls/`
