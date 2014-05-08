@@ -9,6 +9,8 @@
 * [Change Log](https://github.com/YOURLS/YOURLS/releases)
 * [Road Map](https://github.com/YOURLS/YOURLS/issues/milestones)
 * [Contributing](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md)
+* [[Configuration]]
+* [[API]]
 * **Tips**
   - [[Username Passwords]]
   - [[Private Or Public]]
@@ -23,7 +25,8 @@
   - [[Plugins]]
   - [[Themes]]
   - [[Translations]]
-
+* [[FAQ]]
+* [[Community]]
 
 **About**
 * [YOURLS.org](http://yourls.org)
