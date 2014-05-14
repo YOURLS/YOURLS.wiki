@@ -62,6 +62,9 @@ Example plugin for YOURLS 1.6+ to show how to implement custom API actions
 #### [API Delete](https://github.com/claytondaley/yourls-api-delete)
 Add a "delete" action to the API
 
+#### [Append Query String](https://github.com/drockney/append-qs)
+Appends the query string to a long URL - as is
+
 #### [Auth Manager](https://github.com/nicwaller/yourls-authmgr-plugin)
 Assign users to roles like "Editor" and "Contributor" to limit the changes they are permitted to make (edit URLs, manage plugins...)
 
