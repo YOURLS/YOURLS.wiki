@@ -14,7 +14,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 * [Polish](https://github.com/tomslominski/YOURLS-pl_PL) (`pl_PL`)
 * [Portuguese](https://github.com/oscarmarcelo/YOURLS-pt_PT) (`pt_PT`)
 * [Russian](https://github.com/nsauk/YOURLS-ru_RU) (`ru_RU`)
-* [Simplified Chinese](https://github.com/guox/yourls-zh_CN/) (`zh_CN`)
+* Simplified Chinese: [here](https://github.com/guox/yourls-zh_CN/) and [here](https://github.com/Nilucifel/Yourls_zh-CN) (`zh_CN`)
 * [Spanish](http://cdn.artilanes.net/public/yourls.org/translations/) (`es_ES`)
 
 Your language is not available so you'd like to translate YOURLS? See below!
