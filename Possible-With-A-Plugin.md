@@ -15,9 +15,9 @@ That's idiotic and will get you in trouble. [[Dont Hack Core]]. Make plugins ins
 
 ## There a plugin API for this
 
-Most of the time, feature that are requested won't be implemented into core, but are easily implementable with a plugin. That's the whole point of the [[plugin API|Plugins]] that has been introduced in YOURLS.
+Most of the time, features that are requested won't be implemented into core, but are easily implementable with a plugin. That's the whole point of the [[plugin API|Plugins]] that has been introduced in YOURLS.
 
-If an issue is closed with `WontFix` and `PossibleWithAPlugin`, all you have to do now is get that plugin coded.
+Head to the [[Plugin List]] to check if someone already coded a plugin with this feature, or get that plugin coded.
 
 ## Find a plugin coder
 
