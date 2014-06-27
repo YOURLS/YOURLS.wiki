@@ -3,6 +3,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 ## Available languages
 
 * [Asturian](http://cdn.artilanes.net/public/yourls.org/translations/) (`ast_ES`)
+* [Brazilian](https://github.com/didi3d/YOURLS-pt_BR) (`pt_BR`)
 * [Bulgarian ](https://github.com/VoodooServ/YOURLS-bg_BG) (`bg_BG`)
 * [Dutch](https://github.com/Beun/YOURLS-nl_NL) (`nl_NL`)
 * [French](https://github.com/ozh/YOURLS-fr_FR) (`fr_FR`)
