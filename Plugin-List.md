@@ -221,9 +221,6 @@ Integrate statistics with Piwik
 #### [Piwik-YOURLS](https://github.com/interfasys/piwik-yourls)
 Piwik and a few other features
 
-#### [Poche](https://github.com/jonrandoem/yourls-poche)
-Allows the sharing of the URL to a Poche installation
-
 #### [Popular Clicks](https://github.com/miconda/yourls/tree/master/plugins/popular-clicks)
 Display the top of the most clicked links during past days
 
@@ -324,6 +321,9 @@ Add an underscore * to your shortlink and the user will be shown a page where th
 Avoid spam links with Virustotal
 
 ### *<font color="#aaa">W</font>*
+
+#### [wallabag](https://github.com/jonrandoem/yourls-wallabag)
+Allows the sharing of the URL to a Wallabag installation (previously named Poche)
 
 ### *<font color="#aaa">X</font>*
 
