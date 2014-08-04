@@ -193,6 +193,9 @@ Adds a JappixMini chat on your YOURLS admin pages
 
 ### *<font color="#aaa">K</font>*
 
+#### [Keyword Prefix](https://github.com/jangrewe/yourls-keyword-prefix)
+Adds a defined prefix to your short URLs
+
 ### *<font color="#aaa">L</font>*
 
 #### [LDAP](https://github.com/k3a/yourls-ldap-plugin)
