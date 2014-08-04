@@ -76,6 +76,9 @@ A simple plugin to blacklist domains from shortening URLs
 #### [Blacklist IPs](https://github.com/LudoBoggio/YourlsBlacklistIPs)
 A simple plugin to blacklist IPs from shortening URLs
 
+#### [Bulk Import and Shorten](https://github.com/vaughany/yourls-bulk-import-and-shorten)
+Import links from a CSV file
+
 ### *<font color="#aaa">C</font>*
 
 #### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
@@ -229,6 +232,9 @@ Piwik and a few other features
 
 #### [Popular Clicks](https://github.com/miconda/yourls/tree/master/plugins/popular-clicks)
 Display the top of the most clicked links during past days
+
+#### [Popular Clicks Extended](https://github.com/vaughany/yourls-popular-clicks-extended)
+Shows which short links get clicked the most during a specific time frame
 
 #### [Popular Links](http://laaatech.com/yourls-plugin-popular-links)
 Adds an admin page that displays your shortener's most popular links
