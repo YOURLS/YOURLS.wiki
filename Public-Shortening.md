@@ -14,7 +14,7 @@ Similarly, you can run a public API with a private install. There is also a samp
 
 ## Spam
 
-If you run a public interface, you'll have spam. If you're not prepared, your webhost will not like it and eventually shut your account down.
+If you run a public interface, you'll have [[spam]]. If you're not prepared, your webhost will not like it and eventually shut your account down.
 
 Install anti spam plugins. See the [[Plugin List]]. Also, read this [blog post](http://blog.yourls.org/2013/03/getting-spam-links-in-yourls-read-this/).
 
