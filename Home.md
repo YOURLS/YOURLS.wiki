@@ -31,6 +31,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * [[Bug Report]] — If you want to report a bug, you must read this.
 * [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
 * [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
+* [[Spam]] — Getting unwanted links shortened? Read this.
 
 ## Translations
 
