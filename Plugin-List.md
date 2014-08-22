@@ -38,6 +38,8 @@ You made a plugin? Awesome news! Getting your plugin listed here is easy:
 #### [302-Instead](https://github.com/EpicPilgrim/302-instead)
 Send a 302 (temporary) redirect instead of 301 (permanent), for sites where shortlinks may change
 
+#### [302-Instead](https://github.com/timcrockford/302-instead)
+A fork of previous plugin, with some more options
 
 ### *<font color="#aaa">A</font>*
 
@@ -61,6 +63,9 @@ Example plugin for YOURLS 1.6+ to show how to implement custom API actions
 
 #### [API Delete](https://github.com/claytondaley/yourls-api-delete)
 Add a "delete" action to the API
+
+#### [API Edit URL](https://github.com/timcrockford/yourls-api-edit-url)
+Add an "update" action to the API to edit a URL, and a "geturl" action to get the long URL of a short URL
 
 #### [Append Query String](https://github.com/drockney/append-qs)
 Appends the query string to a long URL - as is
@@ -318,6 +323,9 @@ Provide two options to avoid the network traffic when retrieving URL titles.
 A plugin to have `http://sho.rt/blah` while having YOURLS installed in `http://sho.rt/yourls/`
 
 ### *<font color="#aaa">T</font>*
+
+#### [Track Custom Keyword](https://github.com/timcrockford/track-custom-keywords)
+Add a new field to YOURLS designed to track if a keyword was randomly assigned or manually specified
 
 #### [Tuber](http://williamscastillo.com/code/yourls/tuber/)
 Show the videos that you bookmark in their own page instead of redirecting to the video page. Works with Youtube, Vimeo, Blip.tv and DailyMotion. 
