@@ -215,6 +215,9 @@ Enables use of LDAP for user authentication.
 #### [Link Anonymizer](https://github.com/katzwebservices/YOURLS-Link-Anonymizer)
 Generate a link that will take you to an anonymizer service.
 
+#### [Link List](https://github.com/ruthtillman/yourls-linklist)
+List recent links added, in the admin interface or on a public page
+
 #### [log-login](https://github.com/SweBarre/log-login)
 Logs login atempts to YOURLS. To be used with fail2ban.
 
