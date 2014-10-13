@@ -47,7 +47,7 @@ A fork of previous plugin, with some more options
 A Google Safe Browsing implementation for YOURLS to avoid spam links
 
 #### [Allow Aliases](http://code.google.com/p/yourls-allow-aliases/)
-Allows same YOURLS instance to work with server alias hostnames (eg both `http://sho.rt/` and `http://mycompany.com`)
+Allows same YOURLS instance to work with server alias hostnames (eg multiple domains such as `http://sho.rt/` and `http://mycompany.com`)
 
 #### [Always Preview URL](http://www.doublehelixmediapro.com/yourls-url-preview-plugin/)
 Force link preview before redirection, unless you whitelist a domain.
