@@ -226,6 +226,9 @@ Logs login atempts to YOURLS. To be used with fail2ban.
 #### [[Mass Remove Link|Plugin-=-Mass-Remove-Link]][[images/ozh.png]]
 Remove several links at once. Select by date, date range, IP or URL matching.
 
+#### [Memcached](https://github.com/alexalouit/Yourls-Memcached)
+Memcached plugin for YOURLS
+
 #### [Multi User](http://www.matbra.com/en/code/multi-user-yourls-plugin/)
 Add support for multiple users
 
