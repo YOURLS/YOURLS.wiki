@@ -101,6 +101,9 @@ Make YOURLS case insensitive: if you create `http://sho.rt/MyLink`, then variati
 #### [Change Error Messages](http://code.google.com/p/yourls-change-error-messages/)
 Changes the error message when a keyword or URL already exists and displays the long URL.
 
+#### [Change Password](https://github.com/vvanasten/YOURLS-Change-Password)
+Allow users to change their password via the administration interface.
+
 #### [Check URL](http://code.google.com/p/yourls-check-url/)
 Check if a long URL is reachable before creating a short URL
 
