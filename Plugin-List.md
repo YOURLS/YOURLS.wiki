@@ -163,6 +163,9 @@ Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 #### [GA MP](https://github.com/powerthazan/YOURS-GA-MP-Tracking)
 Track YOURLS link clicks with Google Analytics Measurement protocol in Real Time
 
+#### [Git Version](https://github.com/chtaube/YOURLS-plugin-gitversion)
+Add version information from the git repository into the footer of the admin page
+
 #### [Geo API](https://github.com/boxedfish/yourls-Geo-API-plugin)
 Plugin to look up country code from another 3rd party API (geoiplookup.net)
 
