@@ -235,6 +235,9 @@ Remove several links at once. Select by date, date range, IP or URL matching.
 #### [Memcached](https://github.com/alexalouit/Yourls-Memcached)
 Memcached plugin for YOURLS
 
+#### [Meta Redirect](https://github.com/pureexe/Yourls-meta-redirect)
+Redirect using HTML meta tag when you prepend the short URL with an underscore (eg `http://sho.rt/_bleh`)
+
 #### [Multi User](http://www.matbra.com/en/code/multi-user-yourls-plugin/)
 Add support for multiple users
 
