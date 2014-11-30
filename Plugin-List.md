@@ -107,9 +107,6 @@ Allow users to change their password via the administration interface.
 #### [Check URL](http://code.google.com/p/yourls-check-url/)
 Check if a long URL is reachable before creating a short URL
 
-#### [Cloudflare](https://github.com/Diftraku/yourls_cloudflare)
-Fixes the incoming IPs when using YOURLS on a CloudFlare-activated domain
-
 #### [API Concurrency Fix](https://bitbucket.org/laceous/yourls-concurrency-fix)
 A plugin to resolve concurrency issues with the API as described in Issue 765.
 
@@ -301,6 +298,9 @@ Remove the Share button and box that toggles the sharing options on the Admin pa
 
 #### [Remove YouTube Play Indicator](https://github.com/UltraNurd/youtube-play-indicator)
 Removes the triangle from the title of Youtube shortened URL
+
+#### [Reverse Proxy](https://github.com/Diftraku/yourls_reverseproxy)
+Fixes the user IPs to point to the actual user instead of your cloud provider’s infrastructure IPs (Cloudflare, Heroku...)
 
 ### *<font color="#aaa">S</font>*
 
