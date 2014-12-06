@@ -1,4 +1,4 @@
-﻿Twitter are Facebook are fun but are **NOT** a convenient way for troubleshooting or support requests.
+﻿Twitter and Facebook are fun but are **NOT** a convenient way for troubleshooting or support requests.
 
 Support through Twitter or Facebook = support for you only that no one else would be able to search = time wasted for everybody.
 
