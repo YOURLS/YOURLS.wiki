@@ -28,6 +28,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 ## Support & trouble shooting
 
 * [[Support Requests]] — Not with Twitter.
+* [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
 * [[Bug Report]] — If you want to report a bug, you must read this.
 * [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
 * [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
