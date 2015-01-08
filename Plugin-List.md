@@ -229,6 +229,9 @@ Logs login atempts to YOURLS. To be used with fail2ban.
 #### [[Mass Remove Link|Plugin-=-Mass-Remove-Link]][[images/ozh.png]]
 Remove several links at once. Select by date, date range, IP or URL matching.
 
+#### [Mass Update](https://github.com/Binarypark/yourls-api-mass-update)
+Adds an API action to mass update links from `old_domain` to `new_domain`
+
 #### [Memcached](https://github.com/alexalouit/Yourls-Memcached)
 Memcached plugin for YOURLS
 
