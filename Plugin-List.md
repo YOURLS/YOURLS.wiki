@@ -180,6 +180,9 @@ Check every new URL against Google's Safe Browsing Lookup service
 
 ### *<font color="#aaa">H</font>*
 
+#### [hexdec](https://github.com/plttn/yourls-hexdec)
+Changes the sequential keywords from base36 to base16 (ie `[0-9a-f]`)
+
 #### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
