@@ -359,6 +359,9 @@ Add an underscore * to your shortlink and the user will be shown a page where th
 
 ### *<font color="#aaa">U</font>*
 
+#### [Upload and Shorten](https://github.com/fredl99/YOURLS-Upload-and-Shorten)
+Upload and share files with YOURLS
+
 ### *<font color="#aaa">V</font>*
 
 #### [Virustotal for YOURLS](http://pastie.org/1833229)
