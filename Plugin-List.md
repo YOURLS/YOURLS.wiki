@@ -166,9 +166,6 @@ Add version information from the git repository into the footer of the admin pag
 #### [Geo API](https://github.com/boxedfish/yourls-Geo-API-plugin)
 Plugin to look up country code from another 3rd party API (geoiplookup.net)
 
-#### [Google Analytics for YOURLS](https://bitbucket.org/fnkr/yourls-ga)
-Track clicks using Google Analytics
-
 #### [Google Analytics Link Tagging](http://www.seodenver.com/add-google-analytics-link-tagging-yourls/)
 Add GA tags (utm_source and others) to your shortened links
 
