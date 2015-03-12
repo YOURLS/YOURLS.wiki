@@ -13,7 +13,7 @@ So, yes, feature requests are often closed with `WontFix`.
 
 That's idiotic and will get you in trouble. [[Dont Hack Core]]. Make plugins instead.
 
-## There a plugin API for this
+## There is a plugin API for this
 
 Most of the time, features that are requested won't be implemented into core, but are easily implementable with a plugin. That's the whole point of the [[plugin API|Plugins]] that has been introduced in YOURLS.
 
