@@ -19,7 +19,7 @@ The plugin file `plugin.php` needs to begin with a header like the following one
 <?php
 /*
 Plugin Name: My Sample Plugin
-Plugin URI: http://mysite.com/yourls-sample-plugin/
+Plugin URI: http://your-own-domain-here.com/articles/hey-test-my-sample-plugin/
 Description: This plugin does something and something else
 Version: 1.0
 Author: Ozh
@@ -52,13 +52,13 @@ yourls_do_action( 'redirect_shorturl', $url );
 
 The steps to create an action function are:
 
-1. define a custom PHP function that should execute when a particular event occurs;
-2. hook your function to the particular event, using YOURLS functions `yourls_add_action()`;
+1. define a custom PHP function `my_event_function()` that you want to execute when the event `'that_event'` occurs;
+2. hook your function to the particular event, using YOURLS functions `yourls_add_action();`. The syntax will be: `yourls_add_action( 'my_event_function', 'that_event' );`
 3. put your custom function and its hook into a plugin file
 
 #### Example of a simple Action function
 
-When an admin page is sent to the browser, after the YOURLS logo has been printed an event occurs
+When an admin page is sent to the browser, after the YOURLS logo has been printed, an [event occurs in YOURLS core](https://github.com/YOURLS/YOURLS/blob/1.7/includes/functions-html.php#L15):
 ```php
 yourls_do_action( 'html_logo' );
 ```
@@ -119,20 +119,20 @@ $value = yourls_apply_filter( 'some_filter', $value );
 
 The steps to create a filter function are:
 
-1. define a custom PHP function that accepts arguments, process them and *return* them;
+1. define a custom PHP function `my_filter_function()` that accepts arguments, process them and *return* them;
 1. hook your function to the particular filter, using YOURLS function `yourls_add_filter()`;
 1. put your custom function and its hook into a plugin file.
   
 #### Example of a filter function
 
-When a short URL is created with no custom keyword provided, a random (actually, sequential) keyword is generated. Then this keyword goes through the following filter:
+When a short URL is created with no custom keyword provided, a random (actually, sequential) keyword is generated. Then this keyword goes through [the following filter](https://github.com/YOURLS/YOURLS/blob/1.7/includes/functions.php#L269):
 ```php
 $keyword = yourls_apply_filter( 'random_keyword', $keyword );
 ```
 
 If a custom function hooks into the 'random_keyword' filter, it will be sent `$keyword` as an argument.
 
-Let's append 'iloveyourls' to every sequential keyword, so that the generated shorturl become `http://site.com/abciloveyourls` instead of `http://site.com/abc`
+Let's append 'iloveyourls' to every sequential keyword, so that the generated shorturl become `http://sho.rt/abciloveyourls` instead of `http://sho.rt/abc`
 ```php
 <?php
 // hook our custom function into the 'random_keyword' filter
@@ -146,6 +146,11 @@ function my_silly_function( $original_keyword ) {
     return $silly_keyword;
 }
 ```
+
+### Advanced syntax for hooks
+
+There are different ways to hook functions into actions or filters: read the page [[Advanced Hook Syntax]]
+
 ### Plugin admin pages
 
 If you want to make your plugin settings customizable via the web interface, you can register a "plugin page" that will appear as a sub-item under the Plugins menu.
