@@ -185,7 +185,7 @@ In this empty `plugin.php` paste the following code:
 <?php
 /*
 Plugin Name: My First Plugin
-Plugin URI: http://code.google.com/p/yourls/wiki/Plugins
+Plugin URI: https://github.com/YOURLS/YOURLS/wiki/Plugins
 Description: Sample (pointless) plugin that interrupts short URLs redirection and creates absurdly long short URLs
 Version: 1.0
 Author: Ozh
