@@ -337,6 +337,9 @@ Push all links through Skimlinks to automatically embed affiliate codes
 #### [YOURLS Social Toolbar](http://technicalnotebook.com/wiki/display/DEV/YourLS+Social+Toolbar)
 A fork of the official sample toolbar plugin, with alternative display for Youtube videos.
 
+#### [YOURLS SQLite](https://github.com/ozh/yourls-sqlite)
+SQLite driver for YOURLS
+
 #### [Static Titles](https://github.com/softius/yourls-static-titles)
 Provide two options to avoid the network traffic when retrieving URL titles.
 
