@@ -1,7 +1,5 @@
 Getting spam links shortened and added in your YOURLS install? Read this.
 
-**draft document -- to be polished**
-
 ## Do you have a public interface?
 
 Anyone can shorten any link on your own little bitly? Duh. Read the page about [[Public Shortening]].
@@ -33,7 +31,7 @@ Sometimes your account may be compromised at the FTP level: it won't hurt to cha
 
 ## Tailor-made counter measures
 
-* Add a captcha (yuck) on your public interface
+* Add a [captcha on your public interface](http://blog.yourls.org/2015/05/integrating-the-new-google-recaptcha-with-yourls/)
 * Block specific IP, IP ranges or country with your .htaccess file -- implementation will depend on your server config, ask Google and/or your server admin
 * ... ?
 
