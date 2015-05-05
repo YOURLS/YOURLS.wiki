@@ -165,3 +165,11 @@ class Hack_The_Page_Title{
 
 new Hack_The_Page_Title;
 ```
+
+## Further hook hacking
+
+Removing filters using function `yourls_remove_filter()` or checking if a hook has a filter with `yourls_has_filter()` uses the same syntax to refer to a function. See for instance this simple example of how to [add, check and remove a filter within a YOURLS plugin class](https://gist.github.com/ozh/988a49419d4b34c431ad).
+
+Actions work exactly the same as filters, and the same syntax can be used to add, check or remove an action.
+
+Note that you cannot easily remove (or check the existence of) a hook that has been added with an anonymous function. In most cases, this syntax should be avoided.
