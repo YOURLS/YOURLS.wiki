@@ -180,6 +180,9 @@ Check every new URL against Google's Safe Browsing Lookup service
 #### [hexdec](https://github.com/plttn/yourls-hexdec)
 Changes the sequential keywords from base36 to base16 (ie `[0-9a-f]`)
 
+#### [Hide Referrer](https://github.com/Sire/yourls-hide-referrer)
+Hide referrer on all or some short links
+
 #### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
