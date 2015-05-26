@@ -27,10 +27,6 @@ You made a plugin? Awesome news! Getting your plugin listed here is easy:
 - [[How to write YOURLS plugins|Plugins]] is your first crash course
 - The official [YOURLS Blog](http://blog.yourls.org/) is a place for announcements and YOURLS plugins news
 
-## Again
-
-**This page is not meant to file plugin requests or suggestions**. For plugin requests see wiki page [[Possible With A Plugin]]
-
 ﻿**Skip**: [0-9](Plugin-List#wiki-0-9) | [A](Plugin-List#wiki-a) | [B](Plugin-List#wiki-b) | [C](Plugin-List#wiki-c) | [D](Plugin-List#wiki-d) | [E](Plugin-List#wiki-e) | [F](Plugin-List#wiki-f) | [G](Plugin-List#wiki-g) | [H](Plugin-List#wiki-h) | [I](Plugin-List#wiki-i) | [J](Plugin-List#wiki-j) | [K](Plugin-List#wiki-k) | [L](Plugin-List#wiki-l) | [M](Plugin-List#wiki-m) | [N](Plugin-List#wiki-n) | [O](Plugin-List#wiki-o) | [P](Plugin-List#wiki-p) | [Q](Plugin-List#wiki-q) | [R](Plugin-List#wiki-r) | [S](Plugin-List#wiki-s) | [T](Plugin-List#wiki-t) | [U](Plugin-List#wiki-u) | [V](Plugin-List#wiki-v) | [W](Plugin-List#wiki-w) | [X](Plugin-List#wiki-x) | [Y](Plugin-List#wiki-y) | [Z](Plugin-List#wiki-z)
 
 ### *<font color="#aaa">0-9</font>*
@@ -45,6 +41,9 @@ A fork of previous plugin, with some more options
 
 #### [Abuse Desk for YOURLS](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 A Google Safe Browsing implementation for YOURLS to avoid spam links
+
+#### [Advanced Reserved URLs](https://github.com/josheby/yourls-advanced-reserved-urls)
+Extends the reserved word functionality, blocking short URLs containing reserved words, even if mixed case or written in leetspeak
 
 #### [Allow Aliases](http://code.google.com/p/yourls-allow-aliases/)
 Allows same YOURLS instance to work with server alias hostnames (eg multiple domains such as `http://sho.rt/` and `http://mycompany.com`)
