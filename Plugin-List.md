@@ -37,6 +37,9 @@ Send a 302 (temporary) redirect instead of 301 (permanent), for sites where shor
 #### [302-Instead](https://github.com/timcrockford/302-instead)
 A fork of previous plugin, with some more options
 
+#### [404-Redirect](https://github.com/1Conan/404-redirect-YOURLS)
+Set the 404 header if the link ID is unknown
+
 ### *<font color="#aaa">A</font>*
 
 #### [Abuse Desk for YOURLS](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
