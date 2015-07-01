@@ -2,7 +2,7 @@ Nginx full support is an on-going and community driven effort. The server config
 
 So far the most *works-for-all* configuration seems to be [the following one](https://github.com/YOURLS/YOURLS/issues/1715#issuecomment-50729488):
 
-```conf
+```nginx
 server {
 
   # Listen IPv4 & v6
