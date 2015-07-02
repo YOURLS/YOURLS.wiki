@@ -298,6 +298,9 @@ Forward the query string on short link to long URL (eg `http://sho.rt/kk?a=1` to
 #### [Random Keywords](https://github.com/YOURLS/random-keywords)[[images/ozh.png]]
 Assign random keywords to shorturls, like bitly (ie `http://sho.rt/hJudjK`)
 
+#### [Redirect Index](https://github.com/tomslominski/yourls-redirect-index)
+Redirect the user to another site if they go to the base directory of your YOURLS installation
+
 #### [Redirect with GET](https://bitbucket.org/fnkr/yourls-redirect-with-get)
 Redirect with all GET parameters (eg `sho.rt/abc123?blah` redirects to `longu.rl/somepage?blah`)
 
