@@ -86,6 +86,9 @@ A simple plugin to blacklist IPs from shortening URLs
 #### [Bulk Import and Shorten](https://github.com/vaughany/yourls-bulk-import-and-shorten)
 Import links from a CSV file
 
+#### [Bulk URL Shortening](https://github.com/tdakanalis/bulk_api_bulkshortener)
+Shortening of multiple URLs with one API request
+
 ### *<font color="#aaa">C</font>*
 
 #### [Cache Stat Pages](https://github.com/YOURLS/cache-stats-pages)[[images/ozh.png]]
