@@ -157,6 +157,9 @@ Allow to select 3XX Status Code to return per keyword
 #### [Fishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 Prevent spam links using Fishtank's API
 
+#### [Fix long URLs](https://github.com/adigitalife/yourls-fix-long-url)
+Fix long URLs that contain %20 and other similar encodings
+
 #### [Force Lowercase](https://github.com/YOURLS/force-lowercase)[[images/ozh.png]]
 Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 
