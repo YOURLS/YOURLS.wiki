@@ -48,8 +48,11 @@ A Google Safe Browsing implementation for YOURLS to avoid spam links
 #### [Advanced Reserved URLs](https://github.com/josheby/yourls-advanced-reserved-urls)
 Extends the reserved word functionality, blocking short URLs containing reserved words, even if mixed case or written in leetspeak
 
-#### [Allow Aliases](http://code.google.com/p/yourls-allow-aliases/)
-Allows same YOURLS instance to work with server alias hostnames (eg multiple domains such as `http://sho.rt/` and `http://mycompany.com`)
+#### [Advanced Reserved URLs](https://github.com/josheby/yourls-advanced-reserved-urls)
+Extends the reserved word functionality, blocking short URLs containing reserved words, even if mixed case or written in leetspeak
+
+#### [Admin reCaptcha](https://github.com/armujahid/Admin-reCaptcha)
+Spam protection for private YOURLS admin interface with reCaptcha
 
 #### [Always Preview URL](http://www.doublehelixmediapro.com/yourls-url-preview-plugin/)
 Force link preview before redirection, unless you whitelist a domain.
