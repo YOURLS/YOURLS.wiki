@@ -54,6 +54,9 @@ Extends the reserved word functionality, blocking short URLs containing reserved
 #### [Admin reCaptcha](https://github.com/armujahid/Admin-reCaptcha)
 Spam protection for private YOURLS admin interface with reCaptcha
 
+#### [Allow Forward Slashes in Short URLs](https://github.com/williambargent/YOURLS-Forward-Slash-In-Urls)
+Just as the name says.
+
 #### [Always Preview URL](http://www.doublehelixmediapro.com/yourls-url-preview-plugin/)
 Force link preview before redirection, unless you whitelist a domain.
 
