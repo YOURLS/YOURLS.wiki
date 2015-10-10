@@ -354,6 +354,9 @@ Using YOURLS on a dev box under Git? Show the current branch in page footer.
 #### [SimpleDB Clickqueue](https://github.com/ianbarber/Yourls-SimpleDB-Clickqueue)
 Queue clicks to Amazon SimpleDB before processing. This allows using a regular MySQL store even in the face of a high frequency of writes, without concern of connection limit overflow. Clicks are inserted later into the database via an import job.
 
+#### [Simple Charset](https://github.com/giveforward/yourls-simplecharset)
+Define a custom character set for your short URLs (for instance to generate shorturls only using letters "23456bcdefxyz")
+
 #### [Skimlinks](http://www.mattytemple.com/2010/12/yourls-plugin-skimlinks/)
 Push all links through Skimlinks to automatically embed affiliate codes
 
