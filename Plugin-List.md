@@ -169,6 +169,9 @@ Fix long URLs that contain %20 and other similar encodings
 #### [Force Lowercase](https://github.com/YOURLS/force-lowercase)[[images/ozh.png]]
 Force lowercase so `http://sho.rt/ABC` → `http://sho.rt/abc`
 
+#### [Fuzzy Keyword Suggestions](https://github.com/philhagen/ltc-fuzzy-keyword-suggestions)
+Handles typos and other "near-misses" for any shortened link (eg if you have `sho.rt/dh1ik` but someone types `sho.rt/dhlik`, the 404 page will show suggestions for similar short URLs)
+
 ### *<font color="#aaa">G</font>*
 
 #### [GA MP](https://github.com/powerthazan/YOURS-GA-MP-Tracking)
