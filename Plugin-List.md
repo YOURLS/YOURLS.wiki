@@ -351,6 +351,9 @@ In the Quick Share box, add a one-click share to Tumblr link.
 #### [Shibboleth](https://github.com/fuero/yourls-shibboleth)
 Enable authentication with Shibboleth
 
+#### [ShortShort](https://bitbucket.org/abaumg/yourls-shortshort/)
+Checks if a URL is already shortened (e.g. t.co, bit.ly, youtu.be) to avoid nested shortened links.
+
 #### [Show Git Branch](https://github.com/ozh/show-git-branch)
 Using YOURLS on a dev box under Git? Show the current branch in page footer.
 
