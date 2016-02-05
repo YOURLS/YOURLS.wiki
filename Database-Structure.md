@@ -5,7 +5,7 @@ Weak, performance and disk space wise, and does not allow to easily add new feat
 [[images/yourls-db-15.png]]
 
 
-## DB in YOURLS 2.0
+## DB in YOURLS 2.0 (future version, no ETA)
 
 [[images/yourls-db-16.png]]
 
