@@ -246,6 +246,9 @@ Logs login atempts to YOURLS. To be used with fail2ban.
 
 ### *<font color="#aaa">M</font>*
 
+#### [Mailto](https://github.com/peterberbec/yourls-mailto)
+Adds a "mailto:" sharing option, next to Twitter and Facebook
+
 #### [[Mass Remove Link|Plugin-=-Mass-Remove-Link]][[images/ozh.png]]
 Remove several links at once. Select by date, date range, IP or URL matching.
 
