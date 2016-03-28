@@ -5,6 +5,9 @@ Facing a problem? Something isn't working as expected? Before submitting a new i
 
 99% of the time, errors are caused by a **user error** in their config file or server configuration. Double check your config, read the readme and all the pages here in this wiki.
 
+## Disable plugins
+
+Make sure one of your plugins isn't causing the issue. Disable them all, see if things works, and if so, re-enable plugins one by one with tests each time till you find the culprit. It could be either a plugin on its own, or two plugins conflicting with each other.
 
 ## Enable debugging mode
 
