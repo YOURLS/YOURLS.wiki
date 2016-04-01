@@ -291,6 +291,9 @@ Adds an admin page that displays your shortener's most popular links
 #### [[Preview URL|Plugin-=-Preview-URL]][[images/ozh.png]]
 Add the character '~' to a short URL to display a preview screen before redirection
 
+#### [Preview URL with QR Code](https://github.com/dennydai/yourls-preview-url-with-qrcode)
+Add the character '~' to a short URL to display a preview screen & QR code before redirection
+
 #### [[Public "Prefix n' Shorten"|Plugin-=-Public-Prefix-&-Shorten]][[images/ozh.png]]
 Redirect `http://sho.rt/http://someurl.com/` to a public interface instead of the admin area
 
