@@ -152,6 +152,9 @@ Don't count clicks on short URL if user is logged in
 #### [Edition Logger](https://github.com/esuarezsantana/yourls-edition-logger)
 Logs to a file every url insertion, deletion, or modification, to provide traceability of users' actions allowing an open edition policy.
 
+#### [Every Click Counts](https://github.com/BstName/every-click-counts)
+Click count include multiple clicks for the same client (ie there will be no browser caching of the redirection)
+
 ### *<font color="#aaa">F</font>*
 
 #### [Fallback URL](http://diegopeinador.blogspot.fr/2013/04/fallback-url-simple-plugin-for-yourls.html)
