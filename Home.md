@@ -10,12 +10,12 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Requirements]] — Minimal configuration to run YOURLS
 * [[.htaccess]] — What your `.htaccess` file should look like
 * [[Web Config IIS]] — What your `web.config` file should look like
-* [[Nginx configuration]] — What your `nginx.conf` file *may* look like
+* Other servers — See [[Nginx configuration]] and [Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
 * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
-Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides, as well as the [YOURLS Users Newsletter](http://yourls.org/newsletter) (infrequent, low volume)
+Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides
 
 ### Advanced
 * [[Install From Git]] — How to quickly get an installation with Git commands
