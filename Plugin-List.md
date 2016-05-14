@@ -54,6 +54,9 @@ Extends the reserved word functionality, blocking short URLs containing reserved
 #### [Admin reCaptcha](https://github.com/armujahid/Admin-reCaptcha)
 Spam protection for private YOURLS admin interface with reCaptcha
 
+#### [Allow Aliases](https://github.com/adigitalife/yourls-allow-aliases)
+Allow YOURLS to work with alias hostnames for the server
+
 #### [Allow Forward Slashes in Short URLs](https://github.com/williambargent/YOURLS-Forward-Slash-In-Urls)
 Just as the name says.
 
