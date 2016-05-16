@@ -45,6 +45,9 @@ Set the 404 header if the link ID is unknown
 #### [Abuse Desk for YOURLS](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 A Google Safe Browsing implementation for YOURLS to avoid spam links
 
+#### [Access Control Allow Origin](https://github.com/TEODE/yourls-access-control-allow-origin)
+Prevents CORS issue with domain CNAMES and aliases for admin actions
+
 #### [Advanced Reserved URLs](https://github.com/josheby/yourls-advanced-reserved-urls)
 Extends the reserved word functionality, blocking short URLs containing reserved words, even if mixed case or written in leetspeak
 
