@@ -112,16 +112,16 @@ Enable authentication through a CAS server
 #### [Case Insensitive](https://github.com/seandrickson/YOURLS-Case-Insensitive/)
 Makes all keywords case insensitive (creates and calls all keywords lowercase)
 
-#### [Case Insensitive](http://code.google.com/p/yourls-case-insensitive/)
+#### [Case Insensitive](https://github.com/adigitalife/yourls-case-insensitive)
 Make YOURLS case insensitive: if you create `http://sho.rt/MyLink`, then variations like `mylink` or `MYLINK` will redirect to the same URL.
 
-#### [Change Error Messages](http://code.google.com/p/yourls-change-error-messages/)
+#### [Change Error Messages](https://github.com/adigitalife/yourls-change-error-messages)
 Changes the error message when a keyword or URL already exists and displays the long URL.
 
 #### [Change Password](https://github.com/vvanasten/YOURLS-Change-Password)
 Allow users to change their password via the administration interface.
 
-#### [Check URL](http://code.google.com/p/yourls-check-url/)
+#### [Check URL](https://github.com/adigitalife/yourls-check-url)
 Check if a long URL is reachable before creating a short URL
 
 #### [API Concurrency Fix](https://bitbucket.org/laceous/yourls-concurrency-fix)
@@ -209,7 +209,7 @@ Changes the sequential keywords from base36 to base16 (ie `[0-9a-f]`)
 #### [Hide Referrer](https://github.com/Sire/yourls-hide-referrer)
 Hide referrer on all or some short links
 
-#### [http-proxy](http://code.google.com/p/yourls-http-proxy/)
+#### [HTTP Proxy](https://github.com/adigitalife/yourls-http-proxy)
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
 ### *<font color="#aaa">I</font>*
