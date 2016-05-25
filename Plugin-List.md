@@ -236,6 +236,9 @@ Adds a JappixMini chat on your YOURLS admin pages
 
 ### *<font color="#aaa">K</font>*
 
+#### [Keywords, Charset & Length](https://github.com/peterberbec/yourls-keyword_charset_length)
+Custom charset, custom link length and random short urls, all in one plugin, with an admin panel.
+
 #### [Keyword Prefix](https://github.com/jangrewe/yourls-keyword-prefix)
 Adds a defined prefix to your short URLs
 
