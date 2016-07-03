@@ -212,6 +212,9 @@ Hide referrer on all or some short links
 #### [HTTP Proxy](https://github.com/adigitalife/yourls-http-proxy)
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
+#### [HTTP status per link](https://github.com/Jelle-S/YOURLS-http-status-per-link)
+Plugin to allow you to select `3XX` Status Code to return per keyword.
+
 ### *<font color="#aaa">I</font>*
 
 #### [Identi.ca for YOURLS](http://blog.yourls.org/2011/04/yourls-identi-ca-and-tumblr-plugins/)
