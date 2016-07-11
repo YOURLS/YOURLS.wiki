@@ -226,6 +226,9 @@ Add IDN support to YOURLS
 #### [YOURLS Import Export](https://github.com/GautamGupta/YOURLS-Import-Export)
 A plugin to import and export YOURLS URL
 
+#### [Interstitial Plugin for YOURLs](https://github.com/joelgratcyk/yourls-interstitial-plugin)
+Display an interstitial ad when user clicks on YOURLs link with plugin enabled
+
 #### [iOS URL](https://github.com/suculent/yourls-ios-url-schemes-plugin)
 Adds support for URLs starting with `itms-apps://` and `itms-services://`
 
