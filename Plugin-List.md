@@ -63,9 +63,6 @@ Allow YOURLS to work with alias hostnames for the server
 #### [Allow Forward Slashes in Short URLs](https://github.com/williambargent/YOURLS-Forward-Slash-In-Urls)
 Just as the name says.
 
-#### [Always Preview URL](http://www.doublehelixmediapro.com/yourls-url-preview-plugin/)
-Force link preview before redirection, unless you whitelist a domain.
-
 #### [Antispam](https://github.com/YOURLS/antispam)[[images/ozh.png]]
 Merciless antispam plugin using the 3 major domain blacklists
 
