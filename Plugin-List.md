@@ -399,6 +399,9 @@ SQLite driver for YOURLS
 #### [Static Titles](https://github.com/softius/yourls-static-titles)
 Provide two options to avoid the network traffic when retrieving URL titles.
 
+#### [SSL for SSL](https://github.com/tipichris/ssl4ssl)
+Generates SSL short links if the original link was SSL.
+
 #### [Swap Short URL](https://github.com/ggwarpig/Yourls-Swap-Short-Url)
 A plugin to have `http://sho.rt/blah` while having YOURLS installed in `http://sho.rt/yourls/`
 
@@ -431,6 +434,9 @@ Allows the sharing of the URL to a Wallabag installation (previously named Poche
 ### *<font color="#aaa">X</font>*
 
 ### *<font color="#aaa">Y</font>*
+
+#### [YAPCache](https://github.com/tipichris/YAPCache)
+YAPCache is an APC based cache designed to reduce the database load of YOURLS and increase performance
 
 ### *<font color="#aaa">Z</font>*
 
