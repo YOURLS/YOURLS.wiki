@@ -6,8 +6,9 @@ Global Knowledge
 Installation
 ------------
 1. Get a command prompt in a directory   
-2. Clone the repository `git clone https://github.com/YOURLS/YOURLS.git`, and checkout the tagged release you'd like to use. This will create a YOURLS directory with all YOURLS files.
-3. It's done!
+2. Clone the repository with `git clone https://github.com/YOURLS/YOURLS.git`, and checkout the tagged release you'd like to use. This will create a YOURLS directory with all YOURLS files.
+
+Done!
 
 Update
 ------
@@ -17,10 +18,11 @@ Update
 To get the latest official changes, you may:  
 1. Get a command prompt in your YOURLS directory   
 2. Type `pull` command:  
-	```bash
-	git pull https://github.com/YOURLS/YOURLS.git master
-	```
-3. It's done!
+```bash
+git pull https://github.com/YOURLS/YOURLS.git master
+```
+
+Done!
 
 ### Automatic
 
