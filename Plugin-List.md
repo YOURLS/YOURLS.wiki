@@ -48,6 +48,9 @@ A Google Safe Browsing implementation for YOURLS to avoid spam links
 #### [Access Control Allow Origin](https://github.com/TEODE/yourls-access-control-allow-origin)
 Prevents CORS issue with domain CNAMES and aliases for admin actions
 
+#### [Additional Charsets](https://github.com/josheby/yourls-additional-charsets)
+Define additional character sets for short URLs
+
 #### [Advanced Reserved URLs](https://github.com/josheby/yourls-advanced-reserved-urls)
 Extends the reserved word functionality, blocking short URLs containing reserved words, even if mixed case or written in leetspeak
 
