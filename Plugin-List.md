@@ -349,6 +349,9 @@ Redirect the user to another site if they go to the base directory of your YOURL
 #### [Redirect with GET](https://bitbucket.org/fnkr/yourls-redirect-with-get)
 Redirect with all GET parameters (eg `sho.rt/abc123?blah` redirects to `longu.rl/somepage?blah`)
 
+#### [Regenerate URL](https://github.com/TheLeonKing/yourls-api-regenerate-url)
+Regenerate a new keyword for a URL that has already been shortened.
+
 #### [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function)
 Remove the Share button and box that toggles the sharing options on the Admin page
 
