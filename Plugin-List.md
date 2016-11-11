@@ -335,6 +335,9 @@ Another QR Code plugin. Get the QR code by simply clicking on a button in the Ad
 #### [QueryString Forward](https://github.com/llonchj/yourls_plugins)
 Forward the query string on short link to long URL (eg `http://sho.rt/kk?a=1` to `http://very.long.url/somepage/?a=1`)
 
+#### [Query String Keeper](https://github.com/jessemaps/yourls-query-string-keeper)
+Pass the query string from the shortlink to the long URL (eg `http://sho.rt/kk?hey` forwards to `http://longurl/bleh/?hey`)
+
 ### *<font color="#aaa">R</font>*
 
 #### [Random Keywords](https://github.com/YOURLS/random-keywords)[[images/ozh.png]]
