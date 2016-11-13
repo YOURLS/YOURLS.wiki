@@ -127,6 +127,9 @@ Check if a long URL is reachable before creating a short URL
 #### [API Concurrency Fix](https://bitbucket.org/laceous/yourls-concurrency-fix)
 A plugin to resolve concurrency issues with the API as described in Issue 765.
 
+#### [Compliance](https://github.com/joshp23/YOURLS-Compliance)
+Anti-abuse plugin, designed to address link complaints from 3rd parties.
+
 #### [Conditional Toolbar](http://blog.yourls.org/2011/03/yourls-plugin-example-conditional-toolbar/)[[images/ozh.png]]
 A plugin to conditionally enable the toolbar: `http://sho.rt/blah` for normal redirect, `http://sho.rt/tb/blah` for a toolbar
 
