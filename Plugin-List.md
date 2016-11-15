@@ -172,9 +172,6 @@ Redirect to a custom URL when the short URL does not exist
 #### [Filter Code](https://github.com/ShredCode/YOURLS-filter-code)
 Allow to select 3XX Status Code to return per keyword
 
-#### [Fishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
-Prevent spam links using Fishtank's API
-
 #### [Fix long URLs](https://github.com/adigitalife/yourls-fix-long-url)
 Fix long URLs that contain %20 and other similar encodings
 
@@ -293,6 +290,12 @@ Add support for multiple users
 ### *<font color="#aaa">O</font>*
 
 ### *<font color="#aaa">P</font>*
+
+#### [Phishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
+Prevent spam links using Phishtank's API
+
+#### [Phishtank 2.0](https://github.com/joshp23/YOURLS-Phishtank-2.0)
+Functiolnal rewrite of the old Phishtank plugin with more features
 
 #### [Piwik Stats](http://code.google.com/p/yourls/issues/detail?id=661)
 Integrate statistics with Piwik
