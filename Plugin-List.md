@@ -209,6 +209,9 @@ Changes the sequential keywords from base36 to base16 (ie `[0-9a-f]`)
 #### [Hide Referrer](https://github.com/Sire/yourls-hide-referrer)
 Hide referrer on all or some short links
 
+#### [HTTP:BL](https://github.com/joshp23/YOURLS-httpBL)
+Prevent spam using the black list from Project Honeypot. 
+
 #### [HTTP Proxy](https://github.com/adigitalife/yourls-http-proxy)
 Get remote content using an HTTP proxy, for instance when YOURLS is running behind a firewall (e.g. corporate intranet) 
 
