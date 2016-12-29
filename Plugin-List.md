@@ -232,6 +232,9 @@ Add IDN support to YOURLS
 #### [YOURLS Import Export](https://github.com/GautamGupta/YOURLS-Import-Export)
 A plugin to import and export YOURLS URL
 
+#### [Integrated QRCodes](https://github.com/joshp23/YOURLS-IQRCodes)
+Integrated QRCodes is an updated fork of Inline QRCode, but more compact, configurable, and just as efficient with more features.
+
 #### [Interstitial Plugin for YOURLs](https://github.com/joelgratcyk/yourls-interstitial-plugin)
 Display an interstitial ad when user clicks on YOURLs link with plugin enabled
 
