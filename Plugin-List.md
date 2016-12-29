@@ -66,6 +66,9 @@ Allow YOURLS to work with alias hostnames for the server
 #### [Allow Forward Slashes in Short URLs](https://github.com/williambargent/YOURLS-Forward-Slash-In-Urls)
 Just as the name says.
 
+#### [Amazon Affiliate](https://github.com/floschliep/YOURLS-Amazon-Affiliate)
+Adds your Amazon Affiliate Tag to all Amazon URLs before redirection.
+
 #### [Antispam](https://github.com/YOURLS/antispam)[[images/ozh.png]]
 Merciless antispam plugin using the 3 major domain blacklists
 
