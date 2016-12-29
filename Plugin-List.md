@@ -373,6 +373,9 @@ Removes the triangle from the title of Youtube shortened URL
 #### [Reverse Proxy](https://github.com/Diftraku/yourls_reverseproxy)
 Fixes the user IPs to point to the actual user instead of your cloud provider’s infrastructure IPs (Cloudflare, Heroku...)
 
+#### [rscrub](https://github.com/joshp23/YOURLS-rscrub)
+An "HTTP referrer scrubbing swiss army knife for YOURLS" (evolution of the Hide Referrer plugin)
+
 ### *<font color="#aaa">S</font>*
 
 #### [Semantic Scuttle](https://github.com/jonrandoem/yourls-semanticscuttle)
