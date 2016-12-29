@@ -414,6 +414,9 @@ Define a custom character set for your short URLs (for instance to generate shor
 #### [Skimlinks](http://www.mattytemple.com/2010/12/yourls-plugin-skimlinks/)
 Push all links through Skimlinks to automatically embed affiliate codes
 
+#### [Snapshot](https://github.com/joshp23/YOURLS-Snapshot)
+Visual preview plugin with image caching powered by PhantomJS.
+
 #### [YOURLS Social Toolbar](http://technicalnotebook.com/wiki/display/DEV/YourLS+Social+Toolbar)
 A fork of the official sample toolbar plugin, with alternative display for Youtube videos.
 
