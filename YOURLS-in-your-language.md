@@ -15,6 +15,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 * [Indonesian](https://github.com/tigefa4u/YOURLS-1.6-id_ID) (`id_ID`)
 * [Italian](http://code.google.com/p/yourls-italian-translation/source/browse/tags) (`it_IT`)
 * [Japanese](https://github.com/luixxiul/YOURLS-ja_JP) (`ja_JP`)
+* [Korean](https://github.com/at4am/YOURLS-ko_KR) (`ko_KR`)
 * [Polish](https://github.com/tomslominski/YOURLS-pl_PL) (`pl_PL`)
 * [Portuguese](https://github.com/oscarmarcelo/YOURLS-pt_PT) (`pt_PT`)
 * [Russian](https://github.com/nsauk/YOURLS-ru_RU) (`ru_RU`)
