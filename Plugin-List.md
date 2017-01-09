@@ -437,6 +437,9 @@ A plugin to have `http://sho.rt/blah` while having YOURLS installed in `http://s
 
 ### *<font color="#aaa">T</font>*
 
+#### [Time Limit Link](https://github.com/chesterrush/yourls-Time-Limit-Link)
+Set a time limit for links
+
 #### [Track Custom Keyword](https://github.com/timcrockford/track-custom-keywords)
 Add a new field to YOURLS designed to track if a keyword was randomly assigned or manually specified
 
