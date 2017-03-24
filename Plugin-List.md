@@ -198,6 +198,9 @@ Plugin to look up country code from another 3rd party API (geoiplookup.net)
 #### [Google Analytics Link Tagging](http://www.seodenver.com/add-google-analytics-link-tagging-yourls/)
 Add GA tags (utm_source and others) to your shortened links
 
+#### [Google Auth](https://github.com/8thwall/google-auth-yourls)
+Enables Google Authentication for YOURLS
+
 #### [Google Analytics YOURLS Plugin](http://www.matbra.com/en/code/google-analytics-yourls-plugin/)
 Add your Google Analytics tags to admin and stat pages
 
