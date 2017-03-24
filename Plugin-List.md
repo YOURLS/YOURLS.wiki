@@ -396,6 +396,9 @@ Add a form to upload files and share them using your YOURLS setup.
 #### [Share G+](https://github.com/ChrTang/yourls-share-gplus)
 Adds Google+ to the Quick Share Box.
 
+#### [Share LinkedIn](https://github.com/popnt/yourls-linkedin-share)
+Adds LinkedIn to the Quick Share Box.
+
 #### [[Share with Tumblr|Plugin-=-Share-Tumblr]][[images/ozh.png]]
 In the Quick Share box, add a one-click share to Tumblr link.
 
