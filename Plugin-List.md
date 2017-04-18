@@ -336,6 +336,9 @@ Add the character '~' to a short URL to display a preview screen before redirect
 #### [Preview URL with QR Code](https://github.com/dennydai/yourls-preview-url-with-qrcode)
 Add the character '~' to a short URL to display a preview screen & QR code before redirection
 
+#### [Preview URL with QR Code And Thumbnail](https://github.com/prog-it/yourls-preview-url-with-qrcode-thumbnail)
+Add the character '~' to a short URL to display a QR code and Thumbnail image before redirection
+
 #### [[Public "Prefix n' Shorten"|Plugin-=-Public-Prefix-&-Shorten]][[images/ozh.png]]
 Redirect `http://sho.rt/http://someurl.com/` to a public interface instead of the admin area
 
@@ -448,6 +451,9 @@ Generates SSL short links if the original link was SSL.
 A plugin to have `http://sho.rt/blah` while having YOURLS installed in `http://sho.rt/yourls/`
 
 ### *<font color="#aaa">T</font>*
+
+#### [Thumbnail URL image](https://github.com/prog-it/yourls-thumbnail-url)
+Get the Thumbnail URL image (long URL) by adding `.i` to the end of the keyword
 
 #### [Time Limit Link](https://github.com/chesterrush/yourls-Time-Limit-Link)
 Set a time limit for links
