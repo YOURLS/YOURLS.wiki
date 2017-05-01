@@ -57,6 +57,9 @@ Extends the reserved word functionality, blocking short URLs containing reserved
 #### [Advanced Reserved URLs](https://github.com/josheby/yourls-advanced-reserved-urls)
 Extends the reserved word functionality, blocking short URLs containing reserved words, even if mixed case or written in leetspeak
 
+#### [Admin NoCaptcha](https://github.com/armujahid/Admin-reCaptcha)
+Protect logins with Google's No CAPTCHA reCAPTCHA (Google's ReCAPTCHA v2.0)
+
 #### [Admin reCaptcha](https://github.com/armujahid/Admin-reCaptcha)
 Spam protection for private YOURLS admin interface with reCaptcha
 
