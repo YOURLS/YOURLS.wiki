@@ -8,6 +8,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 * [Czech](https://github.com/KubaCZ721/YOURLS-cs_CZ) (`cs_CZ`)
 * [Danish](https://github.com/jensz12/YOURLSDK) (`da_DK`)
 * [Dutch](https://github.com/Beun/YOURLS-nl_NL) (`nl_NL`)
+* [Farsi](https://github.com/saahmadnejad/YOURLS-fa_FA) (`fa_FA`)
 * [French](https://github.com/ozh/YOURLS-fr_FR) (`fr_FR`)
 * [German](https://github.com/Jules81/YOURLS-de_DE) (`de_DE`)
 * [Hebrew](https://github.com/Sinros/YOURLS-he_IL-Translation) (`he_IL`)
