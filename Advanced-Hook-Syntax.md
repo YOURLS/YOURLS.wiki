@@ -35,7 +35,7 @@ The following example will return `false` to any hooked filters:
 yourls_add_filter( 'some_filter', create_function( '', 'return false;' ) );
 ```
 
-While very possible and a completely valid PHP syntax, we don't encourage this: this is not very readable, hard to debug when the anonymous function is not trivial, inefficient performance and memory wise.
+While very possible and a completely valid PHP syntax, **we don't encourage this**: this is not very readable, hard to debug when the anonymous function is not trivial, inefficient performance and memory wise, and deprecated in PHP 7.2
 
 ## yourls_add_filter('filter', function(){...});
 
