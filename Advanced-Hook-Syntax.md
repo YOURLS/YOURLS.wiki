@@ -39,7 +39,7 @@ While very possible and a completely valid PHP syntax, **we don't encourage this
 
 ## yourls_add_filter('filter', function(){...});
 
-A more elegant and readable way to use anonymous functions if you're on PHP 5.3+ is to use [closures](https://php.net/manual/en/functions.anonymous.php).
+A more elegant and readable way to use anonymous functions is to use [closures](https://php.net/manual/en/functions.anonymous.php).
 
 Full example:
 ```php
