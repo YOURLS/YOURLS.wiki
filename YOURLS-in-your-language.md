@@ -25,6 +25,7 @@ YOURLS 1.6+ supports localization: this means if a language file for YOURLS in a
 * [Slovenian](https://supan.si/gogs/davidsupan/yourls_trans/src/master) (`sl_SI`)
 * [Spanish](https://github.com/kralizeck/YOURLS-es_ES) (`es_ES`)
 * [Traditional Chinese](https://github.com/aee1027/YOURLS-zh_TW) (`zh_TW`)
+* [Viet Nam](https://github.com/tmtung144/YOURLS) (`vi_VN`)
 
 Your language is not available so you'd like to translate YOURLS? See below!
 
