@@ -153,6 +153,9 @@ Uses various DNSBLs to check the submitter's IP and prevent shortening URLs if a
 #### [Domain Limit](https://github.com/nicwaller/yourls-domainlimit-plugin)
 Limit the domains that users can create shortlinks to
 
+#### [Domain Limiter](https://bitbucket.org/quantumwebco/domain-limiter-yourls-plugin)
+Fork of Nic Waller's plugin with the addition of an admin panel to edit the white list from the admin area
+
 #### [Dont Log Bots](https://github.com/YOURLS/dont-log-bots)[[images/ozh.png]]
 Ignore bot hits in your stats (both click count as seen in the main admin page and in detailed stats)
 
