@@ -18,7 +18,7 @@ Note that being listed here does not guarantee that the plugin is approved, its 
 
 You made a plugin? Awesome news! Getting your plugin listed here is easy:
 
-1. First, get your plugin hosted somewhere. Your blog is fine. A source controlled environment such as Google Code or Github is excellent. Tip: fork [this repository](https://github.com/YOURLS/plugin-sample) to create your plugin repository in seconds.  
+1. First, get your plugin hosted somewhere. Your blog is fine. A source controlled environment such as Google Code or Github is excellent. Tip: clone [this repository](https://github.com/YOURLS/plugin-sample) to create your plugin repository in seconds.  
 2. Your plugin should be announced/hosted where users can post comments, submit bug reports and give feedback.  
 3. Last part: once step 1 and 2 are completed, ask Ozh to get listed here. The safest way is to send an email to `ozh at ozh dot org`  
 
