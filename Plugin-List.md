@@ -315,6 +315,9 @@ Add support for multiple users
 
 ### *<font color="#aaa">P</font>*
 
+#### [Password Protection](https://github.com/GhostCyborg/yourls-password-protection)
+Password protect any Short URL you want so that users are prompted for a password before redirection
+
 #### [Phishtank](http://blog.yourls.org/2011/04/yourls-abuse-anti-spam-plugins/)
 Prevent spam links using Phishtank's API
 
