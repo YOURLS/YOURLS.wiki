@@ -165,7 +165,7 @@ function myplugin_init() {
 
 // The function that will draw the admin page
 function myplugin_display_page() {
-    echo "Hello, World!"
+    echo "Hello, World!";
 }
 ```
 
