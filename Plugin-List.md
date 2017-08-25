@@ -221,6 +221,9 @@ Changes the sequential keywords from base36 to base16 (ie `[0-9a-f]`)
 #### [Hide Referrer](https://github.com/Sire/yourls-hide-referrer)
 Hide referrer on all or some short links
 
+#### [Hide Version String](https://github.com/YOURLS/YOURLS/issues/1878#issuecomment-88450475)
+Hide the version string in the footer
+
 #### [HTTP:BL](https://github.com/joshp23/YOURLS-httpBL)
 Prevent spam using the black list from Project Honeypot. 
 
