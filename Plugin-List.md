@@ -400,6 +400,9 @@ Remove the Share button and box that toggles the sharing options on the Admin pa
 #### [Remove YouTube Play Indicator](https://github.com/UltraNurd/youtube-play-indicator)
 Removes the triangle from the title of Youtube shortened URL
 
+#### [Reset URLs](https://gist.github.com/ozh/a0090f46569b50835520d95f9481d9fd)[[images/ozh.png]]
+Deletes all URLs. For your test install needs.
+
 #### [Reverse Proxy](https://github.com/Diftraku/yourls_reverseproxy)
 Fixes the user IPs to point to the actual user instead of your cloud provider’s infrastructure IPs (Cloudflare, Heroku...)
 
