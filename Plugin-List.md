@@ -139,6 +139,9 @@ Anti-abuse plugin, designed to address link complaints from 3rd parties.
 #### [Conditional Toolbar](http://blog.yourls.org/2011/03/yourls-plugin-example-conditional-toolbar/)[[images/ozh.png]]
 A plugin to conditionally enable the toolbar: `http://sho.rt/blah` for normal redirect, `http://sho.rt/tb/blah` for a toolbar
 
+#### [Custom Header & Footer](https://github.com/scriptgeni/yourls-custom-header-footer)
+A plugin administration page to add custom header and footer style and content
+
 #### [Custom Protocol](https://github.com/YOURLS/custom-protocol)[[images/ozh.png]]
 If the user is known, this plugin adds custom protocol (eg `blah://`) to authorized protocols, otherwise restricts to `http|s`
 
