@@ -56,7 +56,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * [[Advanced Hook Syntax]] — Plugin API, level 2
 * [plugin-sample](https://github.com/YOURLS/plugin-sample) — A skeleton repository to help you create yours in seconds
 * [Hook list](http://yourls.org/hooklist.php) — Up-to-date list of all actions and filters in YOURLS
-* [[How-to-write-SQL-queries-in-YOURLS]] — And make sure your code is secure
+* [[How to write SQL queries in YOURLS]] — And make sure your code is secure
 * [[RSS.php]] — Sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]] — Get your code ready for translations
 * [[Coding Standards]] — YOURLS Coding Standards or your patch won't make it
