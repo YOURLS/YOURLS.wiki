@@ -1,4 +1,3 @@
-What to do if your issue is closed with WontFix and PossibleWithAPlugin  
 Not all feature requests can be implemented. Why?
 
 ## Keeping things light
