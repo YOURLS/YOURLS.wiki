@@ -142,6 +142,9 @@ A plugin to conditionally enable the toolbar: `http://sho.rt/blah` for normal re
 #### [Custom Header & Footer](https://github.com/scriptgeni/yourls-custom-header-footer)
 A plugin administration page to add custom header and footer style and content
 
+#### [Custom Javascript](https://github.com/scriptgeni/yourls-custom-javascript)
+Add custom javascript to admin pages
+
 #### [Custom Protocol](https://github.com/YOURLS/custom-protocol)[[images/ozh.png]]
 If the user is known, this plugin adds custom protocol (eg `blah://`) to authorized protocols, otherwise restricts to `http|s`
 
