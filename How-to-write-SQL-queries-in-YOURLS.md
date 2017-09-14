@@ -78,3 +78,26 @@ The methods were:
 
 For compatibility reasons, those deprecated methods still work in YOURLS 1.7.3+ but they now send a deprecation notice when debug mode is on (as it should be if you are coding).
 
+# Upgrade your code for 1.7.3
+
+Up to 1.7.2 your plugins or code pieces might have contained something along the lines of:
+```php
+$table = YOURLS_DB_TABLE_URL;
+$keyword = [ ... somedata coming from somewhere ... ];
+$keyword = yourls_escape($keyword); // escape arbitrary content
+$sql = "SELECT `url` FROM `$table` WHERE `keyword` = '$keyword'"; // SQL query with variable content
+$url = $ydb->get_var($sql);
+```
+
+The schema was: get some data, `yourls_escape()` it, pass it inside an SQL query.
+
+From 1.7.3 this same code would now be:
+```php
+$table = YOURLS_DB_TABLE_URL;
+$keyword = [ ... somedata coming from somewhere ... ];
+$sql = "SELECT `url` FROM $table WHERE `keyword` = :keyword"; // SQL query with only hardcoded parameters
+$binds = array('keyword' => $keyword); // array of parameter key => parameter value
+$url = $ydb->fetchValue($sql, $binds);
+```
+
+The schema now is: don't bother escaping arbitrary content, be it a string, an array or whatever, bind it and let the engine do the magic.
