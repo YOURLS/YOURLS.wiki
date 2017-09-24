@@ -1,31 +1,30 @@
-Welcome to the YOURLS wiki.
-
 ## Documentation
 
 There's the `readme.html` that comes with every install and is always available at [yourls.org](http://yourls.org/).   
 **Don't overlook it**, it's full of what you need to install, configure and troubleshoot your install.
 
-### Basis
+### Quick Start
 
 * [[Requirements]] — Minimal configuration to run YOURLS
 * [[.htaccess]] — What your `.htaccess` file should look like
 * [[Web Config IIS]] — What your `web.config` file should look like
 * Other servers — See [[Nginx configuration]] and [Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
 * [[Username Passwords]] — How to use encrypted passwords in your config file
+* [[Plugin List]] — Official list of all known plugins for YOURLS
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
 * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
-Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips and guides
+Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips, and guides
 
 ### Advanced
 * [[Install From Git]] — How to quickly get an installation with Git commands
 * [[PasswordlessAPI]] — Secure and passwordless API requests
 * [[Proxy Support]] — Install YOURLS behind a proxy/firewall
-* [[Public Shortening]] — Want to run you own little bitly? Read this.
+* [[Public Shortening]] — Want to run your own little bitly? Read this.
 * [[Custom Protocols]] — Shorten URLs other than `http(s)`
 * [Multi Domain Support](https://github.com/YOURLS/YOURLS/issues/560#issuecomment-46617669) — Unofficial hack to have one YOURLS install and multiple domains
 
-## Support & trouble shooting
+## Support & troubleshooting
 
 * [[Support Requests]] — Not with Twitter.
 * [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
@@ -50,7 +49,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
   * [[Plugin = QRCode ShortURL]] — Add `.qr` to a short url to display its QR Code 
   * [[Plugin = Share Tumblr]] — Add a "Share with Tumblr" link
  
-## For developpers
+## For developers
 
 * [[Plugins]] — How to make plugins, the plugin API
 * [[Advanced Hook Syntax]] — Plugin API, level 2
