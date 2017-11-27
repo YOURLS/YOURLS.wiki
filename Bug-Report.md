@@ -1,4 +1,4 @@
-You want to submit a bug report? Neat! Good bug reports help make YOURLS better. Please <font color="AA0000">read and follow these **rules**</font> before you proceed.
+Do you want to submit a bug report? Neat! Good bug reports help make YOURLS better. Please <font color="AA0000">read and follow these **rules**</font> before you proceed.
 
 ## Security issues
 
@@ -9,7 +9,7 @@ Make 100% sure it is a security hole (same process as bug reports -- read below)
 ## Rules for bug reports
 
 1. **Make sure it is a bug**.  
-   YOURLS has been installed by a few thousands people before you, so if
+   YOURLS has been installed by a few thousand people before you, so if
    you're about to report something very trivial that would have been noticed for long, maybe it's
    not a bug, but only a problem on your side (YOURLS config, server config, or a good old
    _PEBKAC_ case...)
@@ -42,20 +42,3 @@ Make 100% sure it is a security hole (same process as bug reports -- read below)
    punctuation, no abbreviations.
    
 Not complying to these rules will get your issue closed with harsh comments :)
-
-Feeling ready? Then [open a new issue](https://github.com/YOURLS/YOURLS/issues/new?title=Issue+title+--+be+DESCRIPTIVE&body=Before%20any%20bug%20report%2C%20check%20you%20are%20using%20the%20LATEST%20release%20or%20the%20development%20branch.%20Make%20sure%20you%20have%20SEARCHED%20closed%20issues%20first.%20Read%20the%20GUIDELINES%20linked%20in%20the%20yellow%20notice%20box%20above.%20Now%20please%20DELETE%20these%20first%20lines.%0A%0A%0A%23%23%23%20Reproducible%20Bug%20Summary%20%0A%0A1.%20This%20is%20the%20first%20step%0A2.%20second%20step%0A3.%20etc...%0A%0AThis%20is%20a%20bug%20because...%0A%0A%0A%23%23%23%20Technical%20details%0A%0A*%20YOURLS%20version%3A%0A*%20PHP%20version%3A%0A*%20Any%20other%20useful%20information%20depending%20on%20context%20%28server%20version%2C%20mysql%20version%2C%20browser%20version%2C%20OS%20version...%29%0A)
-
-## Sample Bug Report
-
-> Short and descriptive bug report title -- helpful for others to search
->
-> A detailed description of the issue.  
-> What is the expected output? What do you see instead?
->
-> What steps will reproduce the problem?  
-> 1.  
-> 2.  
-> 3.  
->
-> Any other information relevant to the issue: YOURLS version, web server,
-> PHP, OS, browser if applicable, etc...
