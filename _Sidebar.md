@@ -1,4 +1,4 @@
-[﻿[[images/logo.png]]](http://yourls.org/)
+[﻿[[images/logo.png]]](https://yourls.org/)
 
 **Getting Started**
 * [Releases Downloads](https://github.com/YOURLS/YOURLS/releases)
@@ -9,9 +9,4 @@
 **Documentation**
 * [[Wiki|Home]]
 * [Change Log](https://github.com/YOURLS/YOURLS/releases)
-* [Contributing](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md)
-
-**About**
-* [YOURLS.org](http://yourls.org)
-* [Blog](http://blog.yourls.org/)
-* [Twitter](http://twitter.com/YOURLS)
+* [Contributing](https://github.com/YOURLS/YOURLS/blob/master/.github/CONTRIBUTING.md)
