@@ -43,7 +43,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * A few functional plugin examples live in this wiki to get you started:  
   * [[Plugin = Mass Remove Link]] — Mass remove links (by IP, date...) 
   * [[Plugin = Preview URL]] — Preview long URLs before you're redirected
-  * [[Plugin = Public Prefix & Shorten]] — Redirect "Prefix n' Shorten" to public interface 
+  * [[Plugin = Public Prefix 'n' Shorten]] — Redirect "Prefix 'n' Shorten" to public interface 
   * [[Plugin = QRCode ShortURL]] — Add `.qr` to a short url to display its QR Code 
   * [[Plugin = Share Tumblr]] — Add a "Share with Tumblr" link
  
