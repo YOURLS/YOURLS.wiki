@@ -1,2 +1,2 @@
 [[images/favicon.png]] **YOURLS Wiki**  
-[YOURLS.org](http://yourls.org) | [YOURLS Blog](http://blog.yourls.org) | [Twitter @YOURLS](http://twitter.com/YOURLS)
+[YOURLS.org](https://yourls.org) | [YOURLS Blog](https://blog.yourls.org) | [Twitter @YOURLS](https://twitter.com/YOURLS)
