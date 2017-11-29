@@ -59,7 +59,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * [[Coding Standards]] — YOURLS Coding Standards or your patch won't make it
 * [[Pull Request]] — Read this before you start coding to improve YOURLS
 * [[Database Structure]] — DB schema for YOURLS 2.0 
-* [[Road Map]] — More or less planned features. No, there's no ETA.
+* [Road Map](https://github.com/orgs/YOURLS/projects/1) — More or less planned features. No, there's no ETA.
 * [YOURLS XRef](http://yourls.org/xref/) — Cross reference documentation
 
 ## For everyone :smile:
