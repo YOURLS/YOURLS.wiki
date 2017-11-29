@@ -12,7 +12,7 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
 * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
-Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, tips, and guides
+Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements, tips, and guides
 
 ### Advanced
 * [[Install From Git]] — How to quickly get an installation with Git commands
@@ -52,7 +52,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * [[Plugins]] — How to make plugins, the plugin API
 * [[Advanced Hook Syntax]] — Plugin API, level 2
 * [plugin-sample](https://github.com/YOURLS/plugin-sample) — A skeleton repository to help you create yours in seconds
-* [Hook list](http://yourls.org/hooklist.php) — Up-to-date list of all actions and filters in YOURLS
+* [Hook list](https://yourls.org/hooklist.php) — Up-to-date list of all actions and filters in YOURLS
 * [[How to write SQL queries in YOURLS]] — And make sure your code is secure
 * [[RSS.php]] — Sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]] — Get your code ready for translations
@@ -60,7 +60,7 @@ Don't miss [YOURLS' Blog](http://blog.yourls.org/) for important announcements, 
 * [[Pull Request]] — Read this before you start coding to improve YOURLS
 * [[Database Structure]] — DB schema for YOURLS 2.0 
 * [Road Map](https://github.com/orgs/YOURLS/projects/1) — More or less planned features. No, there's no ETA.
-* [YOURLS XRef](http://yourls.org/xref/) — Cross reference documentation
+* [YOURLS XRef](https://yourls.org/xref/) — Cross reference documentation
 
 ## For everyone :smile:
 
