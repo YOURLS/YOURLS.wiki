@@ -4,18 +4,20 @@ There's the `readme.html` that comes with every install and is always available 
 ### Quick Start
 
 * [[Requirements]] — Minimal configuration to run YOURLS
-* [[.htaccess]] — What your `.htaccess` file should look like
-* [[Web Config IIS]] — What your `web.config` file should look like
-* Other servers — See [[Nginx configuration]] and [Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
+* Server configuration
+    * [[.htaccess]] — What your `.htaccess` file should look like
+    * [[Web Config IIS]] — What your `web.config` file should look like
+    * Other servers — See [[Nginx configuration]] and [Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
 * [[Username Passwords]] — How to use encrypted passwords in your config file
-* [[Plugin List]] — Official list of all known plugins for YOURLS
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
-* [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
+* Plugins
+    * [[Plugin List]] — Official list of all known plugins for YOURLS
+    * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
 Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements, tips, and guides
 
 ### Advanced
-* [[Install From Git]] — How to quickly get an installation with Git commands
+
 * [[PasswordlessAPI]] — Secure and passwordless API requests
 * [[Proxy Support]] — Install YOURLS behind a proxy/firewall
 * [[Public Shortening]] — Want to run your own little bitly? Read this.
@@ -24,7 +26,7 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 
 ## Support & troubleshooting
 
-* [[Support Requests]] — Not with Twitter.
+* [[Support Requests]] — Not on Twitter.
 * [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
 * [[Bug Report]] — If you want to report a bug, you must read this.
 * [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
@@ -36,17 +38,6 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 * [[YOURLS in your language]] — Make YOURLS speak what you speak
 * [[i18n for developers]] — Get your code ready for translations
 
-## Everything about plugins
-
-* [[Plugins]] — How to make plugins, the plugin API
-* [[Plugin List]] — Official list of all known plugins for YOURLS
-* A few functional plugin examples live in this wiki to get you started:  
-  * [[Plugin = Mass Remove Link]] — Mass remove links (by IP, date...) 
-  * [[Plugin = Preview URL]] — Preview long URLs before you're redirected
-  * [[Plugin = Public Prefix 'n' Shorten]] — Redirect "Prefix 'n' Shorten" to public interface 
-  * [[Plugin = QRCode ShortURL]] — Add `.qr` to a short url to display its QR Code 
-  * [[Plugin = Share Tumblr]] — Add a "Share with Tumblr" link
- 
 ## For developers
 
 * [[Plugins]] — How to make plugins, the plugin API
