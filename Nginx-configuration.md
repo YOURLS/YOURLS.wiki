@@ -24,7 +24,6 @@ server {
 
   # Rewrites
   location / {
-
     # Try static files, then yourls-loader.php
     try_files $uri $uri/ /yourls-loader.php?$args;
   }
@@ -37,6 +36,7 @@ server {
   	# May be edited
     fastcgi_pass unix:/var/run/php5-fpm.sock;
   }
+
 }
 ```
 
