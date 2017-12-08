@@ -1,7 +1,5 @@
 Nginx full support is an on-going and community driven effort. The server configuration can differ from one install to another, depending on your needs (and if you elect to run nginx you're supposed to be able to adapt the configuration based on these needs)
 
-So far the most *works-for-all* configuration seems to be [the following one](https://github.com/YOURLS/YOURLS/issues/1715#issuecomment-50729488):
-
 ```nginx
 server {
 
@@ -10,32 +8,34 @@ server {
   listen [::]:80;
 
   # Optional SSL stuff
+  # Must be edited
   listen              443              ssl;
   listen              [::]:443         ssl;
   ssl_certificate     example.com.crt;
   ssl_certificate_key example.com.key;
   
   # Server names
+  # Must be edited
   server_name example.com www.example.com;
 
-  # Root directory (NEEDS CONFIGURATION)
+  # Root directory
+  # Must be edited
   root /path/to/files;
 
   # Rewrites
   location / {
 
-    # Try files, then folders, then yourls-loader.php
-    # --- The most important line ---
-    try_files $uri $uri/ /yourls-loader.php;
-
-    # PHP engine
-    location ~ \.php$ {
-      try_files      $uri =404;
-      fastcgi_pass   unix:/var/run/php5-fpm.sock; # Can be different
-      fastcgi_index  index.php;
-      fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
-      include        fastcgi_params;
-    }
+    # Try static files, then yourls-loader.php
+    try_files $uri $uri/ /yourls-loader.php?$args;
+  }
+  
+  # PHP engine
+  location ~ \.php$ {
+	include fastcgi.conf;
+	include fastcgi_params;
+    
+  	# May be edited
+    fastcgi_pass unix:/var/run/php5-fpm.sock;
   }
 }
 ```
