@@ -31,7 +31,6 @@ server {
   # PHP engine
   location ~ \.php$ {
 	include fastcgi.conf;
-	include fastcgi_params;
     
   	# May be edited
     fastcgi_pass unix:/var/run/php5-fpm.sock;
