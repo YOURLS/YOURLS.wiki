@@ -6,8 +6,9 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Requirements]] — Minimal configuration to run YOURLS
 * Server configuration
     * [[.htaccess]] — What your `.htaccess` file should look like
+    * [[Nginx configuration]] — What your _server_ conf file should look like
     * [[Web Config IIS]] — What your `web.config` file should look like
-    * Other servers — See [[Nginx configuration]] and [Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
+    * Other servers — See [[Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
 * Plugins
