@@ -4,7 +4,7 @@
 * [Releases Downloads](https://github.com/YOURLS/YOURLS/releases)
 * [Current Dev Build](https://github.com/YOURLS/YOURLS/archive/master.zip)
 * [[Available Languages|YOURLS-in-your-language]]
-* [[Plugin List]]
+* [[Plugins]]
 
 **Documentation**
 * [[Wiki|Home]]
