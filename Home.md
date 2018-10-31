@@ -12,7 +12,7 @@ There's the `readme.html` that comes with every install and is always available 
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
 * Plugins
-    * [[Plugin List]] — Official list of all known plugins for YOURLS
+    * [[Plugins]] — What plugins are, where to find them
     * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
 
 Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements, tips, and guides
@@ -41,7 +41,7 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 
 ## For developers
 
-* [[Plugins]] — How to make plugins, the plugin API
+* [[How to make Plugins]] — How to make plugins, the plugin API
 * [[Advanced Hook Syntax]] — Plugin API, level 2
 * [plugin-sample](https://github.com/YOURLS/plugin-sample) — A skeleton repository to help you create yours in seconds
 * [Hook list](https://yourls.org/hooklist.php) — Up-to-date list of all actions and filters in YOURLS
