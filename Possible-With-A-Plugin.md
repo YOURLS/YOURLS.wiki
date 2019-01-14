@@ -16,7 +16,9 @@ That's idiotic and will get you in trouble. [[Dont Hack Core]]. Make plugins ins
 
 Most of the time, features that are requested won't be implemented into core, but are easily implementable with a plugin. That's the whole point of the [[plugin API|Plugins]] that has been introduced in YOURLS.
 
-Head to the [[Plugin List]] to check if someone already coded a plugin with this feature, or get that plugin coded.
+## There may be already a plugin for this
+
+Head to https://github.com/YOURLS/awesome-yourls to check if someone already coded a plugin with this feature, or get that plugin coded by someone who coded a similar plugin.
 
 ## Find a plugin coder
 
