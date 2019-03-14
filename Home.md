@@ -1,4 +1,4 @@
-There's the `readme.html` that comes with every install and is always available at [yourls.org](http://yourls.org/).   
+There's the `readme.html` that comes with every install and is always available at [yourls.org](https://yourls.org/).   
 **Don't overlook it**, it's full of what you need to install, configure and troubleshoot your install.
 
 ### Quick Start
