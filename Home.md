@@ -27,9 +27,7 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 
 ## Support & troubleshooting
 
-* [[Support Requests]] — Not on Twitter.
 * [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
-* [[Bug Report]] — If you want to report a bug, you must read this.
 * [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
 * [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
 * [[Spam]] — Getting unwanted links shortened? Read this.
@@ -49,7 +47,6 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 * [[RSS.php]] — Sample script to list 20 latest links added to YOURLS
 * [[i18n for developers]] — Get your code ready for translations
 * [[Coding Standards]] — YOURLS Coding Standards or your patch won't make it
-* [[Pull Request]] — Read this before you start coding to improve YOURLS
 * [[Database Structure]] — DB schema for YOURLS 2.0 
 * [Road Map](https://github.com/orgs/YOURLS/projects/1) — More or less planned features. No, there's no ETA.
 * [YOURLS XRef](https://yourls.org/xref/) — Cross reference documentation
