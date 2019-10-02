@@ -20,5 +20,5 @@ You made a plugin? Awesome news! Getting your plugin listed is easy:
 
 ## Related resources
 
-- [[How to write YOURLS plugins|Plugins]] is your first crash course
+- [[How to write YOURLS plugins|How-to-make-Plugins]] is your first crash course
 - The official [YOURLS Blog](http://blog.yourls.org/) is a place for announcements and YOURLS plugins news
