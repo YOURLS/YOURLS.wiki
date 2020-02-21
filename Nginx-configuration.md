@@ -46,6 +46,13 @@ server {
 }
 ```
 
+## Note ([source](https://github.com/YOURLS/YOURLS/issues/2549#issuecomment-589040063))
+
+- By design, this configuration will throw an error 403 "forbidden" on your bare YOURLS `server_name` domain: it will not answer with an index file on the bare domain, nor on any sub-directory (such as `/admin`), unless you manually specify `/admin/index.php` (example: `https://your.yourlsdomain.tld/admin/index.php`).
+- If you'd like to have YOURLS answer on your bare domain, you likely want to have a look at [[Private or Public]].
+
+
+
 ## Bonus tricks
 
 You may look at [H5BP Server Configs](https://github.com/h5bp/server-configs-nginx) for tricks and tips regarding your Nginx global file configuration. This may suit your needs or improve your overall experience.
