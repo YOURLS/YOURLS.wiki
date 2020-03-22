@@ -28,7 +28,7 @@ var_dump( say_hello( "ozh" ) );
 
 ## yourls_add_filter('filter', create_function(...));
 
-You don't necessarily have to define your custom function, and can use an anonymous function inline with PHP function [create_function()](https://php.net/create_function)
+You don't necessarily have to define your custom function, and can use an anonymous function inline with PHP function [create_function()](https://php.net/create_function) (Note: DEPRECATED as of PHP 7.2.0)
 
 The following example will return `false` to any hooked filters:
 ```php
