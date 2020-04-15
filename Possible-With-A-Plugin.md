@@ -27,3 +27,7 @@ If you can't code yourself and want a feature implemented, you need to find a pl
 An option is to head towards freelancer sites (getacoder.com, elance.com, etc...) and post your project. You should get very affordable quotes.
 
 Another option, that includes quality, full YOURLS code knowledge and future-proof coding, is to ask me (Ozh, contact me offsite by mail, ozh at ozh dot org) for a quote. Depending on the project and my free time, I may be able to help you.
+
+## Find plugin ideas
+
+If you can code (it's fun!) and look for ideas, browse through the issues labelled with [`plugin domain`](https://github.com/YOURLS/YOURLS/issues?q=label%3A%22plugin+domain%22+). You will find there people with real use case and needs!
