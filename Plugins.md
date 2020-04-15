@@ -18,6 +18,10 @@ You made a plugin? Awesome news! Getting your plugin listed is easy:
 2. Your plugin should be announced/hosted where users can post comments, submit bug reports and give feedback.  
 3. Open a pull request on https://github.com/YOURLS/awesome-yourls
 
+## Find plugin ideas
+
+If you can code (it's fun!) and look for ideas, browse through the issues labelled with [`plugin domain`](https://github.com/YOURLS/YOURLS/issues?q=label%3A%22plugin+domain%22+). You will find there people with real use case and needs!
+
 ## Related resources
 
 - [[How to write YOURLS plugins|How-to-make-Plugins]] is your first crash course
