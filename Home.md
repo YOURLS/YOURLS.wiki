@@ -14,6 +14,7 @@ There's the `readme.html` that comes with every install and is always available 
 * Plugins
     * [[Plugins]] — What plugins are, where to find them
     * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
+* [[Pages]] — How to easily display simple custom content with YOURLS
 
 Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements, tips, and guides
 
