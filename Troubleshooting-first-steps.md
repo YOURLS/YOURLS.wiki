@@ -33,16 +33,6 @@ If the error is produced on the client side (*ie* the page is generated fine, bu
 Depending on your browser, this can be done with the Firebug extension in Firefox, with Chrome DevTools, ... You'll find plenty of guides explaining how to do so (*eg* [how to debug ajax chrome](https://www.google.com/search?q=how+to+debug+ajax+chrome))
 
 
-## Try another database engine
-
-If the error seems to be database related, try to switch to another database engine and see if the error message disappears or at least gets more helpful. Add one of the following lines anywhere in your `config.php`:
-```php
-define( 'YOURLS_DB_DRIVER', 'pdo' ); // default setting if nothing specified
-define( 'YOURLS_DB_DRIVER', 'mysqli' );
-define( 'YOURLS_DB_DRIVER', 'mysql' );
-```
-
-
 ## STFW after you have RTFM
 
 When you have **R**ead **T**he **F***ine* **M**anual but are still lost, please **S**earch **T**he **F***ine* **W**eb. Thousands of people have probably faced the same situation before and it may be documented already.
