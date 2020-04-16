@@ -1,3 +1,5 @@
+YOURLS has a powerful plugin idea that allows to implement custom features and behaviors.
+
 If you have an idea or a need for a plugin that does not exist yet, read wiki page [[Possible With A Plugin]]
 
 ## Core plugins
