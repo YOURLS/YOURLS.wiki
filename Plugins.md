@@ -1,4 +1,4 @@
-YOURLS has a powerful plugin idea that allows to implement custom features and behaviors.
+YOURLS has a powerful plugin API that allows to implement custom features and behaviors.
 
 If you have an idea or a need for a plugin that does not exist yet, read wiki page [[Possible With A Plugin]]
 
@@ -11,6 +11,10 @@ Core plugins are bundled with YOURLS. They aim to either provide sample code for
 Normal plugins are written (and hopefully maintained) by various YOURLS users. You will find the list in the dedicated repository: https://github.com/YOURLS/awesome-yourls
 
 Being listed does not guarantee that the plugin is approved, its code is clean, future proof or anything (unless it's been made by Ozh of course ;)
+
+## Create plugins!
+
+Creating a plugin for YOURLS requires some PHP knowledge, but it's fairly easy. Follow the guide: [How to make Plugins](https://github.com/YOURLS/YOURLS/wiki/How-to-make-Plugins)
 
 ## Get your plugin listed on awesome-yourls
 
