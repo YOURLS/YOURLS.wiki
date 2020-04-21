@@ -1,4 +1,4 @@
-[﻿[[images/logo.png]]](https://yourls.org/)
+<img src="https://raw.githubusercontent.com/YOURLS/YOURLS/master/images/yourls-logo.svg" width=200px alt="YOURLS">
 
 **Getting Started**
 * [Releases Downloads](https://github.com/YOURLS/YOURLS/releases)
