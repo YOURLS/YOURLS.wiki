@@ -1,17 +1,13 @@
-Global Knowledge
-----------------
-* [Learn Git](http://try.github.io)
-* [Git Docs](http://git-scm.com/doc)
+Installing and updating YOURLS from `git` is handy and quick. You will of course need basic [git knowledge](https://guides.github.com/introduction/git-handbook/)
 
-Installation
-------------
+## Installation
+
 1. Get a command prompt in a directory   
-2. Clone the repository with `git clone https://github.com/YOURLS/YOURLS.git`, and checkout the tagged release you'd like to use. This will create a YOURLS directory with all YOURLS files.
+2. Clone the repository with `git clone https://github.com/YOURLS/YOURLS.git`. This will create a YOURLS directory with all YOURLS files.
 
 Done!
 
-Update
-------
+## Update
 
 ### Manual
 
@@ -26,7 +22,7 @@ Done!
 
 ### Automatic
 
-You can use [Cron Job](http://wikipedia.org/wiki/Cron) to frequently fetch last patchs and commits in your local repository:  
+You can use [Cron Job](http://wikipedia.org/wiki/Cron) to frequently fetch last patches and commits in your local repository:  
 ```bash
 0 0 */2 * * cd /path/to/yourls && git pull -q https://github.com/YOURLS/YOURLS.git master
 ```  
