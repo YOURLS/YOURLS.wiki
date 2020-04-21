@@ -23,7 +23,7 @@ The principle is the following:
 where  
 * `yourls_i18n_function` will be one i18n functions, see below
 * `$string` is the string to translate
-* `$textdomain` is a unique identifier, the "text domain", you'll use across your project
+* `$textdomain` is a unique identifier, the "text domain", you'll use across your project. Make sure it is a unique name, based on your plugin name for instance.
 
 The above example would become:
 
