@@ -24,6 +24,7 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 * [[Proxy Support]] — Install YOURLS behind a proxy/firewall
 * [[Public Shortening]] — Want to run your own little bitly? Read this.
 * [[Custom Protocols]] — Shorten URLs other than `http(s)`
+* [[Giving YOURLS its own directory]] — If you want to move all files but leave short URLs unchanged
 * [Multi Domain Support](https://github.com/YOURLS/YOURLS/issues/560#issuecomment-46617669) — Unofficial hack to have one YOURLS install and multiple domains
 
 ## Support & troubleshooting
