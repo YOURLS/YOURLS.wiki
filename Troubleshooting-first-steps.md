@@ -1,6 +1,5 @@
 Facing a problem? Something isn't working as expected? Before submitting a new issue, take your time and follow these few steps.
 
-
 ## Double check your `config.php`
 
 99% of the time, errors are caused by a **user error** in their config file or server configuration. Double check your config, read the readme and all the pages here in this wiki.
@@ -16,6 +15,9 @@ By default, most error messages are hidden in YOURLS, and this may end up with a
 define( 'YOURLS_DEBUG', true );
 ```
 
+## Use latest release
+
+If something isn't working as expected and is an actual confirmed bug, make sure you are using the [latest release](https://github.com/YOURLS/YOURLS/releases). Several bugs are fixed in each version.
 
 ## Check server logs
 
