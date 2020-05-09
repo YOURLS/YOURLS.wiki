@@ -1,28 +1,59 @@
-Patches are *very very* welcome, but they have to be *very very* compliant to **YOURLS Coding Standards** or they'll otherwise be rejected.
+Patches are *very very* welcome, but please make sure they comply to **YOURLS Coding Standards** or they'll otherwise be rejected.
 
 ## #1 Rules Or Die
 
 - **Readability** is more important than cleverness or brevity.
 - Submit a patch against the current development version in the `master` branch, **not** the latest [official package](https://github.com/YOURLS/YOURLS/tags) available. Also check for potential [branches](https://github.com/YOURLS/YOURLS/branches) in which your feature or bugfix may be already taken care of.
-- If not already done, read our [[Pull Request]] guidelines.
 
-## Naming conventions
+## *Mandatory* naming conventions
 
-Use lowercase letters and underscores in variable and function names (never camelCase like `doTableResult`). Use unambiguous and self-documenting names instead of generic and meaningless names (eg `function2()` or `global $a`)
+We use **lowercase letters and underscores** in names (also known as snake case).
+Examples:
+- `function yourls_check_php_version() {...}`
+- `$valid_user = ...`
+
+We don't use camelCase like `fetchSqlTableResult` ([because](https://twitter.com/ozh/status/897792003584532480). Sorry, PSR2.)
+
+Use unambiguous and self-documenting names instead of generic and meaningless names (eg `function2()` or `global $a`)
 
 In core patches, always prefix all your PHP functions with `yourls_`.
 
 In plugins, prefix **everything** (functions, classes, global variables, HTML elements...) with a unique and personal prefix such as `joe_myplugin_`
 
 
-##  Comments
+## *Mandatory* curly braces on same line as function name
+
+We put braces on the same line as the function or class declaration.
+
+Good:
+```php
+function yourls_do_something( $string, $var ) {
+    ...
+}
+```
+
+Bad:
+```php
+function yourls_do_something( $string, $var )
+{
+    ...
+}
+```
+
+##  *Mandatory* 4 spaces indentation
+
+Indentation should reflect logical structure of the code, and you must use **4 spaces**.
+
+
+## *Recommended* comments
 
 There are **never** too many comments and we'd rather strip a few out before committing a patch than pull our hair trying to understand what's going on.
 
 For simple explanations, use inline commenting. For larger explanation, don't hesitation to break in multiple lines using `/** ... **/`
 
+Comments should not focus on *what* is happening (unless the code itself is not self explanatory enough) but on *why* we are doing this.
 
-##  Indentation and White Space
+##  *Recommended* white space
 
 Your code must reflect logical structure and be easy on the eye
 - Use blocks of **4 spaces** at the beginning of a line
@@ -46,11 +77,16 @@ do_stuff( '31337', other_func( 42 ) );
 $x = $foo['bar']; // string, no space = OK
 $y = $foo[ $bar ]; // variable, need spaces
 
+// vertically align things if it increases readability
+$this_var   = 'hello';
+$this_other = 'world';
+$omg_lol    = 'ozh';
+
 ```
 
 ##  PHP tags
 
-**Never** use shorthand PHP tags, because some servers are not configured to interpret them. **Always** use full PHP tag.
+Always use full PHP tag.
 
 Correct:
 ```php
@@ -86,7 +122,3 @@ Good: ```<?php yourls_e( "some message" ); ?>```
 
 Read [[YOURLS in your language]] and, more specifically, [[i18n for developers]] for more.
 
-##  More links
-
-- [WordPress Coding Standard](http://codex.wordpress.org/WordPress_Coding_Standards) is the inspiration for this page
-- [Make Clean and Readable Sources — Why and How](http://planetozh.com/blog/articles/make-clean-and-readable-sources-why-and-how/) is an article I wrote after reviewing several WordPress plugins
