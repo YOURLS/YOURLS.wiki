@@ -42,4 +42,4 @@ When you have **R**ead **T**he **F***ine* **M**anual but are still lost, please 
 
 ## Submit proper issues
 
-Submitting an issue that is improperly or incompletely written is a waste of time for everybody. It's nothing complicated so please read the [Contributing Guide](https://github.com/YOURLS/YOURLS/blob/master/CONTRIBUTING.md) before anything.
+Submitting an issue that is improperly or incompletely written is a waste of time for everybody. It's nothing complicated so please read the [Contributing Guide](https://github.com/YOURLS/.github/blob/master/CONTRIBUTING.md) before anything.
