@@ -39,6 +39,8 @@ Depending on your browser, this can be done with the Firebug extension in Firefo
 
 When you have **R**ead **T**he **F***ine* **M**anual but are still lost, please **S**earch **T**he **F***ine* **W**eb. Thousands of people have probably faced the same situation before and it may be documented already.
 
+In particular, be sure to search in issues, open *and* closed. Your problem may have been dealt with, already.
+
 
 ## Submit proper issues
 
