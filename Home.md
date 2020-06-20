@@ -18,6 +18,14 @@ There's the `readme.html` that comes with every install and is always available 
 
 Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements, tips, and guides
 
+## Support & troubleshooting
+
+* [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
+* [[404 instead of redirection]] — when clicking a short URL returns a "Page not found" 
+* [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
+* [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
+* [[Spam]] — Getting unwanted links shortened? Read this.
+
 ### Advanced
 
 * [[PasswordlessAPI]] — Secure and passwordless API requests
@@ -26,13 +34,6 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 * [[Custom Protocols]] — Shorten URLs other than `http(s)`
 * [[Giving YOURLS its own directory]] — If you want to move all files but leave short URLs unchanged
 * [Multi Domain Support](https://github.com/YOURLS/YOURLS/issues/560#issuecomment-46617669) — Unofficial hack to have one YOURLS install and multiple domains
-
-## Support & troubleshooting
-
-* [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
-* [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
-* [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
-* [[Spam]] — Getting unwanted links shortened? Read this.
 
 ## Translations
 
