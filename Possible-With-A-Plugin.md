@@ -6,7 +6,7 @@ Some issues here are feature requests or "is it possible to do this and that" re
 
 One of the primary goal of YOURLS is to achieve balance between features and efficiency. In other words, to keep it as light as possible while being powerful. In other words, to keep away from bloating core with features that won't be used by many.
 
-So, yes, feature requests are often closed with `WontFix`.
+So, yes, feature requests are often closed with the **`"plugin domain"`** label.
 
 ## Don't modify core files
 
