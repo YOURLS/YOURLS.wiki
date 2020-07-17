@@ -23,7 +23,7 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 * [[Troubleshooting first steps]] — Something broken? This is your first aid kit.
 * [[404 instead of redirection]] — when clicking a short URL returns a "Page not found" 
 * [[Endless Spinning Icon]] — Cannot add or edit links? Read this.
-* [[Possible With A Plugin]] — Issue closed with `WontFix` and `PossibleWithAPlugin`? Read this.
+* [[Possible With A Plugin]] — Issue closed with `Plugin domain`? Read this.
 * [[Spam]] — Getting unwanted links shortened? Read this.
 
 ### Advanced
