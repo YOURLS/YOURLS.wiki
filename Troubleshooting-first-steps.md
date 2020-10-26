@@ -19,6 +19,11 @@ define( 'YOURLS_DEBUG', true );
 
 If something isn't working as expected and is an actual confirmed bug, make sure you are using the [latest release](https://github.com/YOURLS/YOURLS/releases). Several bugs are fixed in each version.
 
+## Check `.htaccess` / `web.config`
+
+Infinite spinning icon problem? "403 forbidden" or "404 not found" errors? Make sure your files look correct. See "Server configuration" on the wiki main page.
+
+
 ## Check server logs
 
 If the error is produced on the server side (*ie* the page is generated with an error), most of the time you will find valuable information in the server logs.
