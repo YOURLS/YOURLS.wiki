@@ -56,4 +56,4 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 
 ## For everyone
 
-* [[Donations]] :smile:
+* [[Donations]] 💖
