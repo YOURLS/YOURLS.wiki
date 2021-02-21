@@ -1,2 +1,1 @@
-[[images/favicon.png]] **YOURLS Wiki**  
-[YOURLS.org](https://yourls.org) | [YOURLS Blog](https://blog.yourls.org)
+<img src="https://raw.githubusercontent.com/YOURLS/YOURLS/master/images/favicon.svg" zwidth=120px alt="YOURLS"> [YOURLS Wiki](https://github.com/YOURLS/YOURLS/wiki) • [YOURLS.org](https://yourls.org) • [YOURLS Blog](https://blog.yourls.org) • [Awesome YOURLS](https://github.com/YOURLS/awesome-yourls) • <img src="https://raw.githubusercontent.com/YOURLS/YOURLS/master/images/yourls-logo.svg" width=50px alt="YOURLS">
