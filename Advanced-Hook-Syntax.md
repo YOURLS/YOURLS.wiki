@@ -4,7 +4,9 @@ This guide is for coders who have already gone through the basics of the [[Plugi
 
 **Note**: for brevity and clarity, generic and stupid names are given to functions and variables (eg `'my_function()'`). **Don't do this** and make sure you read the [[Coding Standards]].
 
-## yourls_add_filter('filter', 'funcname');
+## Possible syntaxes
+
+### yourls_add_filter('filter', 'funcname');
 
 This is the default way, using two strings. Example:
 ```php
@@ -26,7 +28,7 @@ var_dump( say_hello( "ozh" ) );
 // string 'hello ozh!!!' (length=12)
 ```
 
-## yourls_add_filter('filter', create_function(...));
+### yourls_add_filter('filter', create_function(...));
 
 You don't necessarily have to define your custom function, and can use an anonymous function inline with PHP function [create_function()](https://php.net/create_function) (Note: DEPRECATED as of PHP 7.2.0)
 
@@ -37,7 +39,7 @@ yourls_add_filter( 'some_filter', create_function( '', 'return false;' ) );
 
 While very possible and a completely valid PHP syntax, **we don't encourage this**: this is not very readable, hard to debug when the anonymous function is not trivial, inefficient performance and memory wise, and deprecated in PHP 7.2
 
-## yourls_add_filter('filter', function(){...});
+### yourls_add_filter('filter', function(){...});
 
 A more elegant and readable way to use anonymous functions is to use [closures](https://php.net/manual/en/functions.anonymous.php).
 
@@ -58,7 +60,7 @@ var_dump( say_hello( "ozh" ) );
 // string 'well hello ozh and have a good day' (length=34)
 ```
 
-## yourls_add_filter('filter', array('my_class','some_function'));
+### yourls_add_filter('filter', array('my_class','some_function'));
 
 You can use filter functions that are defined inside of classes. Example:
 ```php
@@ -85,7 +87,7 @@ var_dump( say_hello( "ozh" ) );
 
 Note that because the class is not instantiated, you have to declare your function as a  `static` method to be able to use it.
 
-## yourls_add_filter('filter', 'my_class::some_function');
+### yourls_add_filter('filter', 'my_class::some_function');
 
 Slight variation of the same example, using notation `'class::method'` instead:
 ```php
@@ -110,7 +112,7 @@ var_dump( say_hello( "ozh" ) );
 // string 'hello ozh my friend' (length=19)
 ```
 
-## yourls_add_filter('filter', array($this,'some_function'));
+### yourls_add_filter('filter', array($this,'some_function'));
 
 If the class has an instance, the syntax is as follows:
 ```php
@@ -141,6 +143,12 @@ var_dump( say_hello( "ozh" ) );
 Of course you don't have to name the instance of the class, and can simply use `array( new My_Class, 'my_friend' )` instead of using variable `$friendify`.
 
 This syntax is particularly used if your plugin is self contained into a class, and want to refer to the current instance of the class using the keyword `$this`.
+
+## Summary
+
+You will find all possible hook syntaxes in this [concise example](https://gist.github.com/ozh/bf5a3c6e03f0fef89d849cb76fae49d3), for quick reference.
+
+## Practical example of use
 
 Practical example that will add `"title is modified"` to every admin page title, [much like](https://github.com/YOURLS/YOURLS/blob/1.7/user/plugins/sample-plugin/plugin.php#L51:L60) in the sample plugin bundled with YOURLS:
 ```php
