@@ -2,7 +2,9 @@ Facing a problem? Something isn't working as expected? Before submitting a new i
 
 ## Double check your `config.php`
 
-99% of the time, errors are caused by a **user error** in their config file or server configuration. Double check your config, read the readme and all the pages here in this wiki.
+99% of the time, errors are caused by a **user error** in their config file or server configuration.
+
+Double check your config, read the readme that comes with YOURLS and all the pages here in this wiki.
 
 ## Disable plugins
 
@@ -14,6 +16,9 @@ By default, most error messages are hidden in YOURLS, and this may end up with a
 ```php
 define( 'YOURLS_DEBUG', true );
 ```
+
+Check this page for more advanced debugging techniques: [[Debugging-YOURLS]]
+
 
 ## Use latest release
 
