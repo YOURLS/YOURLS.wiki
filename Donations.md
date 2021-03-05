@@ -8,5 +8,7 @@ If you want to say "thanks", and any amount of money says "thanks", you have sev
 * Using Github Sponsors: https://github.com/sponsors/YOURLS
 * Using Open Collective: https://opencollective.com/yourls
 * With BTC : `15p1o8vnWqNkJBJGgwafNgR1GCCd6EGtQR`
+* With ETH : `0x4dbeDA31512931509E2De48b2AeAa0814ed4186C`
+* Into other crypto maybe? Challenge us ;)
 
 Money collected will help keeping the infrastructure and domain name online. Thanks a bunch to those who did donate and those who will!
