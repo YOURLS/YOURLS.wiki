@@ -10,6 +10,10 @@ define('YOURLS_DEBUG', true);
 
 Prints some debug info as well as the SQL query performed, in pages footer
 
+# Run SQL queries manually
+
+Have PHPMyAdmin or something similar at hand. It's handy to run SQL queries manually when something doesn't feel right (for instance, a YOURLS update that doesn't work for you).
+
 # The `all` hook
 
 In YOURLS 1.8.1+, you can define a custom function and hook `all` filters or actions (or both) that YOURLS triggers to it. Do **NOT** use this hook on a live site.
