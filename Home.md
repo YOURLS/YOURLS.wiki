@@ -42,6 +42,7 @@ Don't miss [YOURLS' Blog](https://blog.yourls.org/) for important announcements,
 
 ## For developers
 
+* [[Debugging-YOURLS]] — Advanced debugging tips.
 * [[How to make Plugins]] — How to make plugins, the plugin API
 * [[Advanced Hook Syntax]] — Plugin API, level 2
 * [plugin-sample](https://github.com/YOURLS/plugin-sample) — A skeleton repository to help you create yours in seconds
