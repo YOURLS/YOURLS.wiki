@@ -1,3 +1,5 @@
+_NB: this page is totally outdated an inaccurate_ 
+
 ## DB before YOURLS 2.0
 
 Weak, performance and disk space wise, and does not allow to easily add new features. Need to improve.
