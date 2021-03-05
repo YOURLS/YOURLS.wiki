@@ -17,7 +17,7 @@ By default, most error messages are hidden in YOURLS, and this may end up with a
 define( 'YOURLS_DEBUG', true );
 ```
 
-Check this page for more advanced debugging techniques: [[Debugging-YOURLS]]
+Check this page for more advanced debugging techniques: [[Debugging-YOURLS]].
 
 
 ## Use latest release
