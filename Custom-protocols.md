@@ -24,4 +24,4 @@ Some protocol are deliberately forbidden for security reasons, such as `javascri
 
 ## I want to allow/forbid a specific protocol
 
-Depending on your use you may want to restrict allowed protocols or add custom protocols to the white list. This is easily feasible: see [[Public-Shortening#wiki-protocols]]
+Depending on your use you may want to restrict allowed protocols or add custom protocols to the white list. This is easily feasible: see [[Public-Shortening#wiki-protocols]] and this example plugin: [YOURLS/custom-protocol](https://github.com/YOURLS/custom-protocol)
