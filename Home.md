@@ -11,6 +11,7 @@ There's the `readme.html` that comes with every install and is always available 
     * Other servers — See [Cherokee support](https://github.com/lylebrown/YOURLS-Cherokee)
 * [[Username Passwords]] — How to use encrypted passwords in your config file
 * [[Private Or Public]] — Public or Private? Setting `YOURLS_PRIVATE` explained 
+* [[YOURLS short URLs charset]] — Setting `YOURLS_URL_CONVERT` explained 
 * Plugins
     * [[Plugins]] — What plugins are, where to find them
     * [[Dont Hack Core]] — Why you MUST NOT alter core files, and why there's a plugin API
