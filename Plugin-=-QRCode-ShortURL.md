@@ -15,7 +15,7 @@ Add "`.qr`" to short URLs to display the shorturl's QR code.
 Plugin Name: QR Code Short URLS
 Plugin URI: http://yourls.org/
 Description: Add .qr to shorturls to display QR Code
-Version: 1.0
+Version: 1.1
 Author: Ozh
 Author URI: http://ozh.org/
 */
