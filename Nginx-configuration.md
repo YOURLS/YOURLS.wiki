@@ -29,6 +29,9 @@ server {
   # Rewrites
   location / {
     try_files $uri $uri/ /yourls-loader.php$is_args$args;
+    # if YOURLS is installed in a subdirectory, change the path
+    # to yourls-loader.php accordingly, eg
+    # try_files $uri $uri/ /subdir/yourls-loader.php$is_args$args;
   }
 
   # PHP engine
