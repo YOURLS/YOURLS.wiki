@@ -1,1 +1,0 @@
-Page moved to its own repository: see https://github.com/YOURLS/awesome-yourls
